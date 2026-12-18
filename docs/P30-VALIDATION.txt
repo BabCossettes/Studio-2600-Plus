@@ -1,0 +1,156 @@
+P30 Pac-Man Standard 2.0.1.7 application compatibility; physical acceptance pending. No console flash was performed.
+Fresh P30: real ARM MAME controller callback with duplicate config keys, supervisor launches/config precedence, USB removal including the observed Studio sample bind, F710 initial-hat neutral guard and MAME A/B bindings, menu/renderer and maintenance UI regressions, Windows and installer reconstruction.
+Inherited unchanged P29 records: Windows setup/layout, Atari core control adapters, Plus Settings, frontend menu, XZ decoder, shader/wrapping, original ARM USB probe/reconnect/maintenance/worker, sample binding and disposable FAT durability. They are not claimed as P30 reruns.
+F710 receiver name and physical js index select the linuxraw joypad backend. Only player one is explicitly mapped; other-player indices may need adjustment when changing backends.
+Mapped L3/R3 and per-core gameplay buttons still require hardware acceptance. No Bluetooth receiver firmware is included in this package.
+
+PASS internal-game removal: changed-catalogue refusal, confirmed empty activation before GC, retained BIOS/options and no broad userdata deletion.
+PASS all-file validation, named 7800/Coleco/read errors, opt-in strict behavior, automatic exclusion, all-invalid selection, valid files after invalid files, and source-file integrity.
+PASS settings-only optional backup, explicit space reclamation, retained-object recovery after interruption, cancellation before deletion, add/merge without removing games, old combo migration and selectable Coleco keypad actions.
+PASS folder/core metadata roundtrip, options, corrupt catalogue rejection, console inventory readback, verified backup before transfer, SHA-addressed object reuse/deduplication, low-space refusal before upload and fixed protocol bounds.
+PASS full 20 KiB export, embedded NUL/control visibility, lossless raw appendix, missing footer, offset/length validation, partial capture and direct file roundtrip
+PASS USB curator: non-mutating preview, validation, add/reuse/explicit replace, conflict and duplicate paths, path bounds, source/destination/manifest changes, cancellation cleanup, metadata preservation, private-path-free manifest and >40 MiB destination planning.
+PASS saved Windows collection listing and corrupt-cache fallback
+PASS scraping through collection and system entry points uses the same gamelist
+PASS system gamelist authority despite newer root XML and consistent repeat scraping
+PASS supported artwork repairs despite unsupported filename, named exception report and retained legacy dependency
+PASS one-time repair verification, legacy archive and repeat operation
+PASS mixed root and system artwork standardization, screenshots and repeat operation
+PASS nested gamelist/image resolution with stale root paths, existing metadata reuse without scraping, console thumbnails and bounded description records.
+PASS live-quota parsing and limits, Console BMP generation/cache/cancel, reserved BIOS-folder exclusion and verified USB-only sample add/reuse/conflict handling.
+PASS scraper scopes/subsets, real grid checkboxes, API parsing, hashes/system IDs, metadata preservation, resume, filename collision-safe artwork, cancellation with partial metadata, secret-free outputs, XML/media URL guards and private configuration import.
+PASS setup: nested folders, opaque files, sample-path mapping, verified copy/reuse, conflict preservation, cancellation and recursive-destination refusal; standard form rendered.
+PASS folder browsing and read-only pick-list inspection during active asynchronous scrape
+PASS Standard/Advanced diagnostic separation, unclipped setup buttons at supported widths, scraper-only controls and rendered layouts.
+PASS mapped digital down and button 7 fire, hold threshold, single return and release
+PASS F710 return guard: stale initial D-pad down cannot scroll or repeat until its neutral release; genuine next movement works; MAME A/B are buttons 1/2
+PASS F710: exact-name opt-in physical js selection, config bindings, no override when disabled/absent, menu A/B and initial guards, Select/Start release actions, Reset rising edge, one-second Back+Start return with no release actions or repeats
+PASS unsigned/signed axes, hats, triggers, event fields, evdev snapshots and unrelated ioctl passthrough
+PASS Default and standard Studio interface switch live; old theme choice maps to Default
+PASS actual theme console/logo/controller textures, missing-art fallback and asynchronous system-folder game count
+PASS dedicated themed details artwork region with separate title/metadata, long description and timed alternate image
+PASS theme retained through settings/source switch and restored from firmware before first draw on menu restart
+PASS repeated themed redraws reuse text textures and wrapped line layouts without glyph rendering or text measurement; bounded to 8 MiB
+PASS transparent, dimmed and solid settings panels: distinct background pixels with alpha blending between transparent and solid
+PASS default loading screen for every supported core, identical with theme cache present or absent
+PASS carousel: held navigation starts no selected-art or neighbor-prefetch jobs; idle artwork loading resumes with bounded cache
+PASS eased carousel motion, single-item horizontal browsing, vertical jumps and reversal
+PASS exact selected-row launch during movement, held-FIRE guard, details/back and fifteen-image cache bound
+PASS aligned list, carousel, focused carousel and cover focus using shared assets; three distinct spacing layouts; cover focus snaps without animation
+PASS screenshot-only mode renders the selected screenshot in cover focus
+PASS missing-art placeholders and responsive navigation with stalled artwork/prefetch workers
+PASS F710 A select, B back/cancel, X search, Y list top and Start USB root; no accidental game launch
+PASS FIRE+LEFT opens keyboard; search request CRC and typed query; physical RESET cancels without launch/root jump
+PASS bidirectional list wrapping in one-window and 100003-entry folders; exact first/last global target with no game launch
+PASS inactive preferred USB cannot lock out Atari controller; real movement switches either way, initial USB reports cannot steal focus
+PASS physical SELECT+RESET held two seconds requests safe power-off without joystick, game launch or USB root jump
+PASS SELECT/FIRE+UP global list top and RESET/FIRE+RIGHT USB root; FIRE-first combo timing and no accidental game launch
+PASS seamless boundary seek across a 100003-row logical folder; no paging row, no implicit launch, exact selected row after recenter
+PASS F710 profile saved/restored across cold supervisor restart, separate from 7800 preference; session-bound menu Back returns from Controllers to Settings.
+PASS alphabetical settings actions with Back first; browsing view, panels and spacing persist through supervisor restart and cycle back to defaults.
+PASS USB-only console appearance/details preferences persist without any internal games catalogue.
+PASS ARM current-folder search across 2505 games; case-insensitive matches, empty results, clear search, original index restored
+PASS deep USB folder, virtual page and exact cursor restored after root/settings/theme browsing.
+PASS USB-only Coleco and C64 BIOS staging without installed BIOS objects, stale-stick BIOS removal and internal fallback restoration.
+PASS MAME eight-button controller selected in launch configuration and final overlay.
+PASS actual pinned frontend: old duplicate ordering loads frameskip 0; corrected generated config loads 13
+PASS physical escape retains released joystick combo attempt and measured hold in Controllers diagnostics.
+PASS C64 Jiffy staging, preset persistence, six-slot compatibility, missing-pair fallback, compatible/fast-drive options and preservation of unrelated options.
+PASS real ARM supervisor F710 physical-node config precedes baseline and is included in final native overlay; Back Select, RB Reset and Atari Start/Reset reach the core socket; held Back+Start returns to Studio without a directional combo.
+PASS Console storage-health page, read-only health protocol and explicit power-off confirmation/cancel navigation.
+PASS explicit settings actions/information acknowledgement, cursor retention, USB/internal saved-profile launch, CRC mismatch refusal and durable USB-only bookmark launch/missing-file feedback.
+PASS real ARM internal-game removal: empty normal catalogue, BIOS refs retained, GC reclaims only unreferenced objects, settings/profiles/saves byte-for-byte preserved.
+PASS external USB folders/paging, nine-core RAM launches, held return chord and last selection, missing/header failure handling, unchanged internal catalogue; P5 live refresh and one-button RA/keyboard chords; empty boot, sharded verified object transfer, nine-core launch/return, 5200 compatibility startup, catalogue readback, malformed/interrupted activation protection, >512-entry backup, accurate 300-entry paging and recovery catalogue, cold-restart folder/page/theme/settings restoration, original userdata integrity.
+PASS VICE GLSL vertex/fragment compile and link on GLES2 with and without parameter uniforms
+PASS scanline intensity repeats evenly across 480/576/720/1080 output rows; six VICE presets, other-core routing preserved
+PASS optimized scanlines match actual P22 GLES2 output within one RGB level across every row at 480/576/720/1080; fragment division/modulo removed
+PASS exact UTF-8 wrapped output matches previous renderer across 126 layouts, narrow widths, blank lines and scroll offsets
+PASS first-layout font measurements reduced 833 to 153; repeated layout needs zero measurements
+PASS USB pad auto-selection over built-in Atari interface; explicit controller cycling preserved; positive-length axis-map replies and nonstandard D-pad axis numbers
+PASS raw input: positive-length ioctl replies, independent nonblocking read-only open, maps, signed axes, initial/repeat/change distinction, bounds, ring gaps, leases, wrap, invalid queries, reconnect.
+PASS bounded HOST report: explicit input clipping, summary and totals retained under 32 KiB; button press/release output; P30 version header
+PASS saved HOST input capture: joystick identity, initial versus changed events, axis ranges, buttons, proc input handlers; read-only fixture bytes preserved
+PASS native mounted FAT root/device identity, escaped paths, unsafe root/bind/type/symlink refusal, flush failure confirmation, repeated direct report replacement; fixed host-role transition, PC/foreign-controller refusal, rollback, OHCI preservation; USB origin/removable/FAT32/marker validation, BOM, mounted alias refusal, symlink refusal, disk/userdata/role integrity; mount simulated only
+PASS bounded HOST report: explicit input clipping, summary and totals retained under 32 KiB; button press/release output; P30 version header
+PASS saved HOST input capture: joystick identity, initial versus changed events, axis ranges, buttons, proc input handlers; read-only fixture bytes preserved
+PASS ARM mounted FAT root/device identity, escaped paths, unsafe root/bind/type/symlink refusal, flush failure confirmation, repeated direct report replacement; fixed host-role transition, PC/foreign-controller refusal, rollback, OHCI preservation; USB origin/removable/FAT32/marker validation, BOM, mounted alias refusal, symlink refusal, disk/userdata/role integrity; mount simulated only
+PASS reconnect capture: late arrival, EAGAIN retention, same-node reuse, changed-node reconnect, separate mode identities, initial-held exclusion, per-button press/release counts including button 255, full axis range, positive ioctl replies, bounded sessions and descriptor cleanup
+PASS native production USB input observer reconnect tests
+PASS reconnect capture: late arrival, EAGAIN retention, same-node reuse, changed-node reconnect, separate mode identities, initial-held exclusion, per-button press/release counts including button 255, full axis range, positive ioctl replies, bounded sessions and descriptor cleanup
+PASS ARM production USB input observer reconnect tests
+PASS native production storage maintenance: clean read-only check, orphan detection, verified USB preimage backups, offline repaired snapshot/apply/readback, original file preservation
+PASS RW/alias mounts refused, busy unmount leaves original untouched, backup names retained across retries, RAM snapshot cleaned
+PASS ARM production storage maintenance: clean read-only check, orphan detection, verified USB preimage backups, offline repaired snapshot/apply/readback, original file preservation
+PASS RW/alias mounts refused, busy unmount leaves original untouched, backup names retained across retries, RAM snapshot cleaned
+PASS USB removal confirmation/busy refusal/status UI leaves internal storage writable
+PASS held-button power request: stale session refused; valid request flushes, remounts read-only and displays safe power-off
+PASS supervisor maintenance confirmation, busy/flush refusal, RO quiescence, latched write protection, worker failure, no safe-power banner while busy, and verified result display
+PASS shipped ARM fsck.fat runs with exact console libc/loader under QEMU; C-locale clean check, orphan repair and independent verification on disposable FAT16
+PASS theme load and sounds Off never initialize audio; enabled cues open lazily; idle and pre-launch handoff clear queues, close device and quit audio subsystem in order
+PASS persistent folder index reuse, new file detection, corrupt index recovery and forced rescan
+PASS verified USB BIOS source staging: bounded valid CRC bundle, invalid/symlink/missing exclusion, no-atime and unchanged userdata
+PASS v21 sharded screenshot reference and canonical marker with legacy compatibility
+PASS standardized system-folder screenshot overrides stale nested reference
+PASS original screenshot references stage for all nine cores in details and carousel jobs
+PASS original artwork reference resolves without converted cover and rejects parent traversal
+PASS folder-local artwork and description lookup without root cache; invalid description records excluded
+PASS native prepared artwork reads, exact BMP bounds, malformed image/symlink refusal, no-atime reads, passive role checks and BIOS/sample folder exclusion
+PASS native theme worker: exact bounded contract, no-atime RAM staging, invalid layout/flags/font, symlink/device refusal and no USB role changes
+PASS native mounted USB browsing, folders/core types, RAM load CRC, no-atime/data integrity, traversal/symlink/device/size refusals and 2501-entry folder sorting
+PASS persistent folder index reuse, new file detection, corrupt index recovery and forced rescan
+PASS verified USB BIOS source staging: bounded valid CRC bundle, invalid/symlink/missing exclusion, no-atime and unchanged userdata
+PASS v21 sharded screenshot reference and canonical marker with legacy compatibility
+PASS standardized system-folder screenshot overrides stale nested reference
+PASS original screenshot references stage for all nine cores in details and carousel jobs
+PASS original artwork reference resolves without converted cover and rejects parent traversal
+PASS folder-local artwork and description lookup without root cache; invalid description records excluded
+PASS ARM prepared artwork reads, exact BMP bounds, malformed image/symlink refusal, no-atime reads, passive role checks and BIOS/sample folder exclusion
+PASS ARM theme worker: exact bounded contract, no-atime RAM staging, invalid layout/flags/font, symlink/device refusal and no USB role changes
+PASS ARM mounted USB browsing, folders/core types, RAM load CRC, no-atime/data integrity, traversal/symlink/device/size refusals and 2501-entry folder sorting
+PASS supervisor USB BIOS bundle: valid staging, corrupt/device/mask rejection, unchanged prior BIOS on rejection, stale-stick removal with empty bundle; no userdata writes
+PASS standard and Default list browsing: no artwork-worker starts or repeated folder-index reads while direction is held; artwork resumes after release
+PASS optional full console game-details page: images/description, held-FIRE safety, scroll, Back preserves selection, explicit second FIRE launches
+PASS stalled artwork reader: joystick navigation remains responsive and stale job is cancelled
+PASS real SDL menu: artwork worker integration, BMP textures, alternate screenshot, missing-art fallback, in-place refresh and held-FIRE guard
+PASS native prepared artwork reads, exact BMP bounds, malformed image/symlink refusal, no-atime reads, passive role checks and BIOS/sample folder exclusion
+PASS native mounted USB browsing, folders/core types, RAM load CRC, no-atime/data integrity, traversal/symlink/device/size refusals and 2501-entry folder sorting
+PASS real read-only samples bind: complete shared-set directory, sparse 1 GiB file visible without copying, identical inode, write refusal, busy-view refusal and missing-folder stale-view removal
+PASS: exact current / stock reconstruction, allowlisted image validation, write boundary rejection and installer layout. No console access.
+PASS actual stock ARM Plus Settings routine: rendering, Save/Cancel return, userdata preference redirect; no OEM writes
+PASS actual wrapper -> ARM presence adapter -> live IPC -> pinned vendor core: baseline 1/5; single-fire callback filtering, counters, OFF/expiry, paddle refusal; no hardware access.
+PASS: handshake; independent/overlapping pulses; automatic release; busy rejection; physical-state preservation; other fscanf calls; malformed/overlong commands; inactive-game rejection and recovery.
+PASS actual pinned ARM frontend: verified state, menu open/navigation/back/close, persistent options; headless exit matches unmodified baseline
+PASS exact console ARM BusyBox XZ decoder: both cores, byte identity, cache reuse/eviction, truncated archive rejection and temporary-file cleanup; no console access
+PASS actual reported Studio sample-bind layout: exact read-only bind released before USB root; busy bind and unrelated/writable mounts refused
+PASS USB clean removal: sync-before-normal-unmount, busy/sync failure refuses confirmation, no forced detach, no internal/non-removable mounts, bind/unsafe path/filesystem/symlink refusal; no real volume touched
+PASS real ARM RetroArch/MAME old-order controller callback receives 1
+PASS real ARM RetroArch/MAME fixed-order controller callback receives 513
+ProSystem pin: ready
+PASS actual vendor ARM callback attach, physical-input merge, 12 keypad keys, port allocation, expiry, 256 GPIO states, live difficulty and readback, malformed commands, callback reinstall and pinned 2600/7800 restore probes
+
+Inherited disposable FAT durability results:
+{
+  "result": "PASS",
+  "cycles": 3,
+  "commits": 1080,
+  "object_hash_checks": 720,
+  "filesystem": "disposable FAT16",
+  "ARM_real_write_flush": true,
+  "native_real_RO_remount": true,
+  "fsck_clean": true,
+  "preserved_files": 1,
+  "source_unchanged": true,
+  "console_power_loss_simulated": false,
+  "details": [
+    "PASS 120 rounds: production ARM settings/profile/object commits and complete object hash/CRC readback.",
+    "PASS health classification, missing/reordered mount flags, pending-operation refusals, flush/remount failures, latched write protection and safe-power-off confirmation.",
+    "PASS health classification, missing/reordered mount flags, pending-operation refusals, flush/remount failures, latched write protection and safe-power-off confirmation.",
+    "PASS 120 rounds: production ARM settings/profile/object commits and complete object hash/CRC readback.",
+    "PASS health classification, missing/reordered mount flags, pending-operation refusals, flush/remount failures, latched write protection and safe-power-off confirmation.",
+    "PASS health classification, missing/reordered mount flags, pending-operation refusals, flush/remount failures, latched write protection and safe-power-off confirmation.",
+    "PASS 120 rounds: production ARM settings/profile/object commits and complete object hash/CRC readback.",
+    "PASS health classification, missing/reordered mount flags, pending-operation refusals, flush/remount failures, latched write protection and safe-power-off confirmation.",
+    "PASS health classification, missing/reordered mount flags, pending-operation refusals, flush/remount failures, latched write protection and safe-power-off confirmation."
+  ],
+  "provenance": "P10 disposable FAT durability result carried forward; P12 userdata-write paths unchanged. P12 supervisor/storage-health regression rerun separately."
+}

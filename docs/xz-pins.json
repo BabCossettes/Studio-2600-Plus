@@ -1,0 +1,14 @@
+{
+  "mame2003_plus_libretro.so": {
+    "bytes": 29175572,
+    "crc32": 92784513,
+    "xz_bytes": 6544012,
+    "gzip_bytes": 8673240
+  },
+  "vice_x64_libretro.so": {
+    "bytes": 2790572,
+    "crc32": 3730592261,
+    "xz_bytes": 1043464,
+    "gzip_bytes": 1343265
+  }
+}

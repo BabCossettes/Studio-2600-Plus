@@ -1,0 +1,78 @@
+{
+  "stella_libretro.so": {
+    "source_sha256": "9ac1503e63f3d853de402885cfb0c9bbe263eb44305fa15f9d99617e7235c403",
+    "sha256": "3bbdc5d6a3989c67bfaa18662e5b3fbeb1b37ff092c71ea6972203cb63f18298",
+    "bytes": 3528524,
+    "crc32": "2d8cc117",
+    "path_literals": [
+      {
+        "old": "/oem/retroarch/cores/savekey",
+        "new": "/userdata/studio2600/sk",
+        "offsets": [
+          2917136
+        ]
+      }
+    ],
+    "stripped_nonruntime_sections": true
+  },
+  "prosystem_libretro.so": {
+    "source_sha256": "30dd8c3770850564637d32c42eaec55215418f197f3768d5c87e3d9dbb775531",
+    "sha256": "c1e97b1d65d384387d81663cc8dfde514a6bc885e148cba7ca485067428b0939",
+    "bytes": 619516,
+    "crc32": "cbd28ac1",
+    "path_literals": [
+      {
+        "old": "/oem/retroarch/cores/savekey",
+        "new": "/userdata/studio2600/sk",
+        "offsets": [
+          537757,
+          537788
+        ]
+      },
+      {
+        "old": "/oem/retroarch/cores/hsc",
+        "new": "/userdata/studio2600/h",
+        "offsets": [
+          535280
+        ]
+      }
+    ],
+    "stripped_nonruntime_sections": true
+  },
+  "stella_pxe_libretro.so": {
+    "source_sha256": "b70bc4bba966b5259355ab540631b8dce49c56450cd0eaa29e3b037000f68ac1",
+    "sha256": "c7608eb806908a3a79b2b31e6364de091983584d4ac91c1bcfc28f2e315f288e",
+    "bytes": 3258616,
+    "crc32": "64a84927",
+    "path_literals": [
+      {
+        "old": "/oem/retroarch/cores/savekey",
+        "new": "/userdata/studio2600/sk",
+        "offsets": [
+          2282200
+        ]
+      },
+      {
+        "old": "/oem/retroarch/cores/pxe-saves/",
+        "new": "/userdata/studio2600/pxe/",
+        "offsets": [
+          2257292
+        ]
+      }
+    ]
+  },
+  "dmenu2.bin": {
+    "source_sha256": "0c4670bb02ba94490a381ed3ae05f0b82b18ad18a93f9f79f051de38a0709293",
+    "sha256": "0c4670bb02ba94490a381ed3ae05f0b82b18ad18a93f9f79f051de38a0709293",
+    "bytes": 58320,
+    "crc32": "bdc6b174",
+    "path_literals": []
+  },
+  "retroarch.real": {
+    "source_sha256": "6ae05914ce74cf6707657089dfedbc6900974cbae50400f0ca2c3bebf80aea0b",
+    "sha256": "6aecf8e762281827cfeae9fc40baf7f5dc76c2d7d4d685ce8023c62bae836333",
+    "bytes": 6225156,
+    "crc32": "81c25518",
+    "stripped_nonruntime_sections": true
+  }
+}
