@@ -1,0 +1,14 @@
+# Keep release assets outside Git history; publish them through GitHub Releases.
+/release-assets/
+*.exe
+*.pdb
+*.ext2
+*.img
+*.srm
+*.sav
+*.dpapi
+*.log
+__pycache__/
+.env
+.env.*
+!*.example
