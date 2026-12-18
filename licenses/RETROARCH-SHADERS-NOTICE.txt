@@ -1,0 +1,14 @@
+Libretro GLSL shaders (zfast mask positioning adapted for Phone Pad P5 RC1):
+crt-pi - Copyright (C) 2015-2016 davej
+zfast_crt_standard - Copyright (C) 2017 Greg Hogan (SoltanGris42)
+Both are GPL version 2 or later; original notices remain in each shader.
+Full GPLv2 text is included in QUICKNES-LICENSE.txt.
+Upstream: https://github.com/libretro/glsl-shaders
+Revision: a35069864b4bf30f8c8e740d57206543fb7e745e
+The presets/shader sources, including the adapted zfast shader, are in RetroArchShaders and
+StudioSources.zip, with provenance and checksums in shader-source.json.
+
+Phone Pad P5 RC1 adds original Otaku CRT Lite / Soft Scanlines (otaku-lite.glsl),
+GPL version 2 or later. Strength presets and global_profiles.h are generated
+from generate_profiles.py; values are in shader-profiles.json. Both renderers
+use those same parameter values. Original upstream shader notices remain.
