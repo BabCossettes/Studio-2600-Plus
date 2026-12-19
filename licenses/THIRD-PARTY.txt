@@ -23,3 +23,5 @@ https://github.com/libretro/vice-libretro
 https://github.com/libretro/mame2003-plus-libretro
 Exact revisions and archive hashes are in the accompanying pin JSON files.
 No claims of affiliation with Atari, VICE, MAME or Libretro are made.
+
+SNES: Snes9x 2005 and Snes9x 2002 cores; exact upstream revisions are in SNES-PROVENANCE.json. See SNES9X2005-COPYRIGHT.txt, SNES9X2002-COPYRIGHT.txt and ThirdPartySources/snes9x2005-source.tar.gz. Snes9x restricts commercial use. Studio bridge additions retain their MIT license.
