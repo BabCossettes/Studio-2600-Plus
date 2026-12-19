@@ -1,0 +1,61 @@
+P33 TEST BUILD - CHANGES AND CONTROLS
+
+Install target: 2600+ Pac-Man Edition, official Standard 2.0.1.7 image.
+Other console models remain unvalidated. No firmware is installed by packaging.
+
+Picture
+- Settings > Video / CRT effects > Extra-core filtering: Sharp / Bilinear.
+  Saved independently of shaders; reload to apply. Applies to NES, SNES,
+  Atari800/5200, Genesis, ColecoVision, C64 and MAME. The original Atari cores
+  retain the filtering controls in Atari Plus Settings.
+- Back+R3 cycles the current core's Studio shader presets, including Off.
+  All five global choices are now reachable. MAME adds Fast CRT and Fast Soft
+  Scanlines, for seven states total. The saved startup choice is unchanged.
+  Cycling changes the current session, not the saved default or intensity.
+- Standard effects can cost more GPU time. VICE Lite/Soft presets retain their
+  efficient VICE-specific implementations. See PERFORMANCE-GUIDE.txt.
+
+F710 (X mode, MODE light Off; Studio F710 profile enabled)
+- Hold Back+Start for one second: return to Studio. Direction+fire return
+  gestures are disabled while the detected F710 is in control, preventing
+  accidental quits during gameplay. DB9 controller combos are retained.
+- Back+LB: toggle 2600 left difficulty A/B. Back+RB: toggle right difficulty.
+  Uses the current physical/effective state on the first toggle. Session-only;
+  physical switches and defaults resume on the next game load.
+- Back+L3: native MAME menu. L3 alone has no MAME menu action. Other cores keep
+  their existing L3 gameplay binding. The gesture does not open RetroArch.
+- Back+R3: next shader. Back alone remains Select/coin, Start alone Start,
+  RB alone Reset. Combo clicks consume Back release so no stray coin/Select.
+  Press Back first before the second button. Existing A/B/X/Y mapping remains.
+- Generic PS4/Switch/8BitDo receiver identities have not been verified. These
+  F710-specific controls do not claim universal receiver mappings.
+
+Browsing and loading
+- After holding a browsing direction for 0.5 seconds, the list pauses artwork
+  and description work and scrolling sounds. Selection is kept at the top
+  of the visible list during held scrolling. Previews resume on release.
+  Themed and standard lists share this behavior; carousel motion is retained.
+- SNES loading labels are accepted by the helper used by both SNES engines.
+- Loading pages show the system picture from the Default asset set, including
+  SNES and MAME. No extra USB artwork read is needed at launch. These are
+  small loading-only images; original scraped artwork is unchanged.
+- Installer summary describes core product features; this file records tweaks.
+
+Recovery discovery
+- The supplied Windows report detects VID 2207 / PID 310C, WinUSB and registered
+  GUID {6e7be2ae-88c4-45ff-9f4d-4018035c869a}. The old fixed-GUID lookup misses
+  that installation. P33 includes the newer registered-interface discovery and
+  tries aliases for the single detected device. No driver replacement is needed
+  based on this report. Installation on that user's PC still needs testing.
+  Close the official updater and other Studio windows before installing.
+
+MAME resolution
+- Raster games are rendered at their native game-specific core resolution,
+  then scaled by RetroArch. There is no universal 720p raster core resolution
+  to lower. Fast CRT reduces effect-pass pixels, not emulated CPU work.
+  A smaller displayed picture is not a demonstrated CPU-speed fix. Another
+  MAME core is not included in P33; compatibility differs between versions.
+
+Validation uses disposable fixtures, actual ARM binaries under QEMU and native
+SDL/GLES rendering tests. Console performance, receiver mappings and picture
+quality still require hardware acceptance.

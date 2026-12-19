@@ -10,5 +10,17 @@
     "crc32": 3730592261,
     "xz_bytes": 1043464,
     "gzip_bytes": 1343265
+  },
+  "snes9x2005_libretro.so": {
+    "bytes": 604348,
+    "crc32": 2937524395,
+    "sha256": "24f226016191111b014a0d561474f2376f6d3c670f1b2411531c8963a6528602",
+    "compressed_sha256": "3824996dd1235e6ce1519f48a9712c17ba169552bd81466bef1f6b715afa22fb"
+  },
+  "snes9x2002_libretro.so": {
+    "bytes": 752176,
+    "crc32": 2138987471,
+    "sha256": "72b322dbf8a8bdfb53ff9430da505fdc1abcde687e2eb1abb661dd7df47e8475",
+    "compressed_sha256": "4991073822038103539a7df3c6138fd1709216ff631903ea3a3c017a4e503504"
   }
 }

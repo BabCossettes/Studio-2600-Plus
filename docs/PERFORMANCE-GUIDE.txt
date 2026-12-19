@@ -1,0 +1,88 @@
+PERFORMANCE AND PICTURE SETTINGS
+
+Performance depends on the core, game, scene and picture settings. Shaders
+can push a game below full speed even if it runs well with effects Off. A core
+option or accessory change should be tested in the same scene before drawing
+conclusions. USB devices did not make a noticeable difference in the owner's
+latest tests; an accessory-specific slowdown has not been established.
+
+For a slow game:
+1. Switch the shader Off and compare the same scene.
+2. If you prefer a softer picture, try RetroArch's bilinear filtering with the
+   shader Off. It smooths scaling and does not reproduce CRT scanlines/masks.
+   It performed well in the owner's SNES tests; performance is not universal.
+3. For MAME, try Fast CRT as a lower-cost effect, or leave the shader Off.
+4. For SNES, compare 2002 and 2005 in the same scene. Keep both available.
+5. Use frameskip if the particular core offers it and the visual tradeoff is
+   acceptable. Some demanding games/scenes can remain below full speed.
+
+Select Settings > Video / CRT effects > Extra-core filtering: Bilinear for
+persistent smoothing, independently of shaders. Reload the game after changing.
+Sharp / nearest remains the default. Original Atari Plus Settings retains its
+own filtering controls for Atari 2600/7800. No universal full-speed guarantee.
+
+Both SNES engines now use the corrected loading screen. P33 loading pictures
+identify each system without extra artwork work on the USB stick.
+
+Earlier measurements below are samples of specific settings/scenes, not
+universal claims about these games or proof of a single bottleneck. Latest
+owner feedback: most affected cases run at full speed with shaders disabled;
+2002 retains some performance advantages and remains an optional core.
+
+P32 PERFORMANCE TESTS AND LIMITS
+
+Console baseline (P31, owner's 2600+ Pac-Man Edition, shaders Off / frameskip
+Off, read-only serial queries): Super Nova title/attract 59.8 emulated frames/s;
+Super Nova ship selection 30.0; Yoshi's Island user-selected slow scene 34.2.
+RPG transitioned from about 60 to about 30 FPS during one ten-second capture,
+with both the USB stick and F710 disconnected. The whole-sample mean was 44.1,
+so treating it as one stable scene would be misleading.
+Each sample spans approximately ten seconds. These numbers do not identify
+whether CPU emulation, rendering, driver waits or another cost dominates.
+
+Controlled PC comparison: core-comparison.json uses the same supplied ROM and
+scripted startup sequence for each engine, under ARM QEMU. It times process CPU
+work with no real GPU/audio output waits. It is NOT the same manually selected
+console slow scene, and its timings are NOT physical-console FPS. Three repeats
+are reported. Synthetic ROM runs also compare bare/old/new bridge variants.
+On these scripted ROM sequences, 2002 used about 8-11% less CPU time than 2005;
+that result does not establish console speed or compatibility.
+
+Bridge-only measurement: bridge-measurements.json uses a regular one-line
+file on the PC, simulated 60 Hz polling cadence, real clock-call costs and
+five repeats with 1 or 16 input callbacks. It excludes the console GPIO driver's
+cost. Source tests check 50 ms polling, pulse expiry, missing-file release and
+physical/IPC controls. Bare variants are offline test tools, never play options.
+
+P32 removes per-input clock reads and per-frame fopen/fscanf/close. It polls
+physical switches at most every 50 ms using bounded read/parse/close. It still
+checks local commands every frame. Source timing uses three frame-level clock
+reads; input callbacks share the frame timestamp. No periodic report-file write
+runs during gameplay. A normal core unload/exit writes a small RAM-only report.
+
+In a running P32 SNES game, serial CORE PERF returns cumulative frames plus
+run_us (emulator call including frontend callbacks), tick_us (bridge tick),
+frame_us (their combined wrapper), gpio_reads and input_calls. Input-wrapper
+cost occurs inside run_us. tick_us alone is not the bridge's complete cost.
+Compute frame-counter differences over real elapsed time for emulated FPS.
+Returning normally to Studio makes the last session averages visible under
+Super Nintendo / SNES. These are averages across the session, not a live FPS
+meter, and include frontend callbacks; they are not pure emulator CPU time.
+
+Fast Arcade CRT shades at half viewport width/height, then upscales. That
+reduces effect-pass pixel count by 75%, not necessarily total GPU time by 75%.
+It retains a filtered sample and faint lines, omitting curvature and vertical
+mask work. The image may look softer. Astro Blaster on the actual console
+still needs acceptance testing with Standard, Fast CRT and Off in the same scene.
+
+P32 physical performance and controller acceptance remain pending. Nothing in
+this package changes the installed firmware until installation is explicitly
+started. No commercial ROMs, private object copies or raw serial captures are
+included in the release.
+
+USB/F710 hypothesis: accessory load could affect remaining headroom, but the
+observed slow scenes also occurred while connected on COM7 without those
+accessories. For a proper accessory A/B, use the SAME internal ROM, core,
+scene, shader and frameskip settings with no accessories, F710 only, stick
+only, then both. Do not compare different title screens and gameplay scenes.
+No accessory-specific slowdown has been established by these measurements.

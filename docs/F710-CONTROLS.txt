@@ -1,0 +1,46 @@
+F710 X-MODE PROFILE - P32
+
+Enable in Console Settings / Controllers / USB gamepad profile:
+Logitech F710 (X mode). This is separate from DB9 Controller compatibility.
+Connect the receiver before loading a game. Use X mode, MODE light off.
+The game profile applies at the next game launch. Standard leaves the previous
+game mappings in place. If no X-mode F710 is detected, no F710 override is added.
+
+MENU (recognized by device name without enabling the game profile):
+D-pad / left stick: navigate. A: open / confirm. B: back / cancel.
+X: search current USB folder. Y or Back: top of current list.
+Start: USB root (or cancel an open search).
+Physical SELECT/RESET controls and existing joystick combos remain available.
+
+GAMES (profile enabled):
+D-pad / left stick: directions. Right stick: RetroPad right analog stick.
+A/B/X/Y: RetroPad primary B / secondary A / Y / X respectively.
+LB: RetroPad L. RB: game reset (reserved; not passed as a gameplay shoulder).
+Triggers: RetroPad L2 / R2. L3/R3: corresponding RetroPad stick clicks.
+Back: Select / Mode; inserts a coin for MAME.
+Start: Start for other cores; Reset / Start for Atari 2600 and 7800.
+Hold Back+Start together for one second: return to Studio Console menu.
+Back and Start act on release, so a return combo does not also send Select/Start.
+Hold Back and click/release R3: cycle shaders, including Off. No Select is
+sent when Back is released after the gesture. R3 alone remains gameplay.
+SNES: RT supplies R; LB supplies L; RB remains Reset.
+The driver Guide/Home slot is left unassigned; its physical availability is
+unconfirmed. L3/R3 are mapped but still require physical confirmation.
+Each core/game decides which RetroPad buttons and analog controls it uses.
+In RetroArch Quick Menu: A confirm; B back. Existing Quick Menu combos remain.
+
+Only player one receives this profile. It selects the actual /dev/input/jsN
+F710 using RetroArch's compiled-in linuxraw joypad backend rather than assuming
+the console's internal controller is player one. Other-player device numbers
+may need adjustment in RetroArch when changing joypad backends.
+It does not rewrite the stock controller firmware or change USB role setup.
+Saved RetroArch remaps can further alter gameplay bindings.
+
+Host testing: P27 reconnect-aware capture is retained. No artwork preparation,
+collection repair or rescraping is required for this build.
+Physical F710 game acceptance is pending; tests use local synthetic devices.
+
+P32 MAME: A/B are arcade buttons 1/2, LB is 3, X/Y are 4/5. RB remains Reset.
+This per-core ordering applies only with the F710 X profile enabled.
+
+P33 updated gestures: Back+LB toggles 2600 left difficulty; Back+RB toggles right. Back+L3 opens native MAME UI, L3 alone does not. Hold Back+Start one second to return; F710 direction+fire quit is disabled. Press Back first for combos. Back+R3 cycles all Studio shader types including Off and both fast MAME effects. Receiver mappings beyond the F710 have not been verified.

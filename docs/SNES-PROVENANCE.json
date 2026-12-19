@@ -1,0 +1,33 @@
+{
+  "cores": [
+    {
+      "engine": "Snes9x 2002",
+      "upstream": "https://github.com/libretro/snes9x2002",
+      "revision": "42779d0fae5da7cb66a5fef21f504a079078d91a",
+      "source_archive_sha256": "b108e7d1e1bf2424cf703b03c67c5f96a27e0e6bb9d8128329103b4a963796e4",
+      "core": {
+        "bytes": 752176,
+        "crc32": 2138987471,
+        "sha256": "72b322dbf8a8bdfb53ff9430da505fdc1abcde687e2eb1abb661dd7df47e8475",
+        "compressed_sha256": "4991073822038103539a7df3c6138fd1709216ff631903ea3a3c017a4e503504"
+      },
+      "arm_flags": "Cortex-A7, ARM state, hard float, NEON/VFPv4; 2002 ARM_ASM=1, ASM_CPU=0, ASM_SPC700=0",
+      "bridge": "50 ms physical polling, one input timestamp per frame, on-demand timing and exit-only RAM report"
+    },
+    {
+      "engine": "Snes9x 2005",
+      "upstream": "https://github.com/libretro/snes9x2005",
+      "revision": "a79dfe9047e7fec58808aefe48ad2bf499c7af11",
+      "source_archive_sha256": "ed988a94a83ac67c2f8afa89dd7d444e61dc2f47ab9e4c75d8c90a46ce779975",
+      "core": {
+        "bytes": 604348,
+        "crc32": 2937524395,
+        "sha256": "24f226016191111b014a0d561474f2376f6d3c670f1b2411531c8963a6528602",
+        "compressed_sha256": "3824996dd1235e6ce1519f48a9712c17ba169552bd81466bef1f6b715afa22fb"
+      },
+      "arm_flags": "Cortex-A7, ARM state, hard float, NEON/VFPv4; 2002 ARM_ASM=1, ASM_CPU=0, ASM_SPC700=0",
+      "bridge": "50 ms physical polling, one input timestamp per frame, on-demand timing and exit-only RAM report"
+    }
+  ],
+  "hardware_acceptance": "pending for P32; P31 baseline measured separately"
+}
