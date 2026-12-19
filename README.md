@@ -8,9 +8,9 @@ An experimental menu, firmware application and Windows PC Studio for the **Atari
 
 ## Downloads
 
-Open the [**Releases** page](https://github.com/BabCossettes/Studio-2600-Plus/releases) and download the complete **Studio 2600+ USB Library P30.zip** asset. Extract the ZIP before running anything. GitHub's automatic “Source code” ZIP is for developers, not the ready-to-run installer.
+Open the [**Releases** page](https://github.com/BabCossettes/Studio-2600-Plus/releases) and download the complete **Studio 2600+ USB Library P33.zip** asset. Extract the ZIP before running anything. GitHub's automatic “Source code” ZIP is for developers, not the ready-to-run installer.
 
-P30 is a **pre-release**. Its local tests pass; the newest USB-removal, MAME controller and F710 return-to-menu fixes still need confirmation on physical hardware. [Read the test status](docs/TESTING.md).
+P33 is a **pre-release**. Local validation passed, and the owner reports P33 working well on the named Pac-Man console. Recovery detection on the reporting user's Windows 10 PC still needs confirmation. The fast-scroll preview delay is currently half a second; a longer delay is planned for the next build. [Read the test status](docs/TESTING.md).
 
 ## What it does
 
@@ -18,16 +18,18 @@ P30 is a **pre-release**. Its local tests pass; the newest USB-removal, MAME con
 - Box art, screenshots and game descriptions, with Windows artwork/scraping tools.
 - An optional **40 MiB internal library**, including its BIOS/catalogue allowance, for playing without a USB stick or OTG cable attached.
 - Controller profiles and button combos, including an optional Logitech F710 X-mode profile.
-- CRT effects, a lightweight VICE-specific shader, safe power-off and storage diagnostics.
+- CRT effects with live cycling including Off, saved bilinear filtering for extra cores, safe power-off and storage diagnostics.
 
-Included cores: Stella (2600), ProSystem (7800), Atari800 (5200 and Atari computers), QuickNES (NES), PicoDrive (Genesis/Mega Drive), Gearcoleco (ColecoVision), VICE x64 (C64), and MAME 2003-Plus (arcade). Compatibility varies by core and game.
+Included cores: Stella (2600), ProSystem (7800), Atari800 (5200 and Atari computers), QuickNES (NES), PicoDrive (Genesis/Mega Drive), Gearcoleco (ColecoVision), VICE x64 (C64), MAME 2003-Plus (arcade), and Snes9x 2005 / optional Snes9x 2002 (SNES). Compatibility varies by core and game.
+
+See [P33 changes and F710 controls](docs/P33-CHANGES.txt) and [performance guidance](docs/PERFORMANCE-GUIDE.txt).
 
 ## Requirements and installation
 
 1. The **yellow 2600+ Pac-Man Edition** and a Windows PC. The owner's PC testing uses Windows 11; other Windows versions are unvalidated.
 2. Your own official **Pac-Man Edition Standard 2.0.1.7 `Atari_Firmware.img`**. The installer validates this exact image. The official firmware download is not included.
-3. Read `START-HERE.txt` in the release ZIP. Run **Studio 2600+ USB Library Installer P30.exe**, supply the official image, review the prepared target, and follow its recovery-mode instructions. Installation starts only when explicitly selected.
-4. Use **Studio 2600+ Setup P30.exe** for USB preparation. For internal transfers, use **Advanced/Studio 2600+ Advanced P30.exe** with the console connected directly to the PC in normal mode.
+3. Read `START-HERE.txt` in the release ZIP. Run **Studio 2600+ USB Library Installer P33.exe**, supply the official image, review the prepared target, and follow its recovery-mode instructions. Installation starts only when explicitly selected.
+4. Use **Studio 2600+ Setup P33.exe** for USB preparation. For internal transfers, use **Advanced/Studio 2600+ Advanced P33.exe** with the console connected directly to the PC in normal mode.
 
 USB play needs a suitable powered OTG connection; a USB hub is useful when using a USB gamepad and storage together. The internal library avoids needing USB storage attached during play. Supply your own legally obtained games and any required BIOS files.
 
@@ -37,7 +39,8 @@ Before removing a USB stick, use **Settings → Prepare USB for removal** and wa
 
 ## Current limits
 
-- P30's latest fixes require hardware retesting; USB removal and controller behaviour may still need work.
+- Recovery detection with the reporting Windows 10 driver registration remains a candidate fix until that user confirms installation. Other receivers and console revisions remain unvalidated.
+- Shader costs vary by core/game. Try shaders Off, bilinear filtering, a lighter effect, or frameskip where supported; some demanding games remain slow.
 - Menu browsing can be sluggish, especially with artwork/themes.
 - Use the F710 in **X mode**, with its MODE light off. Its game profile is opt-in under Controllers. D mode is not established as working.
 - Game/core controller support varies. Saved RetroArch remaps can change button behaviour.
