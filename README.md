@@ -8,9 +8,9 @@ An experimental menu, firmware application and Windows PC Studio for the **Atari
 
 ## Downloads
 
-Open the [**Releases** page](https://github.com/BabCossettes/Studio-2600-Plus/releases) and download the complete **Studio 2600+ USB Library P33.zip** asset. Extract the ZIP before running anything. GitHub's automatic “Source code” ZIP is for developers, not the ready-to-run installer.
+Open the [**Releases** page](https://github.com/BabCossettes/Studio-2600-Plus/releases) and download the complete **Studio 2600+ USB Library P34.zip** asset. Extract the ZIP before running anything. GitHub's automatic “Source code” ZIP is for developers, not the ready-to-run installer.
 
-P33 is a **pre-release**. Local validation passed, and the owner reports P33 working well on the named Pac-Man console. Recovery detection on the reporting user's Windows 10 PC still needs confirmation. The fast-scroll preview delay is currently half a second; a longer delay is planned for the next build. [Read the test status](docs/TESTING.md).
+P34 is a **pre-release**. It replaces the overly strict per-console GPT checksum comparison with structural partition validation, retaining the chip, capacity, exact boot-image and write-boundary checks. Fast scrolling now starts after a one-second hold only in ROM folders with more than three displayed pages. Local tests passed; P34 installation on other consoles still needs confirmation. [Read the test status](docs/TESTING.md).
 
 ## What it does
 
@@ -22,14 +22,14 @@ P33 is a **pre-release**. Local validation passed, and the owner reports P33 wor
 
 Included cores: Stella (2600), ProSystem (7800), Atari800 (5200 and Atari computers), QuickNES (NES), PicoDrive (Genesis/Mega Drive), Gearcoleco (ColecoVision), VICE x64 (C64), MAME 2003-Plus (arcade), and Snes9x 2005 / optional Snes9x 2002 (SNES). Compatibility varies by core and game.
 
-See [P33 changes and F710 controls](docs/P33-CHANGES.txt) and [performance guidance](docs/PERFORMANCE-GUIDE.txt).
+See [P34 changes](docs/P34-CHANGES.txt), [P33 features](docs/P33-CHANGES.txt), [F710 controls](docs/F710-CONTROLS.txt) and [performance guidance](docs/PERFORMANCE-GUIDE.txt).
 
 ## Requirements and installation
 
 1. The **yellow 2600+ Pac-Man Edition** and a Windows PC. The owner's PC testing uses Windows 11; other Windows versions are unvalidated.
 2. Your own official **Pac-Man Edition Standard 2.0.1.7 `Atari_Firmware.img`**. The installer validates this exact image. The official firmware download is not included.
-3. Read `START-HERE.txt` in the release ZIP. Run **Studio 2600+ USB Library Installer P33.exe**, supply the official image, review the prepared target, and follow its recovery-mode instructions. Installation starts only when explicitly selected.
-4. Use **Studio 2600+ Setup P33.exe** for USB preparation. For internal transfers, use **Advanced/Studio 2600+ Advanced P33.exe** with the console connected directly to the PC in normal mode.
+3. Read `START-HERE.txt` in the release ZIP. Run **Studio 2600+ USB Library Installer P34.exe**, supply the official image, review the prepared target, and follow its recovery-mode instructions. Installation starts only when explicitly selected.
+4. Use **Studio 2600+ Setup P34.exe** for USB preparation. For internal transfers, use **Advanced/Studio 2600+ Advanced P34.exe** with the console connected directly to the PC in normal mode.
 
 USB play needs a suitable powered OTG connection; a USB hub is useful when using a USB gamepad and storage together. The internal library avoids needing USB storage attached during play. Supply your own legally obtained games and any required BIOS files.
 
@@ -39,7 +39,7 @@ Before removing a USB stick, use **Settings → Prepare USB for removal** and wa
 
 ## Current limits
 
-- Recovery detection with the reporting Windows 10 driver registration remains a candidate fix until that user confirms installation. Other receivers and console revisions remain unvalidated.
+- The Windows 10 tester confirmed recovery detection now works, but installation stopped at the old GPT checksum check. P34 corrects that check; successful installation on that console remains unconfirmed. Other console revisions and unofficial macOS installer ports remain unvalidated.
 - Shader costs vary by core/game. Try shaders Off, bilinear filtering, a lighter effect, or frameskip where supported; some demanding games remain slow.
 - Menu browsing can be sluggish, especially with artwork/themes.
 - Use the F710 in **X mode**, with its MODE light off. Its game profile is opt-in under Controllers. D mode is not established as working.
