@@ -4,7 +4,7 @@ The whole goal is to make these consoles couch compliant: pick another game with
 
 An experimental menu, firmware application and Windows PC Studio for the **Atari 2600+ Pac-Man Edition**. Browse games from a FAT32 USB stick or copy a small library into the console's internal storage.
 
-**Hardware tested by the project owner: yellow Atari 2600+ Pac-Man Edition only. Other 2600+ revisions and the 7800+ are unvalidated. This is an early test project, not a universal installer.**
+**Hardware testing has covered the yellow Atari 2600+ Pac-Man Edition only. Other 2600+ revisions and the 7800+ are unvalidated. This is an early test project, not a universal installer.**
 
 ## Downloads
 
@@ -26,7 +26,7 @@ See [P34 changes](docs/P34-CHANGES.txt), [P33 features](docs/P33-CHANGES.txt), [
 
 ## Requirements and installation
 
-1. The **yellow 2600+ Pac-Man Edition** and a Windows PC. The owner's PC testing uses Windows 11; other Windows versions are unvalidated.
+1. The **yellow 2600+ Pac-Man Edition** and a Windows PC. PC testing has used Windows 11; other Windows versions are unvalidated.
 2. Your own official **Pac-Man Edition Standard 2.0.1.7 `Atari_Firmware.img`**. The installer validates this exact image. The official firmware download is not included.
 3. Read `START-HERE.txt` in the release ZIP. Run **Studio 2600+ USB Library Installer P34.exe**, supply the official image, review the prepared target, and follow its recovery-mode instructions. Installation starts only when explicitly selected.
 4. Use **Studio 2600+ Setup P34.exe** for USB preparation. For internal transfers, use **Advanced/Studio 2600+ Advanced P34.exe** with the console connected directly to the PC in normal mode.
@@ -53,6 +53,6 @@ Please open an issue with the build number, exact console model/edition, officia
 
 ## Source and licences
 
-Matching Studio source is in [`Studio-Sources.zip`](Studio-Sources.zip) and in `docs/Studio-Sources.zip` inside the downloadable release. The release also carries pinned upstream source archives and notices. See [BUILDING.md](BUILDING.md) and [LICENSE.md](LICENSE.md). This repository is a curated release snapshot; it is not the developer's ROM collection or full working directory.
+Matching Studio source is in [`Studio-Sources.zip`](Studio-Sources.zip) and in `docs/Studio-Sources.zip` inside the downloadable release. The release also carries pinned upstream source archives and notices. See [BUILDING.md](BUILDING.md) and [LICENSE.md](LICENSE.md). This repository is a curated release snapshot; personal ROM collections and the full development working directory are not included.
 
 This is an independent community project, not affiliated with or endorsed by Atari, Plaion, Libretro or the emulator projects.
