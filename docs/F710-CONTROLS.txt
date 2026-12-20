@@ -43,4 +43,4 @@ Physical F710 game acceptance is pending; tests use local synthetic devices.
 P32 MAME: A/B are arcade buttons 1/2, LB is 3, X/Y are 4/5. RB remains Reset.
 This per-core ordering applies only with the F710 X profile enabled.
 
-P33 updated gestures: Back+LB toggles 2600 left difficulty; Back+RB toggles right. Back+L3 opens native MAME UI, L3 alone does not. Hold Back+Start one second to return; F710 direction+fire quit is disabled. Press Back first for combos. Back+R3 cycles all Studio shader types including Off and both fast MAME effects. Receiver mappings beyond the F710 have not been verified.
+P34 updated gestures: Back+LB toggles 2600 left difficulty; Back+RB toggles right. Back+L3 opens native MAME UI, L3 alone does not. Hold Back+Start one second to return; F710 direction+fire quit is disabled. Press Back first for combos. Back+R3 cycles all Studio shader types including Off and both fast MAME effects. Receiver mappings beyond the F710 have not been verified.

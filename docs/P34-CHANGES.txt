@@ -1,0 +1,63 @@
+P34 TEST BUILD - PARTITION VALIDATION AND BROWSING
+
+For Windows installation on the yellow 2600+ Pac-Man Edition with the exact
+official Standard 2.0.1.7 Atari_Firmware.img. Other console editions and unofficial
+macOS installer ports remain unvalidated. Existing P33 binaries are unchanged.
+
+P34 changes
+- Replace the owner's exact primary-GPT checksum as an acceptance condition with
+  explicit validation of the supported partition layout. Device-specific disk
+  and non-rootfs partition GUIDs may differ; they must be present and partition
+  unique GUIDs must not duplicate one another. The rootfs UUID remains fixed.
+- Check protective MBR, GPT revision/shape, primary header and entry CRCs, sector
+  limits, partition types/names/order/attributes/extents, no overlaps or extra
+  partitions, and containment of the fixed 32 MiB write range within OEM.
+- Validate a backup GPT when present. A factory-style absent backup is retained,
+  matching the owner reference; this installer never repairs or writes the GPT.
+- Capture the actual console's primary and backup metadata hashes. Refuse if
+  they change between preflight and the first application write, and verify
+  byte-for-byte preservation after writing. A protocol-bound preflight result
+  is single-use. These checks use that console's own metadata, not owner's GUIDs.
+- Hold a browsing direction for one second before preview/detail suppression and
+  top-row anchoring begin (previously half a second). Previews resume on release.
+
+Retained safeguards
+- Exact official firmware and RAM-helper validation, supported USB identity,
+  chip/capacity checks, and the boot-partition checksum remain required.
+- BootHash remains c8f7081efa78e81d22f9e7e054c3ebc1b2c1eddff7a401dfc95547b7a4f84416.
+  It matches the official 2.0.1.7 boot.img plus 300 KiB of zero padding to 12 MiB.
+  An incomplete read is an error, not permission to skip this check.
+- Only the allowlisted 32 MiB application image can be written, only within
+  sectors 124928..190463, after preflight. No GPT, boot/kernel/rootfs/userdata,
+  controller MCU, erase or repartition operation is added. Existing no-full-
+  application-readback limitation remains: accepted transfers plus GPT checks
+  are verified, not a new complete image readback guarantee.
+
+Local evidence
+- Actual reference, 50 valid randomized GUID variants and a reconstruction of the
+  Reddit tester's supplied GUID fields pass structural checks. The reconstruction
+  uses the reference's other fields; it is not proof of his unprovided raw GPT.
+- Corrupt CRCs, bad extents/types/names/attributes/rootfs UUID, duplicates, extra
+  entries, malformed headers and inconsistent backup tables are refused.
+- Simulated full transfers verify identity/capacity/boot checks, image allowlist,
+  changed metadata, fixed write boundaries and unchanged metadata after writing.
+- No physical console or real USB stick was written by these tests.
+
+Diagnosis and feedback
+The earlier 2.0.1.6 development history does not establish a 2.0.1.7 layout
+change: the official 2.0.1.7 parameter map matches these boundaries and rootfs UUID.
+The raw-GPT check included device identifiers and remained too specific to the
+owner's console. Other boot/factory variants remain unconfirmed and guarded.
+
+Read-only diagnostic (Windows executable, source included):
+https://github.com/BabCossettes/Studio-2600-Plus/releases/download/p33/Studio.Partition.Diagnostic.P33.1.zip
+See its README: close other updaters, connect in recovery, select the official
+image, Read partition report, Save report, then power-cycle. It may load the
+verified helper into RAM and does not write or repair flash. Mac users need
+Windows or a separately reviewed adaptation of its included source.
+
+All P33 game/core/shader/F710 features are retained. See P33-CHANGES.txt,
+F710-CONTROLS.txt and PERFORMANCE-GUIDE.txt for those controls and limits.
+Hardware P34 acceptance is pending.
+
+Fast browsing requires a ROM folder with more than three displayed pages. Root menus, settings and short lists keep ordinary scrolling.

@@ -21,7 +21,7 @@ persistent smoothing, independently of shaders. Reload the game after changing.
 Sharp / nearest remains the default. Original Atari Plus Settings retains its
 own filtering controls for Atari 2600/7800. No universal full-speed guarantee.
 
-Both SNES engines now use the corrected loading screen. P33 loading pictures
+Both SNES engines now use the corrected loading screen. P34 loading pictures
 identify each system without extra artwork work on the USB stick.
 
 Earlier measurements below are samples of specific settings/scenes, not
