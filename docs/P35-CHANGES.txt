@@ -1,0 +1,49 @@
+P35 TEST BUILD
+
+MAME vector restart
+The core now keeps resized video/artwork allocations alive across CPU resets.
+The original Lunar Lander crash at 1024x768 + Restart was reproduced under ARM
+QEMU; the corrected core passed 18 resize/restart cycles and unload, as did a
+raster fixture. A separate allocator test passed 100 cycles while checking
+normal CPU temporary cleanup. Confirmation on the console is still needed.
+
+Recovery after any emulator crash
+A recoverable game exit notice no longer disables logical folder-window
+navigation. The full folder and deep selection remain available after failure,
+without leaving and reopening the folder. Genuine USB/cache errors still stop
+that operation. This addresses the 256-entry browsing symptom across cores.
+Choplifter's underlying game/core crash has not been diagnosed or claimed fixed.
+
+Internal-library folder assignment and removal
+Newly added ROMs are highlighted automatically. Set folder applies to highlighted
+rows, shows the destination and reports the result; checked games remain the
+transfer selection. The On console tab can remove highlighted games, the
+selected folder and its descendants, or the entire library. Confirmation shows
+the scope. The tool verifies the current catalogue, commits and verifies the
+remaining catalogue before collecting unused ROM objects. Shared objects,
+BIOS, saves, settings and controller profiles remain protected. No actual user
+games were removed during packaging tests.
+
+Picture settings and Default theme
+Extra-core filtering cycles Sharp-nearest, Bilinear and Off / core default.
+Off removes Studio's filtering override; the frontend/core baseline controls
+the result. It does not disable shaders or scaling. Reload after changing.
+Existing saved nearest/bilinear choices retain their meanings. Original Atari
+2600/7800 filtering remains in Plus Settings. The Default header logo has a
+light neutral backing to keep red/black logo details visible. Standard Studio
+appearance remains available with Theme Off.
+
+Storage checks
+Internal storage repair checks its snapshot first. A clean filesystem needs no
+USB backup and no writeback. A repair that changes data still requires a fresh,
+verified pre-repair backup. This is not a backup of the whole external USB stick
+and does not repair that stick's filesystem. No skip-backup switch is added.
+
+Testing
+See P35-VALIDATION.txt for fresh automated results. Native WinForms tests cover
+folder assignment and scoped removal using simulated transfers; ARM supervisor,
+SDL rendering, actual core reset and application reconstruction checks provide
+additional coverage. Physical P35 game/controller/USB acceptance is pending.
+P34's installer safeguards and one-second, ROM-folder-only fast scroll remain.
+
+Post-package console feedback: vector Restart no longer crashes; Choplifter still crashes but full-folder browsing recovers correctly. Filters, internal folder creation and library removal work correctly. These results cover the tested Pac-Man console, not all games or hardware.

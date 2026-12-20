@@ -2,7 +2,7 @@
   "firmware": "Pac-Man Edition Standard 2.0.1.7",
   "source_sha256": "33a629d576129f4e3920264199c73895ba4f773c318b5b2b1af5f54012a46388",
   "stock_application_sha256": "54c2cbf72562f019a5feffa000771b63b76856e6aa874b0f160cd9641e9b43bd",
-  "image_sha256": "4798fde9535a306f768b1432996de1b121af4db4f0c982792a10329087a9c127",
+  "image_sha256": "d6be61a23cf7010fe2b8ceff072c23468c74f1a165429d577084ec23505991e3",
   "base_sha256": "a1fc7cb28b138503e38889176c2cfd04af89f87318e8c422c4d8b20fdbbb7292",
   "changed_files": [
     "retroarch/cores/mame2003_plus_libretro.so.gz",

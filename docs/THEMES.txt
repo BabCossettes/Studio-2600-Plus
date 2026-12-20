@@ -1,0 +1,7 @@
+Default is included in firmware and loaded into RAM by the menu.
+Theme sounds and browsing view remain under Menu appearance.
+Set Theme to Off for the standard Studio interface.
+
+P32 supports the new generated artwork directories and P20 references.
+
+P35 adds a light neutral backing behind Default system header logos for contrast.

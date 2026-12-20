@@ -3,14 +3,14 @@ PERFORMANCE AND PICTURE SETTINGS
 Performance depends on the core, game, scene and picture settings. Shaders
 can push a game below full speed even if it runs well with effects Off. A core
 option or accessory change should be tested in the same scene before drawing
-conclusions. USB devices did not make a noticeable difference in the owner's
-latest tests; an accessory-specific slowdown has not been established.
+conclusions. USB devices did not make a noticeable difference in the latest
+console tests; an accessory-specific slowdown has not been established.
 
 For a slow game:
 1. Switch the shader Off and compare the same scene.
 2. If you prefer a softer picture, try RetroArch's bilinear filtering with the
    shader Off. It smooths scaling and does not reproduce CRT scanlines/masks.
-   It performed well in the owner's SNES tests; performance is not universal.
+   It performed well in console SNES tests; performance is not universal.
 3. For MAME, try Fast CRT as a lower-cost effect, or leave the shader Off.
 4. For SNES, compare 2002 and 2005 in the same scene. Keep both available.
 5. Use frameskip if the particular core offers it and the visual tradeoff is
@@ -18,20 +18,21 @@ For a slow game:
 
 Select Settings > Video / CRT effects > Extra-core filtering: Bilinear for
 persistent smoothing, independently of shaders. Reload the game after changing.
-Sharp / nearest remains the default. Original Atari Plus Settings retains its
+Sharp-nearest remains the default. Off / core default removes the Studio
+filtering override without disabling shaders or scaling. Original Atari Plus Settings retains its
 own filtering controls for Atari 2600/7800. No universal full-speed guarantee.
 
-Both SNES engines now use the corrected loading screen. P34 loading pictures
+Both SNES engines now use the corrected loading screen. The loading pictures
 identify each system without extra artwork work on the USB stick.
 
 Earlier measurements below are samples of specific settings/scenes, not
 universal claims about these games or proof of a single bottleneck. Latest
-owner feedback: most affected cases run at full speed with shaders disabled;
+console feedback: most affected cases run at full speed with shaders disabled;
 2002 retains some performance advantages and remains an optional core.
 
 P32 PERFORMANCE TESTS AND LIMITS
 
-Console baseline (P31, owner's 2600+ Pac-Man Edition, shaders Off / frameskip
+Console baseline (P31, console 2600+ Pac-Man Edition, shaders Off / frameskip
 Off, read-only serial queries): Super Nova title/attract 59.8 emulated frames/s;
 Super Nova ship selection 30.0; Yoshi's Island user-selected slow scene 34.2.
 RPG transitioned from about 60 to about 30 FPS during one ten-second capture,

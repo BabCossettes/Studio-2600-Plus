@@ -1,0 +1,17 @@
+MAME P35 matching source
+Pinned upstream: a4df20aee7e101304ee094c75a6fdf0c19782f65.
+The exact upstream archive is ThirdPartySources/mame2003-plus-source.tar.gz.
+Use the new-cores build tools and Studio bridge additions in Studio-Sources.zip.
+Apply mame-vector-reset.patch to that upstream source before building.
+The reset files are also in mame-p35-source/. Copy its Makefile and
+src/mame2003 files to the matching upstream paths for the exact pre-existing
+Studio bridge/build changes. The bridge and compiler wrappers match new-cores/.
+Build with the same ARM hard-float runtime and new-cores compiler wrappers:
+make -j6 DEPFILES= platform=unix CC="sh ../new-cores-p2/compiler.sh" \
+ CXX="sh ../new-cores-p2/compiler-cxx.sh" LD="sh ../new-cores-p2/compiler.sh" \
+ LIBS= LDFLAGS="-fPIC -shared -Wl,--version-script=link.T ../new-cores-p2/compat.o"
+Strip using arm-none-eabi-strip --strip-unneeded. Archive with XZ CRC32,
+LZMA2 preset 6 and 4 MiB dictionary. Exact output pins are in xz-pins.json.
+The allocation override is scoped to video resize; it does not lower the CPU
+resource tag or change global CPU reset lifetimes. auto_malloc tracking stays
+ordered by resource tag so auto_free still frees ordinary CPU temporaries.

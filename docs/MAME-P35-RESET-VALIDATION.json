@@ -1,0 +1,26 @@
+{
+  "upstream_commit": "a4df20aee7e101304ee094c75a6fdf0c19782f65",
+  "local_changes": [
+    "src/common.c",
+    "src/common.h",
+    "src/mame.c"
+  ],
+  "patched_core_sha256": "2e236bf159dbaa0109f2c1c3b63c714ed02b6172fa872f06c89a2a905fea0801",
+  "patched_core_bytes": 33589520,
+  "p34_lunar_1024_reset_qemu_exit": -11,
+  "p35_lunar_resolution_reset_cycles": 18,
+  "p35_raster_resolution_reset_cycles": 18,
+  "allocation_lifetime_cycles": 100,
+  "unload_deinit": "PASS",
+  "physical_console_capture": "P34 signal 11 captured over COM7 after Lunar Lander 1024x768 + Restart",
+  "physical_p35_test": false,
+  "private_roms_bundled": false,
+  "published": false,
+  "packaged_core": {
+    "bytes": 29175572,
+    "crc32": 3116938053,
+    "xz_bytes": 6539828,
+    "sha256": "c585c23f1b4e6268c51f69291d1f6ab6e07a215d3d108ad59f35116cbec6a69d",
+    "compressed_sha256": "8c2b7fdc17c9d18902459b84edcd12a682b4722f2985029fbf6df8ab08682e5d"
+  }
+}

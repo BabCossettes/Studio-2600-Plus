@@ -1,0 +1,23 @@
+INTERNAL LIBRARY - P35
+
+Open Advanced/Studio 2600+ Advanced P35.exe. Connect the console directly to the
+PC in normal mode, select the serial port and Read console library.
+Add folders/ROMs, choose core/BIOS options, analyze storage and transfer.
+The collection budget is 40 MiB including BIOS/catalogue. The defensive maximum
+is 100,000 games; available storage is normally the practical limit.
+
+Newly added ROMs are highlighted. To assign a destination, highlight the rows,
+enter a name in Folder for highlighted ROMs and press Set folder. Confirm the
+Folder column before transferring. Checkboxes select games for transfer;
+highlighting selects rows for edits. Empty selection produces a status message.
+
+On console offers Remove highlighted games, Remove selected folder (including
+subfolders), and Remove entire library. Read the scope/count confirmation.
+The tool verifies a fresh catalogue and retained objects, commits and verifies
+the remaining catalogue, then collects unreferenced ROM objects. BIOS, saves,
+settings and controller profiles are kept. USB games and unrelated files are
+not removed. Installation alone does not remove games. Keep source ROMs.
+
+Optional settings/catalogue backup excludes ROMs and BIOS. Add/merge and
+replace-free-space-first remain available. Use Prepare to power off before
+disconnecting power.
