@@ -1,0 +1,41 @@
+{
+  "test": "Cannon Fodder GBC first 1200 emulated frames",
+  "environment": "QEMU ARM on PC, not a console FPS measurement",
+  "core_output_exact": true,
+  "records": [
+    {
+      "label": "P38 accurate",
+      "frames": 1200,
+      "audio_samples": 658848,
+      "input_calls": 12000,
+      "state": 59681,
+      "video": 3482123343,
+      "audio": 134497725,
+      "state_hash": 662593352,
+      "elapsed_us": 5621268
+    },
+    {
+      "label": "P39 cached accurate",
+      "frames": 1200,
+      "audio_samples": 658848,
+      "input_calls": 12000,
+      "state": 59681,
+      "video": 3482123343,
+      "audio": 134497725,
+      "state_hash": 662593352,
+      "elapsed_us": 4652374
+    },
+    {
+      "label": "P38 fast",
+      "frames": 1200,
+      "audio_samples": 658848,
+      "input_calls": 12000,
+      "state": 59681,
+      "video": 2451145429,
+      "audio": 134497725,
+      "state_hash": 662593352,
+      "elapsed_us": 4560336
+    }
+  ],
+  "relative_speedup": 1.2082579775400688
+}

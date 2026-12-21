@@ -1,23 +1,43 @@
-INTERNAL LIBRARY - P35
+INTERNAL LIBRARY - P37
 
-Open Advanced/Studio 2600+ Advanced P35.exe. Connect the console directly to the
-PC in normal mode, select the serial port and Read console library.
-Add folders/ROMs, choose core/BIOS options, analyze storage and transfer.
-The collection budget is 40 MiB including BIOS/catalogue. The defensive maximum
-is 100,000 games; available storage is normally the practical limit.
+Connect the console directly to the PC in normal mode. Open the internal
+library tool, select its serial port and Read console library.
+Add ROMs or folders, assign destination folders, analyze storage and transfer.
 
-Newly added ROMs are highlighted. To assign a destination, highlight the rows,
-enter a name in Folder for highlighted ROMs and press Set folder. Confirm the
-Folder column before transferring. Checkboxes select games for transfer;
-highlighting selects rows for edits. Empty selection produces a status message.
+ARTWORK
+If the source ROM folder already has a gamelist.xml with image/screenshot
+paths, leave Include artwork & descriptions checked. Analyze storage prepares
+compact images and descriptions and includes them in the 40 MiB total.
+The total includes ROMs, BIOS, artwork and catalogue. Artwork is optional;
+unchecking the option skips new local artwork imports. Already installed
+artwork is preserved when reusing installed games or adding updates.
+Artwork does not download from the console when reading its catalogue.
+Keep original ROMs/images: optional settings backups exclude their contents.
 
+If there is no gamelist.xml, first open Game artwork & information, open the
+PC ROM collection, and choose Match existing images. Review/apply matches.
+Then add those ROMs to Library to transfer and analyze/transfer normally.
+Online scraping in the same artwork tab also prepares that source folder.
+There is no online scraping directly into the console's internal storage.
+
+Images are compacted only for internal storage (maximum 256x192). USB artwork
+continues using supported originals and generates a preview only when needed.
+On the console, choose the usual artwork/screenshot/details settings for the
+internal library. The Default theme can remain enabled or disabled.
+Install P36 before transferring artwork. Old P35 libraries still open; they
+can be updated by adding the local ROM sources with artwork included.
+
+FOLDERS AND REMOVAL
+Highlight ROM rows, enter Folder for highlighted ROMs and press Set folder.
+Confirm the Folder column before transfer. Checkboxes select transfer games;
+highlights select rows for edits. Empty selection displays a status message.
 On console offers Remove highlighted games, Remove selected folder (including
-subfolders), and Remove entire library. Read the scope/count confirmation.
-The tool verifies a fresh catalogue and retained objects, commits and verifies
-the remaining catalogue, then collects unreferenced ROM objects. BIOS, saves,
-settings and controller profiles are kept. USB games and unrelated files are
-not removed. Installation alone does not remove games. Keep source ROMs.
+subfolders), and Remove entire library. Review the scope/count confirmation.
+Studio verifies the remaining catalogue before reclaiming unreferenced ROM
+and artwork objects. BIOS, saves, settings, profiles and USB files are kept.
 
-Optional settings/catalogue backup excludes ROMs and BIOS. Add/merge and
-replace-free-space-first remain available. Use Prepare to power off before
-disconnecting power.
+Add/update preserves installed games. Replacement can free space first;
+an interruption can require re-uploading removed content. Keep source files.
+Use Prepare to power off before disconnecting power.
+
+Unreadable artwork is skipped individually; the game and description remain included. Review the skipped count in analysis/completion and full filenames/reasons under Transfer details.

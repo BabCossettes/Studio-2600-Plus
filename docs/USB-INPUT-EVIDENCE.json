@@ -1,0 +1,277 @@
+{
+  "layout_matches": true,
+  "console_test": "Pac-Man 2600+ HOST diagnostic on installed P38",
+  "p39_gameplay_acceptance": "pending",
+  "captures": [
+    {
+      "controller": "Third-party Switch-style controller",
+      "receiver": "8BitDo USB Wireless Adapter 2",
+      "usb_vid": "045e",
+      "usb_pid": "028e",
+      "driver": "xpad",
+      "joystick_name": "Microsoft X-Box 360 pad",
+      "axes": [
+        {
+          "index": 0,
+          "code": 0,
+          "minimum": -5806,
+          "maximum": 21801
+        },
+        {
+          "index": 1,
+          "code": 1,
+          "minimum": -7612,
+          "maximum": 21801
+        },
+        {
+          "index": 2,
+          "code": 2,
+          "minimum": -32767,
+          "maximum": 32767
+        },
+        {
+          "index": 3,
+          "code": 3,
+          "minimum": -14062,
+          "maximum": 15866
+        },
+        {
+          "index": 4,
+          "code": 4,
+          "minimum": -2194,
+          "maximum": 7352
+        },
+        {
+          "index": 5,
+          "code": 5,
+          "minimum": -32767,
+          "maximum": 32767
+        },
+        {
+          "index": 6,
+          "code": 16,
+          "minimum": -32767,
+          "maximum": 32767
+        },
+        {
+          "index": 7,
+          "code": 17,
+          "minimum": -32767,
+          "maximum": 32767
+        }
+      ],
+      "buttons": [
+        {
+          "index": 0,
+          "code": 304,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 1,
+          "code": 305,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 2,
+          "code": 307,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 3,
+          "code": 308,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 4,
+          "code": 310,
+          "presses": 6,
+          "releases": 6
+        },
+        {
+          "index": 5,
+          "code": 311,
+          "presses": 6,
+          "releases": 6
+        },
+        {
+          "index": 6,
+          "code": 314,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 7,
+          "code": 315,
+          "presses": 5,
+          "releases": 5
+        },
+        {
+          "index": 8,
+          "code": 316,
+          "presses": 2,
+          "releases": 2
+        },
+        {
+          "index": 9,
+          "code": 317,
+          "presses": 5,
+          "releases": 5
+        },
+        {
+          "index": 10,
+          "code": 318,
+          "presses": 4,
+          "releases": 4
+        }
+      ],
+      "raw_report_sha256": "783ea2939e51218018806a91fdf85f6c82896047f8d93a7afdefe59819c443ae"
+    },
+    {
+      "controller": "PS4 controller",
+      "receiver": "8BitDo USB Wireless Adapter 2",
+      "usb_vid": "045e",
+      "usb_pid": "028e",
+      "driver": "xpad",
+      "joystick_name": "Microsoft X-Box 360 pad",
+      "axes": [
+        {
+          "index": 0,
+          "code": 0,
+          "minimum": 0,
+          "maximum": 14060
+        },
+        {
+          "index": 1,
+          "code": 1,
+          "minimum": -9160,
+          "maximum": 16382
+        },
+        {
+          "index": 2,
+          "code": 2,
+          "minimum": -32767,
+          "maximum": 32767
+        },
+        {
+          "index": 3,
+          "code": 3,
+          "minimum": -904,
+          "maximum": 19995
+        },
+        {
+          "index": 4,
+          "code": 4,
+          "minimum": -32767,
+          "maximum": 3224
+        },
+        {
+          "index": 5,
+          "code": 5,
+          "minimum": -32767,
+          "maximum": 32767
+        },
+        {
+          "index": 6,
+          "code": 16,
+          "minimum": -32767,
+          "maximum": 32767
+        },
+        {
+          "index": 7,
+          "code": 17,
+          "minimum": -32767,
+          "maximum": 32767
+        }
+      ],
+      "buttons": [
+        {
+          "index": 0,
+          "code": 304,
+          "presses": 6,
+          "releases": 6
+        },
+        {
+          "index": 1,
+          "code": 305,
+          "presses": 2,
+          "releases": 2
+        },
+        {
+          "index": 2,
+          "code": 307,
+          "presses": 2,
+          "releases": 2
+        },
+        {
+          "index": 3,
+          "code": 308,
+          "presses": 2,
+          "releases": 2
+        },
+        {
+          "index": 4,
+          "code": 310,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 5,
+          "code": 311,
+          "presses": 6,
+          "releases": 5
+        },
+        {
+          "index": 6,
+          "code": 314,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 7,
+          "code": 315,
+          "presses": 3,
+          "releases": 3
+        },
+        {
+          "index": 8,
+          "code": 316,
+          "presses": 0,
+          "releases": 0
+        },
+        {
+          "index": 9,
+          "code": 317,
+          "presses": 4,
+          "releases": 4
+        },
+        {
+          "index": 10,
+          "code": 318,
+          "presses": 4,
+          "releases": 4
+        }
+      ],
+      "raw_report_sha256": "f5670ab1e46d8169f4262b50d80de33a096456fac05d82c379898cbe6c7094f3"
+    }
+  ],
+  "privacy": "Sanitized input summary only; no raw reports, serial numbers or storage details included",
+  "ps4_home_touchpad_retest": {
+    "requested_actions": "three PS/Home presses, three touchpad clicks and several swipes",
+    "observed_guide": {
+      "index": 8,
+      "code": 316,
+      "presses": 2,
+      "releases": 2
+    },
+    "other_joystick_changes": 0,
+    "receiver_disconnected_during_capture": false,
+    "touchpad": "No joystick events observed; adapter manual documents touchpad movement/click unsupported",
+    "manual": "https://support.8bitdo.com/Manual/USB-Adapter-2/ps4-windows.html",
+    "raw_report_sha256": "fa29ba2c19c3893b3bb9e08178bccdc072addd7f77a51edeb6207c74fde152d7",
+    "home_mapping": "Unassigned; not required by the profile"
+  }
+}

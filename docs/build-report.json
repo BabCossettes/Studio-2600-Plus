@@ -2,7 +2,7 @@
   "firmware": "Pac-Man Edition Standard 2.0.1.7",
   "source_sha256": "33a629d576129f4e3920264199c73895ba4f773c318b5b2b1af5f54012a46388",
   "stock_application_sha256": "54c2cbf72562f019a5feffa000771b63b76856e6aa874b0f160cd9641e9b43bd",
-  "image_sha256": "d6be61a23cf7010fe2b8ceff072c23468c74f1a165429d577084ec23505991e3",
+  "image_sha256": "39327ca7fa19dc730336be40d5850fe81bb40c9f19fe6425684df09de50ca3df",
   "base_sha256": "a1fc7cb28b138503e38889176c2cfd04af89f87318e8c422c4d8b20fdbbb7292",
   "changed_files": [
     "retroarch/cores/mame2003_plus_libretro.so.gz",
@@ -15,6 +15,7 @@
     "vendor/lib/libotaku_switch.so",
     "vendor/lib/libotaku_presence.so",
     "vendor/lib/libstudio_plus.so",
+    "vendor/bin/studio-themes.gz",
     "vendor/bin/studio-core-unpack",
     "vendor/bin/dmenu2.bin",
     "vendor/bin/studio-usb-library",
@@ -59,7 +60,7 @@
     "retroarch/cores/vice_x64_libretro.so.gz",
     "retroarch/cores/mame2003_plus_libretro.so.gz"
   ],
-  "unchanged_files": 224,
+  "unchanged_files": 223,
   "source_bound_patch": true,
   "application_bytes": 33554432,
   "boot_role_setup_unchanged": true,

@@ -1,0 +1,35 @@
+P39 - HANDHELD ICONS, USB RECEIVERS AND GBC PALETTE CACHE
+
+- Adds original transparent Game Boy, Game Boy Color and Lynx artwork in
+  themed row icons, headers, carousel/focus fallbacks and loading screens.
+  All header icons now use the same black outline/drop shadow treatment.
+- Adds a controller-only USB host action in Settings > Controllers. A ROM
+  stick is not required for a USB receiver while using the internal library.
+  A separate Automatic startup preference is available; the default is Manual.
+  PC-link guards and fixed-controller/role readback checks remain enabled.
+- Adds an explicit 8BitDo / Xbox 360 XInput gamepad profile. A diagnostic from
+  Adapter 2 with a third-party Switch-style pad confirms the xpad identity,
+  eight axes, eleven buttons and activity for both sticks, D-pad, triggers
+  and all buttons including L3/R3. A PS4 pairing reports the same layout and gameplay-button activity.
+  Full P39 gameplay testing remains pending.
+- Adds an exact Gambatte colour-conversion cache for palette-heavy GBC scenes.
+  The actual conversion maths are retained. Exhaustive input/option tests
+  cover all RGB565/ABGR1555/RGB888 outputs. A private Cannon Fodder comparison
+  over 1200 frames produced identical video, audio and serialized game state.
+  The ARM-on-PC comparison reduced elapsed work by roughly 17-20 percent.
+  This is not a console FPS measurement or a guarantee of full speed.
+- Retains P38 internal/USB artwork, offline matching, escaped metadata fixes,
+  and the P38.1 correction for scan counts being used as progress percentages.
+
+INSTALL / TEST
+
+Install P39 console firmware, then install the P39 optional USB packs from
+Setup > Optional USB cores to use the updated Gambatte build. The versioned
+P38 packs remain intact for rollback; P39 verifies the P39 files on launch.
+No ROMs, BIOS bytes, private diagnostic captures or credentials are included.
+Use docs/USB-CONTROLLERS.txt for receiver-only internal play and button names.
+P39 is a local release candidate until console acceptance testing is complete.
+No publication or console flash was performed by the build process.
+
+POST-PACKAGE CONSOLE FEEDBACK
+Console feedback confirms P39 is working well on the tested yellow Pac-Man Edition, including the controller additions and visibly faster GBC play. Tested GBC gameplay still requires shaders Off for full speed. Artwork transfer across varied existing libraries remains open for community testing; report problems with the source layout and affected filenames, without sharing ROMs or BIOS files.
