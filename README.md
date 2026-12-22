@@ -12,7 +12,7 @@ Download [**Studio 2600+ P40.2**](https://github.com/BabCossettes/Studio-2600-Pl
 
 P40.2 is an experimental **pre-release**. Console feedback confirms P40.2 is working well on the tested yellow 2600+ Pac-Man Edition, including the improved USB updater. Broader hardware, artwork-library and per-game performance testing remains open. [Full changes](docs/RELEASE-P40.2.md) · [Test status](docs/TESTING.md).
 
-**Already on P40? No console reflash is needed for P40.2.** Open **Update USB stick** to add several system folders, process their artwork and update optional packs without rescanning the whole library. [USB update guide](docs/USB-UPDATE-GUIDE.txt).
+**Upgrading from P39 or earlier?** Update the console using the included firmware installer, then install the matching **P40 optional USB core packs** through Setup. Open **Update USB stick** to add several system folders, process their artwork and update optional packs without rescanning the whole library. [USB update guide](docs/USB-UPDATE-GUIDE.txt).
 
 ## What it does
 

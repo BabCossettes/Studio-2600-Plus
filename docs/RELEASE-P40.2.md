@@ -29,7 +29,7 @@ This prevents new unwanted copies. Existing duplicates are not automatically rem
 
 ## Updating
 
-**P40.2 changes the PC tools only relative to P40. If P40 firmware is installed, no reflash is needed.** The package includes the unchanged P40 console installer for users upgrading from P39 or earlier. Install the **P40 optional packs** using Setup; older `p39` pack directories are not used by P40. Pack updates use bundled verified builds, not untested upstream downloads. Built-in cores are updated with console firmware.
+**Upgrading from P39 or earlier:** extract the complete ZIP, run **Studio 2600+ Setup P40.2.exe**, and update the console using the included firmware installer. The bundled console installer is labelled **P40**; P40.2 combines that console firmware with the updated PC tools. Install the **P40 optional packs** using Setup; older `p39` pack directories are not used by P40. Pack updates use bundled verified builds, not untested upstream downloads. Built-in cores are updated with console firmware.
 
 The supported installation target remains the **yellow 2600+ Pac-Man Edition** with the user's official **Standard 2.0.1.7** image. Other 2600+ revisions and the 7800+ remain unvalidated. Existing chip/capacity, official-image/helper, exact boot, structural GPT and fixed write-range checks remain enabled. No ROMs, personal BIOS files or official firmware image are included.
 
