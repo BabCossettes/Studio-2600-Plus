@@ -1,0 +1,41 @@
+OPTIONAL USB CORE SOURCES - P40
+
+These are modified source distributions, not unmodified upstream releases.
+Gambatte upstream: libretro/gambatte-libretro, commit
+c0d68b5558324305da54bd5d1a31af66c4b0bf5a (GPL version 2; see gambatte/COPYING).
+Handy upstream: libretro/libretro-handy, commit
+bc55d462f0b2d6b073ea93dc552ebd73cec60fd1 (zlib-style notice; see handy/lynx/license.txt).
+Original authors and notices are retained in the source files.
+
+Studio changes: retro_run and input-state callback adapter wrappers in each
+libretro.cpp, studio_bridge.h for physical keys and menu control, pinned
+Cortex-A7/hard-float build scripts, old-console libc ABI compatibility shims,
+and no network link play in Gambatte. The project-authored adapter and ABI
+integration sources in this optional pack are supplied under GPL version 2
+for compatibility with the combined Gambatte module. Other Studio sources
+retain their existing licences. The modified Handy combined build also
+includes that adapter; its upstream notices remain in place.
+
+libstdc++ is linked with the GCC Runtime Library Exception; its licence and
+exception are included. Runtime dependencies remain the console's existing
+libc/libm/libpthread/libdl/libgcc_s/loader, not newly shipped system libraries.
+
+Build from this directory with sh build.sh. The parent quicknes-toolchain/root
+and quicknes-runtime/lib directories must supply the pinned GCC 13 ARM hard-
+float compiler and console glibc 2.29 runtime used by the Studio source build.
+No ROMs, BIOS files, user media, credentials, .git directories, or toolchain
+binaries are included. core-pins.json identifies the distributed binaries.
+Hardware compatibility and performance remain for testing on the console.
+
+P39 adds a transient, per-LCD colour-conversion cache. All conversion maths
+are retained. Cache entries are invalidated by each colour option setter and
+are excluded from save states. Validation compares all 65536 input words
+across colour settings/output formats and compares private Cannon Fodder
+video/audio output with the P38 core. No test ROM is distributed.
+
+P40 adds Beetle PCE Fast, libretro/beetle-pce-fast-libretro commit
+2e08e70fdb558ad865b738d48ffab5b03c4716e7 (GPL version 2; pce-fast/COPYING).
+The modified libretro.c includes the same Studio input bridge. Build flags and
+ABI compatibility wrappers are supplied with the matching source. P39 GB/Lynx
+binaries and their exact source are retained unchanged. P39 benchmark evidence
+is inherited; P40 adds synthetic ARM PCE/SMS/GG smoke tests, not console timings.

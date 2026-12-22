@@ -1,7 +1,5 @@
 # Project documentation
 
-See [test status](TESTING.md) and the [P30 release notes](RELEASE-P30.md). Exact input/output hashes and local validation evidence are provided alongside those notes.
+[P40.2 release notes](RELEASE-P40.2.md) · [USB updater](USB-UPDATE-GUIDE.txt) · [test status](TESTING.md) · [controllers](USB-CONTROLLERS.txt) · [optional USB cores](OPTIONAL-USB-CORES.txt) · [artwork](SCRAPER-GUIDE.txt) · [performance](PERFORMANCE-GUIDE.txt).
 
-## P39
-
-[P39 changes](P39-CHANGES.txt), [test status](TESTING.md), [USB controllers](USB-CONTROLLERS.txt), [optional USB cores](OPTIONAL-USB-CORES.txt), [artwork guide](SCRAPER-GUIDE.txt) and [performance guidance](PERFORMANCE-GUIDE.txt).
+Historical changes and diagnostic documents remain for reference. Use the current README and release notes for the current package.

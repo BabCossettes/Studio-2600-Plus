@@ -1,0 +1,44 @@
+STUDIO 2600+ P40 - LOCAL TEST BUILD
+
+USB startup: the USB stick / controller startup setting describes both uses.
+Automatic enables supported USB accessories without requiring a ROM stick.
+Direct PC service connections remain available when no accessories are attached.
+Safe shutdown no longer offers a Back action after storage has been shut down.
+
+Saved core shaders: Video settings includes an On/Off option, enabled initially.
+Cycling effects during a game saves that core's last successful choice, including
+Off. A saved choice overrides the global shader default. Turn Saved core shaders
+Off to use the global defaults again; saved choices are retained for later use.
+SNES engines have separate saved choices. USB/internal core launches are covered;
+the stock cartridge launcher does not identify its core for this override.
+
+GBC adds a single-sample LCD-lite effect rendered at native resolution. It becomes
+the initial GBC effect when global effects are enabled and no saved GBC choice
+exists. It remains available in the in-game cycle along with the other effects.
+Performance on the console requires testing; Off is still the fastest option.
+
+Controllers includes a separate 8BitDo / Switch profile: A right selects,
+B bottom goes back, Y left and X top. Select it explicitly for Switch-style pads.
+The separate PS4 / Xbox XInput profile retains its existing arrangement.
+Minus + Plus held returns to Studio; Minus + R3 cycles shaders;
+Minus + L3 opens the MAME menu. The receiver's input mode must match testing.
+
+Master System (.sms) and Game Gear (.gg) use the existing PicoDrive core on USB.
+PC Engine HuCard (.pce) uses the new optional Beetle PCE Fast USB pack.
+CD images and SuperGrafx are outside this test build's supported import routes.
+The new systems have menu, header, carousel and loading-screen graphics.
+Install the P40 optional packs even if P39 packs are already on the stick.
+
+Local checks cover ARM launch/return, controller bridges, reset/save states,
+shader persistence/rendering, shutdown navigation and Windows collection tools.
+Physical console acceptance remains pending. No console was flashed by packaging.
+The supported firmware installation target remains the 2600+ Pac-Man Edition
+with official Standard 2.0.1.7 input. Existing firmware safety checks remain.
+
+Video artwork is a future investigation, not a P40 feature. Decoder availability,
+preview limits and scrolling performance need separate testing. Existing videos
+on a stick may be reusable through a future index rebuild without copying ROMs;
+that import path has not been implemented yet.
+
+Built for couch-compliant beer buddies: choose another game without leaving
+the couch. Controller and performance details are in the accompanying guides.

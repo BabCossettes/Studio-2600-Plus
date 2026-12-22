@@ -1,18 +1,19 @@
-USB CONTROLLERS AND INTERNAL-LIBRARY PLAY - P39
+USB CONTROLLERS AND INTERNAL-LIBRARY PLAY - P40
 
 A ROM stick is not required for a USB gamepad receiver.
 
 1. Connect a powered OTG adapter and the USB gamepad receiver. Pair a Bluetooth
    controller with its receiver using the receiver's own instructions.
-2. Open Settings > Controllers > Enable USB controllers / no ROM stick.
+2. Open Settings > Controllers > Enable USB stick / controllers.
    The console switches its external USB port to host mode without scanning
    for a disk. The internal DB9 controller path remains available.
-3. Optionally set USB controller startup to Automatic. This choice is saved
+3. Optionally set USB stick / controller startup to Automatic. This choice is saved
    separately and enables host mode after boot when no PC USB link is detected.
    Manual uses the Enable action each boot. Automatic is Off by default.
 4. For F710, select USB gamepad profile: Logitech F710 (X mode).
    For the tested 8BitDo Adapter 2 output mode, select
-   USB gamepad profile: 8BitDo / Xbox 360 XInput.
+   USB gamepad profile: 8BitDo / PS4 / Xbox XInput, or
+   8BitDo / Switch (A right, B bottom) for the tested Switch-style pad.
    This receiver identifies as Microsoft X-Box 360 pad (045e:028e, xpad).
 5. Launch an internal game normally. Use a hub if USB storage is also wanted.
 
@@ -35,15 +36,15 @@ Hold Back + Start for one second to return to the library. RB/R1 resets
 Back + R3 cycles shaders. Back + L3 opens the MAME menu; L3 alone does not.
 On 2600, Back+LB / Back+RB toggle left/right difficulty switches.
 The PS4 pairing produces the same reported USB layout as the Switch-style
-controller. Confirm gameplay actions after selecting the P39 profile. Do not enable the profile for another
+controller. Confirm gameplay actions after selecting the P40 profile. Do not enable the profile for another
 receiver mode unless its diagnostic report confirms the same layout.
 
-P39 INPUT EVIDENCE
+P40 INPUT EVIDENCE
 
 The 8BitDo Adapter 2 with the supplied third-party Switch-style controller
 reported eight axes and eleven buttons through the xpad driver. Both sticks,
 D-pad, triggers, face/shoulder/system buttons and L3/R3 produced events.
-The P39 profile uses that observed layout. The PS4 pairing reports the same eight-axis/eleven-button layout, with input
+The P40 profile uses that observed layout. The PS4 pairing reports the same eight-axis/eleven-button layout, with input
 for all gameplay controls including L3/R3. A separate PS/Home test recorded
 two complete Guide-button presses/releases (index 8, code 316), with no
 receiver disconnect during the 40-second input capture. Home remains
@@ -51,6 +52,13 @@ unassigned and is not required by the profile. Touchpad clicks/swipes produced
 no joystick events; 8BitDo documents both touchpad movement and clicking as
 unsupported: https://support.8bitdo.com/Manual/USB-Adapter-2/ps4-windows.html
 Touchpad paddle/trackball/spinner input would require a different connection
-that exposes touch data, followed by separate driver and mapping work. P39 gameplay
+that exposes touch data, followed by separate driver and mapping work. P40 gameplay
 acceptance remains for testing after installation.
 No generic claim for all third-party Switch controllers is made.
+
+P40 PROFILE AND SHADER CHANGES
+Controllers includes a separate 8BitDo / Switch profile: A right selects,
+B bottom goes back, Y left and X top. Select it explicitly for Switch-style pads.
+The separate PS4 / Xbox XInput profile retains its existing arrangement.
+Minus + Plus held returns to Studio; Minus + R3 cycles shaders;
+Minus + L3 opens the MAME menu. The receiver's input mode must match testing.

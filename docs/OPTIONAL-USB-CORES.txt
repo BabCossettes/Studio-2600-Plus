@@ -1,47 +1,17 @@
-OPTIONAL USB CORE PACKS - P39
+OPTIONAL USB CORES - P40
+Extract the full ZIP. Install P40 firmware, then open Setup > Optional USB cores.
+Select Game Boy/Color, Atari Lynx and/or PC Engine and install the selected packs
+to the FAT32 destination. P40 reads .studio-core-packs/p40 at the USB root;
+install these packs again when upgrading from P39. Never rename an older pack.
 
-1. Extract the complete P39 ZIP and install P39 on the console.
-2. Open Setup, select the FAT32 USB destination, and choose Optional USB cores.
-3. Check Game Boy/Color, Lynx, or both, then Install selected USB packs.
-4. Put uncompressed .gb/.gbc games under Roms/Game Boy or Roms/Game Boy Color,
-   and headered .lnx games under Roms/Atari Lynx. Existing folder names also work.
-5. Lynx requires the user's own 512-byte lynxboot.img in bios/lynxboot.img at
-   the USB root (not inside Roms). MD5: fcd403db69f54290b51035d82f835e7b.
-   Supplying a BIOS folder during USB preparation maps this filename there.
-6. Safely eject the stick, connect the powered OTG adapter, then launch games
-   from the console USB library. The new handhelds are USB-only in P39.
+Put .gb/.gbc, headered .lnx or HuCard .pce games in the appropriate Roms folder.
+GB/GBC and PC Engine HuCards require no BIOS in this build. Lynx requires the
+user's own 512-byte bios/lynxboot.img at the USB root, MD5
+fcd403db69f54290b51035d82f835e7b. No ROMs or BIOS files are included.
+PC Engine CD/disc images are not supported by this import route.
 
-Pack layout: USB root/.studio-core-packs/p39/gambatte_libretro.so and/or
-handy_libretro.so. These files stay on USB; only the selected verified core
-is staged in RAM for a launch. No new cores occupy the application partition.
-Keep the fixed P39 files intact; other builds are refused. Setup preserves a
-conflicting existing file and explains how to replace it deliberately.
-
-Gambatte supports Game Boy and Game Boy Color with high-level startup; a
-Game Boy BIOS is not required. Network link play is not included in this build.
-Handy supports headered Lynx cartridges and requires the validated Lynx BIOS.
-Ordinary two-button pads play basic controls; a multi-button pad is useful for
-Start/Select. On Lynx, LB/RB are Option 1/2, Start pauses, and Back rotates. Existing NES/SNES combo settings also apply to
-the handhelds. The F710 X profile retains Back + Start to return to the menu.
-Lynx reset uses Back + RB; RB alone does not reset a game.
-Core options are saved separately from NES and SNES.
-
-Loading screens identify the handheld and show its console artwork. Existing artwork/screenshot references use the same
-USB artwork preparation workflow as the built-in systems.
-
-Start with shaders Off to assess performance. Bilinear filtering is a lighter
-alternative. Test physical controls, rotated Lynx games, sound and speed on
-the console; automated ARM checks are not hardware performance measurements.
-
-Source-built components:
-Gambatte: https://github.com/libretro/gambatte-libretro
-Handy: https://github.com/libretro/libretro-handy
-Core documentation: https://docs.libretro.com/library/gambatte/
-https://docs.libretro.com/library/handy/
-Corresponding modified source, upstream notices, build scripts and pins are
-included with this distribution. ROMs and BIOS bytes are excluded.
-
-P39's Gambatte core caches exact colour conversions to reduce repeated work
-in palette-heavy GBC scenes. Reinstall the P39 Game Boy/Color USB pack after
-upgrading from P38; old packs are preserved in their own version folder.
-Console performance still needs checking with Cannon Fodder and other games.
+Master System .sms and Game Gear .gg use PicoDrive already in P40 firmware;
+no additional USB core pack is needed. These new systems are USB-only.
+Safely eject, connect the powered OTG adapter and browse the USB library.
+Binary integrity is verified before a selected optional core is staged in RAM.
+Source, licence notices and build instructions are supplied in docs.

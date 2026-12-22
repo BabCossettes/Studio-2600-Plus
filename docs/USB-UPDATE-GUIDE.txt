@@ -1,0 +1,66 @@
+STUDIO 2600+ P40.2 - BIOS IMPORT FIX AND USB UPDATE TOOL
+
+Extract the complete ZIP and run Studio 2600+ Setup P40.2.exe.
+Choose Update USB stick for an existing library.
+
+P40.2 BIOS IMPORT FIX
+The optional BIOS source now imports only supported Atari/Coleco/Lynx/JiffyDOS
+filenames (including documented aliases), plus MAME samples inside explicit
+mame2003/samples or mame2003-plus/samples directories. ZIP archives directly
+inside samples and WAV files in its game subfolders are supported. Known BIOS
+file sizes are checked before copying. Existing runtime checksum checks remain.
+ROM folders, games, artwork, XML and other unrelated files are skipped and
+reported. If a BIOS source contains no supported files, preparation stops before
+copying; choose the correct source or leave the BIOS field blank. The same
+filter protects an embedded top-level bios folder in a ROM collection.
+A mixed parent containing games and lynxboot.img therefore imports only the
+supported BIOS file through the BIOS input, rather than duplicating the games.
+This tool does not automatically remove old duplicate folders on other sticks.
+
+
+1. Choose the FAT32 USB drive root, for example E:\.
+2. Choose Add folders, browse to the parent containing the system folders,
+   then check several folders and choose Add checked folders.
+3. Check the destination column: Sega Game Gear becomes Roms/Sega Game Gear.
+   Each folder keeps its own gamelist.xml and images. Existing unrelated
+   root-level lists are preserved; no new master list is created at the root.
+4. Leave Update installed optional cores enabled to install this package's
+   matching versions of detected packs. Check additional packs to add them.
+5. Preview update shows additions, identical files, metadata merges and
+   conflicts. Different ROM/image files are kept by default. Check Replace
+   only for specific conflicting files you intend to replace. Managed core
+   replacements are checked initially and may be unchecked.
+6. Apply update, then safely eject the stick in Windows.
+
+Only selected system folders are scanned for artwork. Unrelated library
+folders are not scanned, hashed or rebuilt. Existing saved scans are updated
+with the selected folders' results without rescanning the rest of the stick.
+If no saved whole-library scan exists, the tool does not create an incomplete
+one. The artwork browser may need its normal initial scan later.
+
+Metadata merges retain existing games and nonempty fields, add missing games,
+and fill missing fields. Existing PNG/JPEG artwork is referenced directly;
+oversized images receive previews. Unique filename image matches can be used
+without gamelist.xml or a scraper account. Ambiguous/bad images are reported.
+Only .studio-media original imports are copied; generated .studio-tv data is
+rebuilt in the selected destination folders. Images referenced outside a
+selected source folder must be brought into that folder for transfer.
+
+To refresh artwork already on the stick, add the system folders from its
+Roms directory. That in-place path skips ROM copying. Core-only updates work
+with no folders selected. Earlier core-pack directories remain for rollback.
+
+Core updates use verified versions bundled in this package, not untested
+downloads from upstream. Built-in cores are updated with console firmware.
+P40.2 changes the PC tools only. If P40 is installed, no console reflash is
+needed. The included console installer and firmware are unchanged P40; its
+boot, partition and official-image safeguards remain enabled. The tested
+installation target remains the yellow 2600+ Pac-Man Edition on 2.0.1.7.
+
+The original Prepare USB stick workflow remains available for new complete
+collections. For adding system folders to an existing stick use Update.
+P40 features remain documented in P40-CHANGES.txt. Video artwork playback
+is still a future investigation. Automated tests use isolated temporary folders. No console was flashed.
+Physical acceptance is pending.
+
+For couch-compliant beer buddies: choose the next game without leaving the couch.

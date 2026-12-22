@@ -1,9 +1,7 @@
-# P39 test status
+# Test status — P40.2
 
-Fresh PC, native SDL, ARM supervisor and optional core tests pass. Installer reconstruction and structural GPT/boot safeguards remain enabled. See P39-VALIDATION.txt for evidence and GBC-PERFORMANCE.json for the non-hardware benchmark.
+Console feedback confirms P40.2 is working well on the tested yellow 2600+ Pac-Man Edition, including the improved USB updater. Broader hardware, artwork-library and per-game performance testing remains open.
 
-On the physical Pac-Man console running P38, both tested controllers paired through the 8BitDo Adapter 2 report the same xpad layout (eight axes, eleven buttons). PS4 Guide events were separately captured; touchpad clicks/swipes produced no joystick events. USB-INPUT-EVIDENCE.json contains sanitized summaries only.
+P40.2 Windows BIOS/update tests and regression suites pass; P40 ARM supervisor, rendering, shader persistence and synthetic SMS/GG/PCE core smoke tests pass. See [P40 validation](P40-VALIDATION.txt), [P40.1 validation](P40.1-VALIDATION.txt) and [P40.2 validation](P40.2-VALIDATION.txt). GB/Lynx binary and P39 palette/game benchmark evidence are retained unchanged and labelled inherited; no new game-speed benchmark is claimed.
 
-Console feedback confirms P39 is working well on the tested yellow Pac-Man Edition, including the controller additions and visibly faster GBC play. Tested GBC gameplay still requires shaders Off for full speed. Artwork transfer across varied existing libraries remains open for community testing; report problems with the source layout and affected filenames, without sharing ROMs or BIOS files.
-
-The automated validation bundled in the immutable ZIP was recorded before these console results and therefore still labels hardware acceptance as pending. These later results update that status without changing the tested binaries. Other console revisions remain unvalidated.
+Some validation files were generated before positive console feedback and still label physical acceptance as pending. The tested package remains unchanged. Broader hardware, receiver modes, artwork layouts and per-game performance remain for community testing. No 7800+ compatibility claim is made.

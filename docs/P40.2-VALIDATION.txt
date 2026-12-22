@@ -1,0 +1,40 @@
+P40.2 fresh PC validation; isolated synthetic folders only. P40 console/core evidence is inherited unchanged.
+
+bios-tests.log
+PASS BIOS mixed-parent regression: only supported BIOS copied, ROM/art/XML folders excluded, skipped-file summary, read-only planning and no-supported-BIOS rejection
+PASS BIOS allowlist: Atari/Coleco/Lynx/Jiffy aliases, known size checks, nested case-insensitive MAME ZIP/WAV sample mapping, duplicate reuse and unrelated files excluded
+PASS embedded bios regression and destination-root/cancellation guards; ordinary ROM preparation remains separate
+
+update-tests.log
+PASS multi-folder update: scoped Roms destinations, separate gamelists, automatic existing-image matching, native screenshot/art references, cached inventory merge, unselected invalid metadata/ROM/artwork untouched and read-only preview
+PASS incremental conflicts: preserve by default, explicit verified replacement, repeat reuse, metadata merges without losing games/titles, cancellation and stale-preview refusal
+PASS core-only updates: installed-version detection, all current pack hashes, opt-in new PCE core, selectable damaged-core replacement and older packs retained; in-place folder update supported
+PASS rendered Update USB form: multi-folder queue and destination columns, duplicate suppression, core choices and visible action buttons, virtual preview and multi-folder picker
+
+build.log
+PASS SNES extension/size validation, internal catalogue roundtrip, scraper routing and selectable live shader combo.
+PASS internal-game removal: changed-catalogue refusal, confirmed empty activation before GC, retained BIOS/options and no broad userdata deletion.
+PASS all-file validation, named 7800/Coleco/read errors, opt-in strict behavior, automatic exclusion, all-invalid selection, valid files after invalid files, and source-file integrity.
+PASS settings-only optional backup, explicit space reclamation, retained-object recovery after interruption, cancellation before deletion, add/merge without removing games, old combo migration and selectable Coleco keypad actions.
+PASS folder/core metadata roundtrip, options, corrupt catalogue rejection, console inventory readback, verified backup before transfer, SHA-addressed object reuse/deduplication, low-space refusal before upload and fixed protocol bounds.
+PASS full 20 KiB export, embedded NUL/control visibility, lossless raw appendix, missing footer, offset/length validation, partial capture and direct file roundtrip
+PASS USB curator: non-mutating preview, validation, add/reuse/explicit replace, conflict and duplicate paths, path bounds, source/destination/manifest changes, cancellation cleanup, metadata preservation, private-path-free manifest and >40 MiB destination planning.
+PASS saved Windows collection listing and corrupt-cache fallback
+PASS scraping through collection and system entry points uses the same gamelist
+PASS system gamelist authority despite newer root XML and consistent repeat scraping
+PASS supported artwork repairs despite unsupported filename, named exception report and retained legacy dependency
+PASS one-time repair verification, legacy archive and repeat operation
+PASS mixed root and system artwork standardization, screenshots and repeat operation
+PASS nested gamelist/image resolution with stale root paths, existing metadata reuse without scraping, console thumbnails and bounded description records.
+PASS live-quota parsing and limits, Console BMP generation/cache/cancel, reserved BIOS-folder exclusion and verified USB-only sample add/reuse/conflict handling.
+PASS scraper scopes/subsets, real grid checkboxes, API parsing, hashes/system IDs, metadata preservation, resume, filename collision-safe artwork, cancellation with partial metadata, secret-free outputs, XML/media URL guards and private configuration import.
+
+setup-tests.log
+PASS setup: nested folders, opaque files, sample-path mapping, verified copy/reuse, conflict preservation, cancellation and recursive-destination refusal; standard form rendered.
+
+layout-tests.log
+PASS folder browsing and read-only pick-list inspection during active asynchronous scrape
+PASS Standard/Advanced diagnostic separation, unclipped setup buttons at supported widths, scraper-only controls and rendered layouts.
+
+progress-tests.log
+PASS P40 real WinForms queued progress: 350-ROM scan reports counts 200/300, indeterminate scan, bounded artwork percentages, 200-percent defense, late-callback suppression, invalid screenshot isolation, valid refs/metadata, complete verified ROM copy and repeat reuse.

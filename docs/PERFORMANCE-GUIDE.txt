@@ -88,13 +88,17 @@ scene, shader and frameskip settings with no accessories, F710 only, stick
 only, then both. Do not compare different title screens and gameplay scenes.
 No accessory-specific slowdown has been established by these measurements.
 
-P39 GAME BOY COLOR
+P40 GAME BOY COLOR
 
 Gambatte's exact colour-conversion cache reduces repeated palette work. A
 private Cannon Fodder comparison over the first 1200 frames showed identical
 video, audio and serialized game state with roughly 17 percent less elapsed
 work in the recorded ARM-on-PC sample. This does not measure console FPS.
-Reinstall the P39 Game Boy/Color USB pack to use this build after upgrading.
+Reinstall the P40 Game Boy/Color USB pack to use this build after upgrading.
 Start with shaders Off when checking console performance. Core colour
 correction and audio resampling also affect work; the cache retains accurate
 colour results. Full-speed playback is not guaranteed for every GBC intro.
+
+P40: GBC LCD-lite renders at native resolution with one texture sample.
+Physical performance testing is pending. Saved core shaders override defaults
+while enabled in Video settings. Select Off in game for maximum performance.
