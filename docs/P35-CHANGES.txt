@@ -45,5 +45,3 @@ folder assignment and scoped removal using simulated transfers; ARM supervisor,
 SDL rendering, actual core reset and application reconstruction checks provide
 additional coverage. Physical P35 game/controller/USB acceptance is pending.
 P34's installer safeguards and one-second, ROM-folder-only fast scroll remain.
-
-Post-package console feedback: vector Restart no longer crashes; Choplifter still crashes but full-folder browsing recovers correctly. Filters, internal folder creation and library removal work correctly. These results cover the tested Pac-Man console, not all games or hardware.

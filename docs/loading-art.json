@@ -1,0 +1,72 @@
+[
+  {
+    "slot": 0,
+    "source": "atari 2600.png",
+    "bytes": 16722,
+    "width": 320,
+    "height": 179
+  },
+  {
+    "slot": 1,
+    "source": "atari 7800.png",
+    "bytes": 13494,
+    "width": 320,
+    "height": 154
+  },
+  {
+    "slot": 2,
+    "source": "nes.png",
+    "bytes": 11404,
+    "width": 320,
+    "height": 165
+  },
+  {
+    "slot": 3,
+    "source": "atari 5200.png",
+    "bytes": 13598,
+    "width": 320,
+    "height": 200
+  },
+  {
+    "slot": 4,
+    "source": "atari 800.png",
+    "bytes": 18785,
+    "width": 320,
+    "height": 197
+  },
+  {
+    "slot": 5,
+    "source": "sega genesis.png",
+    "bytes": 12427,
+    "width": 320,
+    "height": 134
+  },
+  {
+    "slot": 6,
+    "source": "colecovision.png",
+    "bytes": 21665,
+    "width": 320,
+    "height": 152
+  },
+  {
+    "slot": 7,
+    "source": "commodore 64.png",
+    "bytes": 14995,
+    "width": 320,
+    "height": 154
+  },
+  {
+    "slot": 8,
+    "source": "mame.png",
+    "bytes": 14070,
+    "width": 131,
+    "height": 240
+  },
+  {
+    "slot": 9,
+    "source": "snes.png",
+    "bytes": 15169,
+    "width": 320,
+    "height": 158
+  }
+]

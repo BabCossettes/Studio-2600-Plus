@@ -1,7 +1,9 @@
-# Test status — P40.2
+# Test status — P43.1
 
-Console feedback confirms P40.2 is working well on the tested yellow 2600+ Pac-Man Edition, including the improved USB updater. Broader hardware, artwork-library and per-game performance testing remains open.
+Console feedback on the tested yellow 2600+ Pac-Man Edition confirms GBA folder browsing and game launches, good GBA performance with shaders in the games tried, and working manual zoom/pan. This is user testing, not an all-game benchmark or validation of other console editions.
 
-P40.2 Windows BIOS/update tests and regression suites pass; P40 ARM supervisor, rendering, shader persistence and synthetic SMS/GG/PCE core smoke tests pass. See [P40 validation](P40-VALIDATION.txt), [P40.1 validation](P40.1-VALIDATION.txt) and [P40.2 validation](P40.2-VALIDATION.txt). GB/Lynx binary and P39 palette/game benchmark evidence are retained unchanged and labelled inherited; no new game-speed benchmark is claimed.
+Fresh P43.1 ARM regressions cover 16/32 MiB GBA folder scans and cache reuse, idle USB/internal menu crashes, invalid generated views and recovery to Studio. The real menu renderer accepts those entries in Default and standard interfaces. Existing controller/search/full-folder crash recovery regressions, Windows tests and official-image/GPT/boot/write-range installer checks pass.
 
-Some validation files were generated before positive console feedback and still label physical acceptance as pending. The tested package remains unchanged. Broader hardware, receiver modes, artwork layouts and per-game performance remain for community testing. No 7800+ compatibility claim is made.
+[P43.1 validation](P43.1-VALIDATION.txt), [P43 validation](P43-VALIDATION.txt), [P42/manual validation](P42-VALIDATION.txt), [P42.1 batch fixes](P42.1-VALIDATION.txt) and [P41 routing/scraping validation](P41-VALIDATION.txt) distinguish fresh and inherited evidence. Small synthetic ROM tests are not all-game performance benchmarks.
+
+Some documents inside the immutable ZIP still say hardware acceptance is pending; the feedback above arrived after packaging. Broader libraries, PDF layouts, saves, game/controller combinations and long sessions remain for community testing. Menu recovery is covered by automated fault injection; no claim is made that every physical failure has been reproduced. No 7800+ or other-edition compatibility claim is made.

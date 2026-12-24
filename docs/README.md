@@ -1,5 +1,5 @@
 # Project documentation
 
-[P40.2 release notes](RELEASE-P40.2.md) · [USB updater](USB-UPDATE-GUIDE.txt) · [test status](TESTING.md) · [controllers](USB-CONTROLLERS.txt) · [optional USB cores](OPTIONAL-USB-CORES.txt) · [artwork](SCRAPER-GUIDE.txt) · [performance](PERFORMANCE-GUIDE.txt).
+[P43.1 release notes](RELEASE-P43.1.md) · [USB manuals](USB-MANUALS.txt) · [USB updater](USB-UPDATE-GUIDE.txt) · [test status](TESTING.md) · [controllers](USB-CONTROLLERS.txt) · [optional cores](OPTIONAL-USB-CORES.txt) · [artwork](SCRAPER-GUIDE.txt) · [performance](PERFORMANCE-GUIDE.txt).
 
-Historical changes and diagnostic documents remain for reference. Use the current README and release notes for the current package.
+Historical notes remain for reference. Use the current README/release notes for installation and current features.

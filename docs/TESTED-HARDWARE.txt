@@ -1,0 +1,7 @@
+Owner-reported hardware, December 19, 2026:
+2600+ Pac-Man Edition with USB-C OTG adapter Amazon ASIN B0CG39H8ZV:
+USB stick and Logitech F710 X-mode receiver work together.
+https://www.amazon.ca/dp/B0CG39H8ZV
+This records that tested combination; it does not establish other consoles,
+Bluetooth receivers or every revision of the adapter. DIY Bluetooth receiver
+firmware remains a separate postponed project.

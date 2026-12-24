@@ -1,0 +1,27 @@
+The P5 frontend/Plus Settings bridges are GPL-3.0-or-later, with their complete
+source in Studio-Sources.zip. They observe the exact pinned frontend/launcher
+without rewriting its executable code and refuse unknown executable builds.
+
+The installer reconstructs an application image from the user's verified
+original Atari firmware. The official Atari image is not bundled. The installer
+has current Studio and original Atari targets and writes only the allowlisted
+application partition; userdata, partition table, boot/recovery and MCU are not
+flashed. No games, test ROM fixtures or imported personal BIOS are packaged.
+VICE contains upstream embedded machine ROM data, distributed with that source.
+
+ThirdPartySources contains exact pinned VICE and MAME 2003-Plus source archives,
+plus the existing baseline sources. Studio-Sources.zip holds local additions,
+patches, build scripts, manager and updater code. Existing notices apply to each
+component. VICE is GPL-2.0-or-later; see its COPYING and component notices.
+MAME 2003-Plus carries classic MAME non-commercial and individual file licenses;
+see MAME2003-PLUS-LICENSE.md. It is unsuitable for inclusion in a paid package
+without resolving the relevant permissions. Local new-core bridge additions
+are MIT-licensed; they do not change upstream licenses.
+
+Core sources:
+https://github.com/libretro/vice-libretro
+https://github.com/libretro/mame2003-plus-libretro
+Exact revisions and archive hashes are in the accompanying pin JSON files.
+No claims of affiliation with Atari, VICE, MAME or Libretro are made.
+
+SNES: Snes9x 2005 and Snes9x 2002 cores; exact upstream revisions are in SNES-PROVENANCE.json. See SNES9X2005-COPYRIGHT.txt, SNES9X2002-COPYRIGHT.txt and ThirdPartySources/snes9x2005-source.tar.gz. Snes9x restricts commercial use. Studio bridge additions retain their MIT license.

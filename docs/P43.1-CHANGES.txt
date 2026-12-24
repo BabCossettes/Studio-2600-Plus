@@ -1,0 +1,8 @@
+P43.1 - GBA folder browsing and Studio recovery
+
+Fixes the menu catalogue and saved-folder cache limits for GBA files up to 32 MiB. Other core size limits remain unchanged.
+Menu crashes and invalid generated menu catalogues return to the Studio library root rather than launching the inserted cartridge. Recovery retries are paced if the menu cannot restart. Active USB work is cancelled before recovery.
+Existing prepared artwork/manual pages and P43 optional cores are reused. No scraping, copying or manual preparation is required for this correction. Install the P43.1 console firmware.
+Fit remains the default for manuals; P43 zoom/pan and all other features are retained.
+GBA physical console performance and recovery acceptance remain pending testing.
+Still couch-compliant beer buddies!

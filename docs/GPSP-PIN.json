@@ -1,0 +1,7 @@
+{
+  "bytes": 675336,
+  "sha256": "8b3b184d98551ef5d7a2b448bafa75cfaed4638caf804975ad492fe6dfe6db3e",
+  "commit": "6d362f608b1ea758062c8a0720f921946229ecf6",
+  "dynarec": "ARMv7",
+  "studio_bridge": true
+}

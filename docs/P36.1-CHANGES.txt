@@ -1,0 +1,23 @@
+P36.1 - PC ARTWORK IMPORT FIX
+
+A corrupt or unsupported image must not abort internal library analysis.
+P36.1 skips that individual image, keeps the ROM and its description, and
+shows the skipped count in storage analysis and transfer completion.
+Full filenames and reasons appear under Transfer details.
+
+Image signatures are checked before decoding. A web-server error page saved
+with a .png extension is reported clearly. Decoder errors, missing files and
+unreadable artwork are isolated to the affected image. Source files are not
+modified or deleted. Valid images and following games continue processing.
+
+The Windows tools are updated; the included console firmware is identical to
+P36. If P36 is already installed, no new console flash is required.
+Run Studio 2600+ Setup P36.1.exe or Advanced/Studio 2600+ Advanced P36.1.exe,
+then reopen the source folder and retry Analyze storage / transfer.
+
+Validation includes synthetic HTML-as-PNG, truncated PNG and missing-image
+regressions plus read-only preparation of 173 actual collection entries:
+172 images, 173 information records and one skipped screenshot. File hashes
+verified that the source metadata and images remained unchanged.
+No console transfer, firmware flash, GitHub publication or card write was
+performed during this fix. Core and firmware behavior remains P36.

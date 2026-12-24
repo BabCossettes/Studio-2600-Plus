@@ -15,3 +15,10 @@ no additional USB core pack is needed. These new systems are USB-only.
 Safely eject, connect the powered OTG adapter and browse the USB library.
 Binary integrity is verified before a selected optional core is staged in RAM.
 Source, licence notices and build instructions are supplied in docs.
+
+P43 adds optional Game Boy Advance / gpSP. Install its pack under p43; older
+p40 GB/Lynx/PCE packs remain valid. Only uncompressed .gba is recognised as GBA;
+zip remains the arcade route. ROMs are USB-only and at most 32 MiB. Use the new
+firmware and PC tools together. Effects start Off. Use Back+RB for reset with
+F710, preserving RB for GBA R. Console feedback reports good GBA performance, including shaders, in the games
+tried on the tested Pac-Man Edition; this does not establish every game. Source/build pins: GBA-Core-Sources-P43.zip.

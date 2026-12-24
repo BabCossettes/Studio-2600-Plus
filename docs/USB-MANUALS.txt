@@ -1,0 +1,46 @@
+USB MANUALS - P43.1
+
+1. Extract the complete release, including Manual Tools beside Setup.
+2. Use Setup -> USB manuals... and choose the USB system/ROM folder (for example
+   E:\Roms\Atari 7800). A whole collection can also be reviewed.
+3. Choose the source PDF folder. The Retrokit parent with atari2600/atari5200/
+   atari7800 children can be used; known system names help keep matches scoped.
+4. Find / review manuals. Existing valid gamelist <manual> links take priority.
+   Review filename/language matches. Double-click a PDF cell to choose a file.
+   Check only intended mappings. Multiple candidates are not chosen randomly.
+5. Layout fit = full pages; sections = larger reading sections with overlap;
+   spread = left/right halves of each PDF page, only for suitable booklets.
+   Start with fit and use sections when text is small on the actual TV.
+6. Prepare checked manuals. Completed work is retained if cancelled. Repeating
+   preparation reuses the cache unless the document/layout changes. Leave at
+   least 100 MiB free during preparation. Safely eject the USB stick afterward.
+7. Install P43.1 firmware. In console appearance/library settings cycle Game
+   selection to Details + USB manuals. Select a USB game with FIRE.
+   RIGHT opens the available manual full-screen. LEFT/RIGHT turns pages.
+   At Fit, FIRE returns to details. Controller Back returns directly. FIRE in
+   game details plays the game.
+
+Manuals are optional; no PDF collection is supplied. The USB manual tool can
+also use other readable, unencrypted PDFs. Original PDF/source files stay intact.
+Prepared pages have bounded resolution; poor scans/small text cannot always be
+made readable. Review spread/section layouts rather than assuming all booklets
+use the same layout. No OCR or online manual lookup/download is performed.
+
+Generated pages are in the system .studio-media/manuals/v1 directory, indexes
+and ROM references in .studio-tv/v42/manuals, and PDFs in manuals. Keep original
+PDFs plus the gamelist links so Update USB stick can rebuild missing caches.
+Do not delete those caches until ready to prepare again. Update acts only on
+selected system folders; opening an artwork collection does not render PDFs.
+Internal libraries do not copy manuals or pages. Reading manuals for internal
+ROMs through a separate USB link is not implemented in P43.
+
+The renderer runs as a separate process. Invalid/encrypted/oversized PDFs or
+conversion limits leave a named error; completed manuals remain available.
+Renderer licences, version/pins and original upstream wheel are included.
+
+P43 FULL-SCREEN ZOOM/PAN
+Fit on entry. Hold FIRE and tap UP to cycle Fit, 2x, 3x; FIRE+DOWN resets Fit.
+Directions pan while zoomed. Return to Fit to turn pages with LEFT/RIGHT.
+FIRE click resets Fit when zoomed; at Fit it returns to details. Controller
+Back returns directly. Existing prepared pages work; zoom cannot add detail
+beyond their cached resolution. No interactive PDF parsing is performed.

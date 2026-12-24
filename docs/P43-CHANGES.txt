@@ -1,0 +1,36 @@
+P43 - GBA AND MANUAL ZOOM/PAN
+
+New optional USB gpSP core: pinned upstream source, ARMv7 dynarec and Studio
+Start/Select/Reset controller bridge. Explicit .gba header/complement validation
+and a per-core 32 MiB USB loading bound; other core limits and firmware install
+protections remain unchanged. Raw source ROM files are preserved. Header/core
+hash failures stop launch. Invalid/missing/tampered core files are refused.
+
+GBA header/list/carousel/loading artwork uses a new original handheld drawing
+and transparent outlined GBA wordmark. Existing header assets remain. GBA uses
+independent RetroArch options and remembered shaders. Effects start Off unless
+an explicit per-GBA override is saved. Previous shader-store files migrate.
+
+F710/multi-button input uses the current profiles. GBA reserves both shoulder
+buttons for gameplay; reset is Back + RB (as for Lynx), not RB alone. Start and
+Select work through the bridge. Back + Start remains return-to-menu; Back + R3
+cycles shaders. Nintendo-style face positions are used by the core.
+
+Full-screen manual reading starts in Fit. Hold FIRE + tap UP cycles Fit/2x/3x;
+FIRE + DOWN selects Fit. Direction input pans while zoomed, with bounded edges;
+LEFT/RIGHT changes pages at Fit. FIRE alone resets Fit when zoomed, then closes
+at Fit. Controller Back closes directly. Fit is restored on re-entry. Panning
+is display-only: no PDF/source changes or regenerated caches are needed.
+
+P42.1 PC manual fixes (rounding, continued failures, bulk selection/layout) and
+all prior USB/manual/artwork functionality remain. gpSP source/licences/build
+pins are included. The GPL upstream open-source BIOS replacement is included;
+no proprietary BIOS or game ROM is distributed. GBA wireless/multiplayer/link
+features are not integrated or advertised.
+
+Validation: ARM core frames/reset/state and live Start/Select/Reset/status
+bridge pass on synthetic content; ARM supervisor discovery, validated staging,
+launch/return and PC 32 MiB/USB-only checks pass. Manual zoom/pan/Fit/return and
+existing menus are tested with isolated fixtures. Physical console game speed,
+saves, shaders, controls and compatibility still require user testing. QEMU
+functional success does not establish console frame rate.

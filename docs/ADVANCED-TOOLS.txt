@@ -1,0 +1,4 @@
+Advanced/Studio 2600+ Advanced P41.exe retains storage health, controller startup details, USB test/report retrieval, report export, internal transfers, BIOS/combos and ROM validation.
+Console diagnostics: Settings > Advanced settings. Prepare to power off is first on the Studio home menu and is also available in Settings.
+Console storage maintenance includes a verified FAT checker. Read-only Storage health remains observational; only an explicit maintenance check runs fsck. A clean internal repair check skips USB backup/writeback; an actual repair requires a verified USB preimage backup.
+Internal-library limits and features are described in INTERNAL-LIBRARY-GUIDE.txt.

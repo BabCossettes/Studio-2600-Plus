@@ -1,0 +1,37 @@
+{
+  "build": "P31",
+  "device": "owner-tested 2600+ Pac-Man Edition",
+  "shaders": "Off",
+  "frameskip": "Off",
+  "method": "read-only serial frame-counter snapshots, about ten seconds per scene",
+  "samples": [
+    {
+      "game": "Super Nova",
+      "scene": "title/attract",
+      "fps": 59.81302507875828
+    },
+    {
+      "game": "Super Nova",
+      "scene": "ship selection",
+      "fps": 30.00570580631264
+    },
+    {
+      "game": "Yoshis Island",
+      "scene": "user-selected slow screen",
+      "fps": 34.19336107219659
+    },
+    {
+      "game": "Super Mario RPG",
+      "scene": "scene changed during capture; both USB stick and F710 disconnected",
+      "fps_over_entire_sample": 44.0943777078125,
+      "fps_by_two_second_interval": [
+        60.035198488025934,
+        59.94774654672254,
+        38.39652564607324,
+        32.46949392653196,
+        30.000055082068346
+      ]
+    }
+  ],
+  "limitations": "P31 bridge tick is excluded from its run_us metric; no P32 firmware was flashed; these are game/scene samples, not universal speed claims"
+}

@@ -1,4 +1,4 @@
-INTERNAL LIBRARY - P37
+INTERNAL LIBRARY - P43
 
 Connect the console directly to the PC in normal mode. Open the internal
 library tool, select its serial port and Read console library.
@@ -41,3 +41,16 @@ an interruption can require re-uploading removed content. Keep source files.
 Use Prepare to power off before disconnecting power.
 
 Unreadable artwork is skipped individually; the game and description remain included. Review the skipped count in analysis/completion and full filenames/reasons under Transfer details.
+
+P43 ROM FORMATS
+For raw Atari 7800 .bin files, assign the Atari 7800 destination folder or
+keep them in a source folder named Atari 7800 or 7800. Headered .a78 files
+must have an ATARI7800 signature and a declared payload matching the file.
+Raw dumps should use .bin; malformed .a78 headers are reported explicitly.
+Genesis / Mega Drive .bin, .md/.gen and .smd cartridge formats include regular,
+512-byte copier-header, interleaved SMD and byte-swapped data. Strong valid
+headers identify the system; otherwise use Sega Genesis/Genesis/MegaDrive
+folders to prevent an ambiguous .bin falling back to Atari 2600.
+Internal transfers normalise supported Mega Drive formats in memory. Source
+files are never changed. USB transfers keep the originals; P43 firmware
+normalises its RAM staging copy. 32X remains unsupported.

@@ -1,0 +1,24 @@
+STUDIO 2600+ P42.1 - PC MANUAL PREPARATION FIX
+
+Extract the complete ZIP and run Studio 2600+ Setup P42.1.exe.
+P42 console firmware is unchanged. If P42 is installed, do not reflash.
+The included P42 installer is for users who have not installed P42 yet.
+
+Manual preparation now corrects a rounding error that could create a 1281-pixel
+page against the 1280-pixel limit. M.A.D., Obelix and Shootin' Gallery opened
+normally as PDFs but could hit this conversion bug; they were not too large.
+The supplied examples pass fit, sections and spread preparation after this fix.
+
+One failed manual no longer stops the batch. Its Status shows the error and
+following checked entries continue. Successfully prepared rows are unchecked;
+failed rows stay checked for retry. Existing completed pages are reused.
+Select all / Deselect all controls are available. Choose a layout and click
+Set layout for all to change every listed row, including currently unchecked
+rows. Review selections before preparing. Fit remains the default.
+
+No console zoom is added by this PC-only fix. P42 preview/full-screen/page
+controls are unchanged. See docs/USB-MANUALS.txt for the manual workflow.
+
+Original PDFs and existing completed manuals remain intact. No console or
+user USB stick was modified during local tests. Hardware acceptance pending.
+For couch-compliant beer buddies: choose the next game without leaving the couch.

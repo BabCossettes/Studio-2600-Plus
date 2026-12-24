@@ -1,0 +1,44 @@
+P42 CHANGES
+
+USB manuals are optional and stored only on the USB stick. The PC tool reviews
+existing gamelist manual references and system/language-scoped filename matches;
+ambiguous/unmatched items can be assigned a PDF by double-clicking the PDF cell.
+Only checked mappings are prepared. Names are suggestions for review, not a
+claim that every regional/clone manual will match automatically.
+
+A separate bounded 32-bit PDFium helper renders PDFs into cached JPEG pages.
+The console reads those pages with its existing image decoder; it does not
+parse PDFs. A per-ROM USB reference points to a shared document cache. Original PDFs already inside the system folder are referenced in place; external
+PDFs are copied once to its manuals folder and remain unchanged. No supplied
+manuals or ROMs are bundled with this release. Internal transfers exclude them.
+
+Game selection gains Details + USB manuals. Details offers a right-side preview
+and RIGHT opens full-screen reading in Default or standard interfaces. Left/
+Right turns pages; FIRE/Back returns to details. Page number and original PDF
+page/part are shown. Background artwork fetches pause while reading full-screen.
+Missing/invalid pages report unavailable; returning to details/game remains possible.
+
+PC layout modes: fit (whole page), sections (large overlapping horizontal
+reading sections), spread (reviewed left/right halves). Fit preserves aspect.
+The selected mode is retained with the gamelist manual link. Portrait fine print
+is still limited by TV resolution; sections can help. Spread mode is explicit
+because columns/foldouts must not be split blindly. No interactive zoom.
+
+Existing USB Update preparation rebuilds selected folders' referenced manuals
+when necessary, reusing complete cached pages; it does not convert PDFs merely
+because a collection is opened. PDF source limit 64 MiB; 256 PDF pages / 512
+prepared views maximum; per-document timeout/cancellation and bounded images.
+
+Refresh box art only is independent of broad metadata refresh. Existing names,
+descriptions, custom fields/attributes, manual links and screenshots remain.
+Existing artwork can be replaced with 3D while retaining 2D fallback. No returned
+boxart means existing information stays. Other scraper modes remain unchanged.
+
+The Atari800 launch path now consumes R3 from the core while Back is already
+held, leaving the supervisor's independent original event stream able to cycle
+shaders. Back must be pressed first. R3 alone retains keyboard access. Other
+cores do not enable this filter. Both release orders/per-device states tested;
+physical F710/5200 acceptance is pending.
+
+P41 ROM routing/error improvements and P40 USB/controller/filter features remain.
+Firmware protections and unchanged optional-core source/binary pins remain.

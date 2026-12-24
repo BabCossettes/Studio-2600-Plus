@@ -1,0 +1,7 @@
+PDF rendering uses the unmodified 32-bit PDFium binary from pypdfium2 5.16.0.
+PDFium version/commit metadata and all wheel licences are under licences/.
+The original upstream wheel is included under docs/ThirdPartySources.
+Source: https://pdfium.googlesource.com/pdfium/
+Packaging/build recipes: https://github.com/pypdfium2-team/pypdfium2
+P42 uses its own C# native-API helper; ManualRenderer.cs and build-renderer.ps1
+are in Studio-Sources.zip. No Python runtime is required by the released tool.

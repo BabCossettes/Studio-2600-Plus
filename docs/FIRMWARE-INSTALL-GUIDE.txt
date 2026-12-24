@@ -1,0 +1,34 @@
+STUDIO 2600+ P43.1 - LOCAL TEST BUILD
+
+Extract the complete ZIP and run Studio 2600+ Setup P43.1.exe.
+Install/update console installs the P43.1 GBA browsing and menu-recovery fix.
+Existing GBA files, P43 core pack, artwork and prepared manuals can be reused.
+Target remains the tested yellow 2600+ Pac-Man Edition on official 2.0.1.7;
+official-image, boot, partition and fixed write-range checks remain enabled.
+
+GBA: use Optional USB cores and select Game Boy Advance (gpSP), or Update USB
+stick and check the new GBA pack. Put uncompressed .gba files in Roms/Game Boy
+Advance. Existing stick contents can stay; no complete-library recopy required.
+The new verified core installs under .studio-core-packs/p43. Earlier GB/Lynx/PCE
+packs keep their p40 paths and unchanged hashes. GBA supports up to 32 MiB from
+USB only; other cores retain their existing limits. The bundled upstream
+open-source BIOS replacement is used; no proprietary BIOS or games supplied.
+GBA effects start Off; benchmark games before enabling shaders. Hardware
+performance/compatibility is pending, even though ARM synthetic tests pass.
+
+Manuals: Fit remains the default whenever full-screen reading opens.
+Hold FIRE and tap UP to cycle Fit -> 2x -> 3x -> Fit. Hold FIRE and tap DOWN
+for Fit. At 2x/3x, directions pan; at Fit, LEFT/RIGHT turns pages.
+A FIRE click while zoomed returns to Fit; a FIRE click at Fit returns to details.
+Controller Back returns to details directly. Zoom is bounded to prepared page
+resolution; no new PDF conversion is needed for existing prepared manuals.
+
+P42.1 batch preparation fixes, select/deselect-all and global layouts remain.
+All changes/testing limits are in docs/P43.1-CHANGES.txt. Console acceptance is
+pending. This package has not been flashed or published during preparation.
+
+For couch-compliant beer buddies: choose the next game without leaving the couch.
+
+P43.1 fixes GBA folder menu/cache limits and recovers menu failures to Studio. Existing USB ROMs/artwork/manuals and P43 gpSP pack can be reused; install the P43.1 firmware.
+
+Application target SHA256: ed4c5b98abbcd0063de83b59cf086d26182ccecb39068638e2d202772f8cec55

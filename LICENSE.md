@@ -11,3 +11,5 @@ Studio 2600+ is a collection of components under different licences. **No single
 - The installer requires the user's verified official Atari firmware; the full official firmware image is not bundled.
 
 See `licenses/THIRD-PARTY.txt` and the accompanying component-specific notices for details.
+
+The optional gpSP pack retains its upstream GPL-2.0 licence; matching modified source and build wrappers are in `docs/GBA-Core-Sources-P43.zip`. PDFium and its dependencies retain their individual upstream terms under `licenses/pdfium/` and in the full release. Game manuals are user-supplied and excluded.

@@ -1,0 +1,30 @@
+P36.1 fresh Windows tests; console firmware and core binaries are unchanged P36.
+
+Fresh P36.1: build-p36.1.log
+PASS SNES extension/size validation, internal catalogue roundtrip, scraper routing and selectable live shader combo.
+PASS internal-game removal: changed-catalogue refusal, confirmed empty activation before GC, retained BIOS/options and no broad userdata deletion.
+PASS all-file validation, named 7800/Coleco/read errors, opt-in strict behavior, automatic exclusion, all-invalid selection, valid files after invalid files, and source-file integrity.
+PASS settings-only optional backup, explicit space reclamation, retained-object recovery after interruption, cancellation before deletion, add/merge without removing games, old combo migration and selectable Coleco keypad actions.
+PASS folder/core metadata roundtrip, options, corrupt catalogue rejection, console inventory readback, verified backup before transfer, SHA-addressed object reuse/deduplication, low-space refusal before upload and fixed protocol bounds.
+PASS full 20 KiB export, embedded NUL/control visibility, lossless raw appendix, missing footer, offset/length validation, partial capture and direct file roundtrip
+PASS USB curator: non-mutating preview, validation, add/reuse/explicit replace, conflict and duplicate paths, path bounds, source/destination/manifest changes, cancellation cleanup, metadata preservation, private-path-free manifest and >40 MiB destination planning.
+PASS saved Windows collection listing and corrupt-cache fallback
+PASS scraping through collection and system entry points uses the same gamelist
+PASS system gamelist authority despite newer root XML and consistent repeat scraping
+PASS supported artwork repairs despite unsupported filename, named exception report and retained legacy dependency
+PASS one-time repair verification, legacy archive and repeat operation
+PASS mixed root and system artwork standardization, screenshots and repeat operation
+PASS nested gamelist/image resolution with stale root paths, existing metadata reuse without scraping, console thumbnails and bounded description records.
+PASS live-quota parsing and limits, Console BMP generation/cache/cancel, reserved BIOS-folder exclusion and verified USB-only sample add/reuse/conflict handling.
+PASS scraper scopes/subsets, real grid checkboxes, API parsing, hashes/system IDs, metadata preservation, resume, filename collision-safe artwork, cancellation with partial metadata, secret-free outputs, XML/media URL guards and private configuration import.
+
+Fresh P36.1: artwork-tests.log
+PASS corrupt artwork isolation: HTML error disguised as PNG, truncated PNG and missing image produce file-specific warnings; valid artwork, descriptions and every ROM remain included; source files unchanged.
+PASS offline artwork: no gamelist required; unique/manual review, ambiguous and cross-system refusals, region variants, system-local lists, deduplicated copies, existing mapping preservation and stale-review guard.
+PASS internal artwork: ./ relative paths, compact JPEGs, descriptions, V4 roundtrip/ref validation, exact storage accounting, shared media retention/removal, interrupted-transfer recovery, merge preservation, old-firmware refusal before writes and unchanged-media reuse.
+
+Fresh P36.1: layout-tests.log
+PASS folder browsing and read-only pick-list inspection during active asynchronous scrape
+PASS Standard/Advanced diagnostic separation, unclipped setup buttons at supported widths, scraper-only controls and rendered layouts.
+
+PASS read-only real collection preparation: 173 games, 172 images, 173 information records, one artwork warning; metadata and every referenced image unchanged.

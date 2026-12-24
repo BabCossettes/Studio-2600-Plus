@@ -1,3 +1,3 @@
 # Component licence notices
 
-These notices accompany the matching P30 source and packaged release. See the repository LICENSE.md for the scope of each component licence. Upstream source archives are included in the release ZIP.
+These notices accompany the matching P43.1 source and packaged release. See LICENSE.md for component scope. Matching upstream source archives and the PDF renderer wheel/licences are included in the full release ZIP.

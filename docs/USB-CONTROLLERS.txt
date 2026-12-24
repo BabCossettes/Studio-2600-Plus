@@ -4,16 +4,15 @@ A ROM stick is not required for a USB gamepad receiver.
 
 1. Connect a powered OTG adapter and the USB gamepad receiver. Pair a Bluetooth
    controller with its receiver using the receiver's own instructions.
-2. Open Settings > Controllers > Enable USB stick / controllers.
+2. Open Settings > Controllers > Enable USB controllers / no ROM stick.
    The console switches its external USB port to host mode without scanning
    for a disk. The internal DB9 controller path remains available.
-3. Optionally set USB stick / controller startup to Automatic. This choice is saved
+3. Optionally set USB controller startup to Automatic. This choice is saved
    separately and enables host mode after boot when no PC USB link is detected.
    Manual uses the Enable action each boot. Automatic is Off by default.
 4. For F710, select USB gamepad profile: Logitech F710 (X mode).
    For the tested 8BitDo Adapter 2 output mode, select
-   USB gamepad profile: 8BitDo / PS4 / Xbox XInput, or
-   8BitDo / Switch (A right, B bottom) for the tested Switch-style pad.
+   USB gamepad profile: 8BitDo / Xbox 360 XInput.
    This receiver identifies as Microsoft X-Box 360 pad (045e:028e, xpad).
 5. Launch an internal game normally. Use a hub if USB storage is also wanted.
 
@@ -62,3 +61,4 @@ B bottom goes back, Y left and X top. Select it explicitly for Switch-style pads
 The separate PS4 / Xbox XInput profile retains its existing arrangement.
 Minus + Plus held returns to Studio; Minus + R3 cycles shaders;
 Minus + L3 opens the MAME menu. The receiver's input mode must match testing.
+

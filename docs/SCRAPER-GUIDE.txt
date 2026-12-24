@@ -1,4 +1,4 @@
-ARTWORK AND SCRAPING - P37
+ARTWORK AND SCRAPING - P43
 
 EXISTING ARTWORK (OFFLINE; NO ACCOUNT OR ADMIN LOGIN)
 Open Game artwork & information, then Open collection. Choose the ROM
@@ -32,16 +32,29 @@ transfer. Compact artwork counts toward the console's 40 MiB budget.
 See INTERNAL-LIBRARY-GUIDE.txt.
 
 ONLINE SCREEN SCRAPER
-Personal ScreenScraper username/password and application setup are separate.
-A normal personal account is sufficient once Studio's approved application
-identity is configured. Windows administrator permissions are not needed for
-artwork work. Firmware USB driver installation is a separate process.
-No new application identity is distributed in this build; if application
-setup is unavailable, use the offline workflow. A personal username/password
-cannot replace an application ID/password. Do not borrow another app's keys.
-Import account settings reads only the personal account; application values
-are configured separately and retained. Settings are encrypted per Windows
-user and never copied to the ROM collection.
+Official P43 packages use the Studio application identity automatically.
+Enter your ScreenScraper member username (not email) and normal website
+password in Settings. No developer account, Windows administrator account or
+imported scraper_gui.cfg is needed. Use Check account / limits to verify it.
+Under Advanced (optional), leave both application override fields blank.
+Only fill both if using your own issued developer identity. Import reads only
+personal account settings; it never imports another scraper's application keys.
+Personal settings/custom overrides are Windows-user encrypted, and are never
+copied to a ROM collection. Source builds without private defaults can still
+use existing images offline or a complete application override.
+
+Choose 2D box art or 3D box art (2D fallback). 2D remains the existing default.
+The selected style prefers the chosen region. Screenshots are independent.
+Existing complete artwork is kept unless Refresh existing information/images
+is enabled. To replace 2D with 3D, enable Refresh and scrape only the desired
+folder/checked games. Refresh can replace selected metadata/images as labelled.
+Existing 3D PNG/JPEG images work for both USB and internal libraries. Common
+Game-box3d, Game-box-3D and Game-3D-box suffixes are recognised when matching
+images without XML. Multiple candidates still require review; no random pick.
+
+Application rejection, personal-login rejection and quota/service limits have
+distinct messages. Default application access does not bypass account limits
+or fix an incorrect personal password or a service outage.
 
 Scope is explicit: Selected folder includes its subfolders; Checked games uses
 the checkboxes. Existing complete metadata/images are reused unless Refresh

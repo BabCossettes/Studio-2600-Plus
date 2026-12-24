@@ -1,0 +1,24 @@
+SNES CORE COMPARISON - P32
+
+Settings > Core settings > Super Nintendo / SNES > SNES core switches between
+Snes9x 2005 (the previous default) and ARM-oriented Snes9x 2002 / PocketSNES.
+Reload the same game. Compare the same scene with shaders Off and frameskip
+Off first. Later use whichever core/frameskip choice works best for that game.
+2002 trades accuracy/compatibility for potential speed; it is not a guarantee
+that every SNES game will run at full speed. Keep 2005 available as a fallback.
+
+Use uncompressed .sfc/.smc files. ZIP ROMs remain MAME-only. Both cores share
+the NES / SNES combo settings. F710: LB=L, RT=R, RB=Reset, Back=Select,
+Start=Start, held Back+Start returns to Studio. Back + R3 cycles shaders.
+Core options are separate (core-9.cfg for 2005; core-10.cfg for 2002).
+SRAM filenames are separate to avoid altering the other engine's saves.
+Do not interchange savestates. Neither engine nor the ROM's contents are
+changed merely by switching this setting. Games and BIOS files are not supplied.
+
+After a normal game exit, the SNES settings page can display its last timing
+report. See PERFORMANCE-GUIDE.txt for how to interpret it. Reports live in RAM;
+no continuous performance log is written to internal storage or USB.
+
+Exact source revisions and build flags: SNES-PROVENANCE.json. Both upstream
+source archives and corresponding Studio source modifications are included.
+See SNES9X2002-COPYRIGHT.txt and SNES9X2005-COPYRIGHT.txt for licensing.

@@ -1,0 +1,100 @@
+P35 local test build; no physical console or real USB write performed.
+Fresh P35: general crash recovery, vector reset lifetime, three-state filtering, header contrast, folder assignment and scoped removal; Windows tools and installer reconstruction.
+Hardware acceptance on other consoles remains pending. Unchanged core evidence is retained separately from P33.
+
+Fresh P35: gpt-tests.log
+PASS owner reference, 50 independent GUID variants and reconstructed reported Mac GUID fields accepted; this does not validate the unprovided Mac CRC/type/attribute bytes
+PASS CRCs, protective MBR, GPT shape/header/usable bounds, UUID requirements, partition types/names/order/attributes/extents, extra entries and backup disagreements reject
+PASS chip/capacity, exact padded-official boot hash, short read/status, image allowlist, protocol-bound single-use preflight, fixed 32 MiB write limits and per-console before/after GPT preservation
+PASS all transfers used simulated USB; no physical console or USB filesystem accessed
+Fresh P35: self-test.log
+PASS: exact current / stock reconstruction, allowlisted image validation, write boundary rejection and installer layout. No console access.
+Fresh P35: recovery-tests.log
+PASS standalone diagnostic assembly excludes USB transport/flash classes and permits only read-only SetupAPI native calls
+PASS exact hardware-ID boundaries, arbitrary registered GUIDs, REG_SZ/MULTI_SZ handling, alias deduplication, missing/multiple devices, incompatible driver diagnosis and redacted report
+Fresh P35: supervisor-arm-tests.log
+PASS F710 profile saved/restored across cold supervisor restart, separate from 7800 preference; session-bound menu Back returns from Controllers to Settings.
+PASS alphabetical settings actions with Back first; browsing view, panels and spacing persist through supervisor restart and cycle back to defaults.
+PASS USB-only console appearance/details preferences persist without any internal games catalogue.
+PASS ARM current-folder search across 2505 games; case-insensitive matches, empty results, clear search, original index restored
+PASS deep USB folder, virtual page and exact cursor restored after root/settings/theme browsing.
+PASS repeated emulator failure including SIGSEGV retains full logical folder and arbitrary navigation.
+PASS nonzero emulator exit preserves deep cursor and complete 2505-game window; error remains visible, arbitrary seek/relaunch/held return work
+PASS USB-only Coleco and C64 BIOS staging without installed BIOS objects, stale-stick BIOS removal and internal fallback restoration.
+PASS ARM supervisor USB SNES discovery, validation, RAM staging, phase 14 launch and return to the same folder.
+PASS MAME eight-button controller selected in launch configuration and final overlay.
+PASS actual pinned frontend: old duplicate ordering loads frameskip 0; corrected generated config loads 13
+PASS physical escape retains released joystick combo attempt and measured hold in Controllers diagnostics.
+PASS C64 Jiffy staging, preset persistence, six-slot compatibility, missing-pair fallback, compatible/fast-drive options and preservation of unrelated options.
+PASS ARM F710 Back+R3 dispatch publishes a game-PID-bound live shader request without returning to the menu.
+PASS real ARM supervisor F710 physical-node config precedes baseline and is included in final native overlay; Back Select, RB Reset and Atari Start/Reset reach the core socket; held Back+Start returns to Studio without a directional combo.
+PASS Console storage-health page, read-only health protocol and explicit power-off confirmation/cancel navigation.
+PASS explicit settings actions/information acknowledgement, cursor retention, USB/internal saved-profile launch, CRC mismatch refusal and durable USB-only bookmark launch/missing-file feedback.
+PASS real ARM internal-game removal: empty normal catalogue, BIOS refs retained, GC reclaims only unreferenced objects, settings/profiles/saves byte-for-byte preserved.
+PASS external USB folders/paging, nine-core RAM launches, held return chord and last selection, missing/header failure handling, unchanged internal catalogue; P5 live refresh and one-button RA/keyboard chords; empty boot, sharded verified object transfer, nine-core launch/return, 5200 compatibility startup, catalogue readback, malformed/interrupted activation protection, >512-entry backup, accurate 300-entry paging and recovery catalogue, cold-restart folder/page/theme/settings restoration, original userdata integrity.
+PASS ARM persisted SNES core switch, separate options/save paths, 2002 loader route and return to same folder.
+PASS ARM internal SNES metadata acceptance, object CRC verification, launch and return; existing fixed-size combo settings remain compatible.
+PASS three-state filtering: old 0 nearest / 1 bilinear retained, 2 Off leaves frontend default; persisted CRC and independent shader controls.
+Fresh P35: maintenance-tests.log
+PASS clean repair request performs no USB backup and no device writes
+PASS native production storage maintenance: clean read-only check, orphan detection, verified USB preimage backups, offline repaired snapshot/apply/readback, original file preservation
+PASS RW/alias mounts refused, busy unmount leaves original untouched, backup names retained across retries, RAM snapshot cleaned
+Fresh P35: vector-fixed-lifetime-test.log
+PASS actual patched allocator/bitmap functions: 100 resize/reset scopes preserve display/artwork, release CPU allocations, retain ordering and leave zero tracked allocations after teardown
+Fresh P35: vector-stripped-test.log
+PASS P34 Lunar Lander failure reproduced under QEMU; P35 Lunar Lander and raster resize/reset/unload regression pass
+Fresh P35: core-xz-tests.log
+PASS exact console ARM BusyBox XZ decoder: all four cores, byte identity, cache reuse/eviction, truncated archive rejection and temporary-file cleanup; no console access
+Fresh P35: window-tests.log
+PASS one-second held browsing (inactive at 650 ms) anchors selection to top, pauses preview jobs, resumes after neutral
+PASS fast browsing excluded from root, settings, folders without games and lists of three pages or fewer
+PASS F710 A select, B back/cancel, X search, Y list top and Start USB root; no accidental game launch
+PASS FIRE+LEFT opens keyboard; search request CRC and typed query; physical RESET cancels without launch/root jump
+PASS bidirectional list wrapping in one-window and 100003-entry folders; exact first/last global target with no game launch
+PASS inactive preferred USB cannot lock out Atari controller; real movement switches either way, initial USB reports cannot steal focus
+PASS physical SELECT+RESET held two seconds requests safe power-off without joystick, game launch or USB root jump
+PASS SELECT/FIRE+UP global list top and RESET/FIRE+RIGHT USB root; FIRE-first combo timing and no accidental game launch
+PASS seamless boundary seek across a 100003-row logical folder; no paging row, no implicit launch, exact selected row after recenter
+Fresh P35: theme-menu-tests.log
+PASS Default and standard Studio interface switch live; old theme choice maps to Default
+PASS light neutral header backing with actual Default 2600 and 7800 logos; original logo artwork preserved
+PASS actual theme console/logo/controller textures, missing-art fallback and asynchronous system-folder game count
+PASS dedicated themed details artwork region with separate title/metadata, long description and timed alternate image
+PASS theme retained through settings/source switch and restored from firmware before first draw on menu restart
+PASS repeated themed redraws reuse text textures and wrapped line layouts without glyph rendering or text measurement; bounded to 8 MiB
+PASS transparent, dimmed and solid settings panels: distinct background pixels with alpha blending between transparent and solid
+PASS default loading screen for every supported core, identical with theme cache present or absent
+Fresh P35: carousel-tests.log
+PASS carousel: held navigation starts no selected-art or neighbor-prefetch jobs; idle artwork loading resumes with bounded cache
+PASS eased carousel motion, single-item horizontal browsing, vertical jumps and reversal
+PASS exact selected-row launch during movement, held-FIRE guard, details/back and fifteen-image cache bound
+PASS aligned list, carousel, focused carousel and cover focus using shared assets; three distinct spacing layouts; cover focus snaps without animation
+PASS screenshot-only mode renders the selected screenshot in cover focus
+PASS missing-art placeholders and responsive navigation with stalled artwork/prefetch workers
+Fresh P35: build-p35.log
+PASS SNES extension/size validation, internal catalogue roundtrip, scraper routing and selectable live shader combo.
+PASS internal-game removal: changed-catalogue refusal, confirmed empty activation before GC, retained BIOS/options and no broad userdata deletion.
+PASS all-file validation, named 7800/Coleco/read errors, opt-in strict behavior, automatic exclusion, all-invalid selection, valid files after invalid files, and source-file integrity.
+PASS settings-only optional backup, explicit space reclamation, retained-object recovery after interruption, cancellation before deletion, add/merge without removing games, old combo migration and selectable Coleco keypad actions.
+PASS folder/core metadata roundtrip, options, corrupt catalogue rejection, console inventory readback, verified backup before transfer, SHA-addressed object reuse/deduplication, low-space refusal before upload and fixed protocol bounds.
+PASS full 20 KiB export, embedded NUL/control visibility, lossless raw appendix, missing footer, offset/length validation, partial capture and direct file roundtrip
+PASS USB curator: non-mutating preview, validation, add/reuse/explicit replace, conflict and duplicate paths, path bounds, source/destination/manifest changes, cancellation cleanup, metadata preservation, private-path-free manifest and >40 MiB destination planning.
+PASS saved Windows collection listing and corrupt-cache fallback
+PASS scraping through collection and system entry points uses the same gamelist
+PASS system gamelist authority despite newer root XML and consistent repeat scraping
+PASS supported artwork repairs despite unsupported filename, named exception report and retained legacy dependency
+PASS one-time repair verification, legacy archive and repeat operation
+PASS mixed root and system artwork standardization, screenshots and repeat operation
+PASS nested gamelist/image resolution with stale root paths, existing metadata reuse without scraping, console thumbnails and bounded description records.
+PASS live-quota parsing and limits, Console BMP generation/cache/cancel, reserved BIOS-folder exclusion and verified USB-only sample add/reuse/conflict handling.
+PASS scraper scopes/subsets, real grid checkboxes, API parsing, hashes/system IDs, metadata preservation, resume, filename collision-safe artwork, cancellation with partial metadata, secret-free outputs, XML/media URL guards and private configuration import.
+Fresh P35: folder-ui-tests.log
+PASS actual PC form: imported ROMs remain highlighted through folder-field focus; Set folder updates folder view and confirms count; validation and committed mock transfer retain Test-MAME; empty selection reports the problem; highlighted subset affects only its targets.
+Fresh P35: removal-tests.log
+PASS scoped removal: individual/shared games, folder subtrees and empty folders, similarly named folder isolation, entire game library; BIOS/options retained, metadata-only commit verified before GC.
+PASS removal refusals: empty/invalid/stale selection, root-folder ambiguity, missing retained content, concurrent catalogue changes; unverified activation prevents cleanup and interrupted GC leaves a valid remaining library. No real console accessed.
+Fresh P35: setup-tests.log
+PASS setup: nested folders, opaque files, sample-path mapping, verified copy/reuse, conflict preservation, cancellation and recursive-destination refusal; standard form rendered.
+Fresh P35: layout-tests.log
+PASS folder browsing and read-only pick-list inspection during active asynchronous scrape
+PASS Standard/Advanced diagnostic separation, unclipped setup buttons at supported widths, scraper-only controls and rendered layouts.

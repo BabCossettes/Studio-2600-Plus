@@ -1,0 +1,318 @@
+{
+  "environment": "QEMU user-mode ARM on the PC; no GPU/audio waits; NOT physical console performance",
+  "method": "same ROM/startup sequence (not the manually selected console scene), process CPU clock (excludes descheduling), 300 warmup frames; scripted Start pulse at frame 180, 300 timed frames, three fresh-process repeats; frameskip disabled",
+  "rows": [
+    {
+      "game": "original synthetic LoROM",
+      "engine": "2002",
+      "bridge": "none",
+      "median_us_per_frame": 1242.0693,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 373520000,
+          "us_per_frame": 1245.0667,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 371296700,
+          "us_per_frame": 1237.6557,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 372620800,
+          "us_per_frame": 1242.0693,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "original synthetic LoROM",
+      "engine": "2002",
+      "bridge": "legacy",
+      "median_us_per_frame": 1175.3793,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 344147300,
+          "us_per_frame": 1147.1577,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 357476800,
+          "us_per_frame": 1191.5893,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 352613800,
+          "us_per_frame": 1175.3793,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "original synthetic LoROM",
+      "engine": "2002",
+      "bridge": "optimized",
+      "median_us_per_frame": 1127.6907,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 338307200,
+          "us_per_frame": 1127.6907,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 346713900,
+          "us_per_frame": 1155.713,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 337265800,
+          "us_per_frame": 1124.2193,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "original synthetic LoROM",
+      "engine": "2005",
+      "bridge": "none",
+      "median_us_per_frame": 972.068,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 291620400,
+          "us_per_frame": 972.068,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 312130700,
+          "us_per_frame": 1040.4357,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 284853000,
+          "us_per_frame": 949.51,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "original synthetic LoROM",
+      "engine": "2005",
+      "bridge": "legacy",
+      "median_us_per_frame": 1111.995,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 331025100,
+          "us_per_frame": 1103.417,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 336147200,
+          "us_per_frame": 1120.4907,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 333598500,
+          "us_per_frame": 1111.995,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "original synthetic LoROM",
+      "engine": "2005",
+      "bridge": "optimized",
+      "median_us_per_frame": 987.6673,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 296300200,
+          "us_per_frame": 987.6673,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 296184600,
+          "us_per_frame": 987.282,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 353221100,
+          "us_per_frame": 1177.4037,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "Super Mario RPG - Legend of the Seven Stars (U) [!]",
+      "engine": "2002",
+      "bridge": "optimized",
+      "median_us_per_frame": 2611.4137,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 900231800,
+          "us_per_frame": 3000.7727,
+          "videos": 601
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 783424100,
+          "us_per_frame": 2611.4137,
+          "videos": 601
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 760018700,
+          "us_per_frame": 2533.3957,
+          "videos": 601
+        }
+      ]
+    },
+    {
+      "game": "Super Mario RPG - Legend of the Seven Stars (U) [!]",
+      "engine": "2005",
+      "bridge": "optimized",
+      "median_us_per_frame": 2838.0543,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 851416300,
+          "us_per_frame": 2838.0543,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 886218400,
+          "us_per_frame": 2954.0613,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 757802900,
+          "us_per_frame": 2526.0097,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "Super Mario World 2 - Yoshi's Island (U) (V1.0) [!]",
+      "engine": "2002",
+      "bridge": "optimized",
+      "median_us_per_frame": 1953.4013,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 586020400,
+          "us_per_frame": 1953.4013,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 572657800,
+          "us_per_frame": 1908.8593,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 592422200,
+          "us_per_frame": 1974.7407,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "Super Mario World 2 - Yoshi's Island (U) (V1.0) [!]",
+      "engine": "2005",
+      "bridge": "optimized",
+      "median_us_per_frame": 2158.9247,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 647677400,
+          "us_per_frame": 2158.9247,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 660596700,
+          "us_per_frame": 2201.989,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 638685100,
+          "us_per_frame": 2128.9503,
+          "videos": 600
+        }
+      ]
+    },
+    {
+      "game": "Super Nova (U)",
+      "engine": "2002",
+      "bridge": "optimized",
+      "median_us_per_frame": 1386.94,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 418176300,
+          "us_per_frame": 1393.921,
+          "videos": 601
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 411568900,
+          "us_per_frame": 1371.8963,
+          "videos": 601
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 416082000,
+          "us_per_frame": 1386.94,
+          "videos": 601
+        }
+      ]
+    },
+    {
+      "game": "Super Nova (U)",
+      "engine": "2005",
+      "bridge": "optimized",
+      "median_us_per_frame": 1554.027,
+      "samples": [
+        {
+          "frames": 300,
+          "elapsed_ns": 466208100,
+          "us_per_frame": 1554.027,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 466906000,
+          "us_per_frame": 1556.3533,
+          "videos": 600
+        },
+        {
+          "frames": 300,
+          "elapsed_ns": 459352600,
+          "us_per_frame": 1531.1753,
+          "videos": 600
+        }
+      ]
+    }
+  ]
+}

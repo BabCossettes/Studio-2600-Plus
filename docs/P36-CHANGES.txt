@@ -1,0 +1,49 @@
+P36 - INTERNAL ARTWORK AND EXISTING IMAGE MATCHING
+
+Internal library
+- Include artwork & descriptions is enabled by default for local ROM imports.
+- Folder-local gamelist.xml supplies box art, screenshots and descriptions.
+- Compact images (up to 256x192 JPEG, 64 KiB each) are stored on the console;
+  original images remain unchanged. Descriptions use a bounded UTF-8 record.
+- Artwork, ROMs, BIOS and catalogue share the existing 40 MiB budget. Identical
+  content is stored once. Analyze storage shows the actual prepared total.
+- Existing media survives add/update operations and shared-game removal. Only
+  unreferenced content is reclaimed. Recovery catalogues protect reused media
+  during an interrupted replace/free-space-first transfer.
+- New media needs P36 console firmware. Studio refuses an artwork transfer to
+  older firmware before opening the internal transfer or collecting content.
+- Internal focus, screenshot and details views use the asynchronous artwork
+  worker. Navigation cancellation and existing bounded caches are retained.
+
+Existing images, no online account required
+- Game artwork & information > Open collection > Match existing images.
+- Choose the collection scope and an image folder. Filename matches appear in
+  a review table with separate box art and screenshot rows. Unique candidates
+  are checked; ambiguous matches require a choice. Choose... assigns manually.
+- Region/version suffixes remain part of matching. Shared names across systems
+  are not automatically assigned from an unscoped directory. Existing mappings
+  are preserved; changed gamelists invalidate the review before publication.
+- New gamelist.xml and .studio-tv folders are inside the canonical system
+  folder, not a mixed collection root. Images already there are referenced;
+  external images are copied to .studio-media/imported by content hash.
+- Offline matching supports PNG/JPEG/BMP/GIF up to 8 MiB, 4096 per dimension
+  and 8 million pixels. Review at most 10,000 ROMs at once; the image scan is
+  bounded to 100,000 filesystem entries. Links/junctions are not followed.
+
+ScreenScraper setup
+- Normal users enter a personal username/password. Windows administrator
+  privileges are not required for artwork matching or personal settings.
+- Online scraping still requires an application identity issued for Studio.
+  Personal account setup and application setup are clearly separated. An
+  unconfigured installation explains the limitation and offers offline work.
+- Import account settings imports only the personal account, never another
+  application's developer credentials. Existing configured application values
+  remain separate. Credentials stay encrypted for the current Windows user.
+- No new application credentials are distributed in this test package. Live
+  online normal-account-only scraping is not validated without approved keys.
+
+Validation
+Fresh local PC and isolated native/ARM tests are listed in P36-VALIDATION.txt.
+No physical console or user USB collection was modified by those tests.
+P35's MAME restart/crash recovery, filtering and removal changes are retained.
+Choplifter's MAME core crash remains an unresolved game-compatibility issue.

@@ -1,0 +1,31 @@
+P41 CHANGES - LOCAL CONSOLE TESTING
+
+- Simpler ScreenScraper setup: personal member login on the normal page;
+  privately supplied Studio application defaults in official PC executables;
+  optional complete custom application override under Advanced. Personal
+  passwords, developer debug credentials and private defaults are excluded
+  from public source, logs and diagnostics. Default application access does
+  not bypass personal authentication, account limits or service availability.
+- Separate application/personal 403 errors, including application errors
+  that also contain a generic login-error prefix.
+- Optional 3D box art with region preference and 2D fallback. Existing art
+  remains until Refresh is chosen. Screenshots stay independent. Common 3D
+  filename suffixes work when matching existing images without a gamelist.
+- Raw Atari 7800 .bin routing by recognised system folder; valid A78 headers
+  identify headered cartridges. Signature, declared-size and copy/CRC errors
+  have distinct messages. Raw bank sizes are bounded and validated. Invalid
+  A78 headers are not repaired by guessing a cartridge mapper.
+- Mega Drive .bin/.md/.gen/.smd supports verified regular, 512-byte copier,
+  interleaved SMD and byte-swapped headers. Strong headers take priority;
+  system folders disambiguate raw BINs. Conversion affects only RAM staging
+  or internal transfer objects; USB copies retain original bytes and hashes.
+  Source ROMs are never changed. 32X is still rejected explicitly.
+- Saved console folder inventory format changes to refresh old BIN routing.
+- Incremental USB updates, filtered BIOS/sample imports and P40 features
+  remain. Optional core binaries/source remain the pinned P40 set.
+
+Hardware acceptance pending: Asteroids A78 and raw BIN, the reported Mega
+Drive BIN, ordinary 2600 files, existing artwork, 3D scraping and normal exits.
+ProSystem QEMU testing verified cartridge acceptance only: rendering needs
+the console GPU. PicoDrive also passed run/reset/state tests. Individual ROM
+dumps, headers or mappers can still require investigation.

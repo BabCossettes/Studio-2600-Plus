@@ -1,6 +1,6 @@
 STUDIO 2600+ P40.2 - BIOS IMPORT FIX AND USB UPDATE TOOL
 
-Extract the complete ZIP and run Studio 2600+ Setup P40.2.exe.
+Extract the complete ZIP and run Studio 2600+ Setup P41.exe.
 Choose Update USB stick for an existing library.
 
 P40.2 BIOS IMPORT FIX

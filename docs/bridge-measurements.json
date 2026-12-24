@@ -1,0 +1,244 @@
+{
+  "environment": "native Linux host, regular one-line switch-file fixture; NOT the console GPIO driver",
+  "cadence": "virtual 60 Hz for polling, real monotonic call cost and real wall-clock benchmark; five repeats",
+  "rows": [
+    {
+      "variant": "none",
+      "callbacks": 1,
+      "median_ns_per_frame": 2.283,
+      "samples": [
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 27400,
+          "ns_per_frame": 2.283
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 27500,
+          "ns_per_frame": 2.292
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 27400,
+          "ns_per_frame": 2.283
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 27400,
+          "ns_per_frame": 2.283
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 27500,
+          "ns_per_frame": 2.292
+        }
+      ],
+      "added_ns_per_frame": 0.0
+    },
+    {
+      "variant": "none",
+      "callbacks": 16,
+      "median_ns_per_frame": 23.017,
+      "samples": [
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 276300,
+          "ns_per_frame": 23.025
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 276200,
+          "ns_per_frame": 23.017
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 285400,
+          "ns_per_frame": 23.783
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 276200,
+          "ns_per_frame": 23.017
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 276200,
+          "ns_per_frame": 23.017
+        }
+      ],
+      "added_ns_per_frame": 0.0
+    },
+    {
+      "variant": "legacy",
+      "callbacks": 1,
+      "median_ns_per_frame": 2569.3,
+      "samples": [
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 30831600,
+          "ns_per_frame": 2569.3
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 30308500,
+          "ns_per_frame": 2525.708
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 30822300,
+          "ns_per_frame": 2568.525
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 31383400,
+          "ns_per_frame": 2615.283
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 31115000,
+          "ns_per_frame": 2592.917
+        }
+      ],
+      "added_ns_per_frame": 2567.0170000000003
+    },
+    {
+      "variant": "legacy",
+      "callbacks": 16,
+      "median_ns_per_frame": 2901.783,
+      "samples": [
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 34295400,
+          "ns_per_frame": 2857.95
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 34475000,
+          "ns_per_frame": 2872.917
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 37859600,
+          "ns_per_frame": 3154.967
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 34821400,
+          "ns_per_frame": 2901.783
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 37223400,
+          "ns_per_frame": 3101.95
+        }
+      ],
+      "added_ns_per_frame": 2878.766
+    },
+    {
+      "variant": "optimized",
+      "callbacks": 1,
+      "median_ns_per_frame": 951.217,
+      "samples": [
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 11331300,
+          "ns_per_frame": 944.275,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 11564900,
+          "ns_per_frame": 963.742,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 11262200,
+          "ns_per_frame": 938.517,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 12536500,
+          "ns_per_frame": 1044.708,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 1,
+          "elapsed_ns": 11414600,
+          "ns_per_frame": 951.217,
+          "gpio_reads": 4000
+        }
+      ],
+      "added_ns_per_frame": 948.934
+    },
+    {
+      "variant": "optimized",
+      "callbacks": 16,
+      "median_ns_per_frame": 1050.783,
+      "samples": [
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 12609400,
+          "ns_per_frame": 1050.783,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 12459100,
+          "ns_per_frame": 1038.258,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 12877300,
+          "ns_per_frame": 1073.108,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 13513200,
+          "ns_per_frame": 1126.1,
+          "gpio_reads": 4000
+        },
+        {
+          "frames": 12000,
+          "input_calls_per_frame": 16,
+          "elapsed_ns": 12435500,
+          "ns_per_frame": 1036.292,
+          "gpio_reads": 4000
+        }
+      ],
+      "added_ns_per_frame": 1027.7659999999998
+    }
+  ]
+}

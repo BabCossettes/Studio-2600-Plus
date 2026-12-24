@@ -1,0 +1,121 @@
+P43 fresh local automated validation. Synthetic isolated collections; no console or user USB writes.
+Hardware acceptance pending. Unchanged optional-core benchmark/source evidence is inherited and labelled.
+
+build.log
+PASS SNES extension/size validation, internal catalogue roundtrip, scraper routing and selectable live shader combo.
+PASS internal-game removal: changed-catalogue refusal, confirmed empty activation before GC, retained BIOS/options and no broad userdata deletion.
+PASS all-file validation, named 7800/Coleco/read errors, opt-in strict behavior, automatic exclusion, all-invalid selection, valid files after invalid files, and source-file integrity.
+PASS settings-only optional backup, explicit space reclamation, retained-object recovery after interruption, cancellation before deletion, add/merge without removing games, old combo migration and selectable Coleco keypad actions.
+PASS folder/core metadata roundtrip, options, corrupt catalogue rejection, console inventory readback, verified backup before transfer, SHA-addressed object reuse/deduplication, low-space refusal before upload and fixed protocol bounds.
+PASS full 20 KiB export, embedded NUL/control visibility, lossless raw appendix, missing footer, offset/length validation, partial capture and direct file roundtrip
+PASS USB curator: non-mutating preview, validation, add/reuse/explicit replace, conflict and duplicate paths, path bounds, source/destination/manifest changes, cancellation cleanup, metadata preservation, private-path-free manifest and >40 MiB destination planning.
+PASS saved Windows collection listing and corrupt-cache fallback
+PASS scraping through collection and system entry points uses the same gamelist
+PASS system gamelist authority despite newer root XML and consistent repeat scraping
+PASS supported artwork repairs despite unsupported filename, named exception report and retained legacy dependency
+PASS one-time repair verification, legacy archive and repeat operation
+PASS mixed root and system artwork standardization, screenshots and repeat operation
+PASS nested gamelist/image resolution with stale root paths, existing metadata reuse without scraping, console thumbnails and bounded description records.
+PASS live-quota parsing and limits, Console BMP generation/cache/cancel, reserved BIOS-folder exclusion and verified USB-only sample add/reuse/conflict handling.
+PASS scraper scopes/subsets, real grid checkboxes, API parsing, hashes/system IDs, metadata preservation, resume, filename collision-safe artwork, cancellation with partial metadata, secret-free outputs, XML/media URL guards and private configuration import.
+
+p43-tests.log
+PASS P43 32 MiB GBA header/route, oversized other-core refusal, invalid complement rejection, USB-only enforcement and pinned optional-pack installation.
+
+p421-tests.log
+PASS P43 failed PDF skipped, following valid manuals committed, named errors/status retained and shared cache reused.
+PASS P43 actual manual dialog select/deselect-all and global layout controls.
+
+bios-tests.log
+PASS BIOS mixed-parent regression: only supported BIOS copied, ROM/art/XML folders excluded, skipped-file summary, read-only planning and no-supported-BIOS rejection
+PASS BIOS allowlist: Atari/Coleco/Lynx/Jiffy aliases, known size checks, nested case-insensitive MAME ZIP/WAV sample mapping, duplicate reuse and unrelated files excluded
+PASS embedded bios regression and destination-root/cancellation guards; ordinary ROM preparation remains separate
+
+update-tests.log
+PASS multi-folder update: scoped Roms destinations, separate gamelists, automatic existing-image matching, native screenshot/art references, cached inventory merge, unselected invalid metadata/ROM/artwork untouched and read-only preview
+PASS incremental conflicts: preserve by default, explicit verified replacement, repeat reuse, metadata merges without losing games/titles, cancellation and stale-preview refusal
+PASS core-only updates: installed-version detection, all current pack hashes, opt-in new PCE core, selectable damaged-core replacement and older packs retained; in-place folder update supported
+PASS rendered Update USB form: multi-folder queue and destination columns, duplicate suppression, core choices and visible action buttons, virtual preview and multi-folder picker
+
+artwork-tests.log
+PASS corrupt artwork isolation: HTML error disguised as PNG, truncated PNG and missing image produce file-specific warnings; valid artwork, descriptions and every ROM remain included; source files unchanged.
+PASS offline artwork: no gamelist required; unique/manual review, ambiguous and cross-system refusals, region variants, system-local lists, deduplicated copies, existing mapping preservation and stale-review guard.
+PASS internal artwork: ./ relative paths, compact JPEGs, descriptions, V4 roundtrip/ref validation, exact storage accounting, shared media retention/removal, interrupted-transfer recovery, merge preservation, old-firmware refusal before writes and unchanged-media reuse.
+
+layout-tests.log
+PASS folder browsing and read-only pick-list inspection during active asynchronous scrape
+PASS Standard/Advanced diagnostic separation, unclipped setup buttons at supported widths, scraper-only controls and rendered layouts.
+
+setup-tests.log
+PASS setup: nested folders, opaque files, sample-path mapping, verified copy/reuse, conflict preservation, cancellation and recursive-destination refusal; standard form rendered.
+
+supervisor-arm-tests.log
+PASS 8BitDo/Xbox 360 XInput profile persists across cold supervisor restart; F710 and Standard choices remain separate.
+PASS F710 profile saved/restored across cold supervisor restart, separate from 7800 preference; session-bound menu Back returns from Controllers to Settings.
+PASS controller-only action without a ROM stick; separate startup preference CRC, cold-start automatic helper dispatch, active status and return to Manual.
+PASS alphabetical settings actions with Back first; browsing view, panels and spacing persist through supervisor restart and cycle back to defaults.
+PASS USB-only console appearance/details preferences persist without any internal games catalogue.
+PASS ARM current-folder search across 2505 games; case-insensitive matches, empty results, clear search, original index restored
+PASS deep USB folder, virtual page and exact cursor restored after root/settings/theme browsing.
+PASS repeated emulator failure including SIGSEGV retains full logical folder and arbitrary navigation.
+PASS nonzero emulator exit preserves deep cursor and complete 2505-game window; error remains visible, arbitrary seek/relaunch/held return work
+PASS USB-only Coleco and C64 BIOS staging without installed BIOS objects, stale-stick BIOS removal and internal fallback restoration.
+PASS ARM supervisor USB SNES discovery, validation, RAM staging, phase 14 launch and return to the same folder.
+PASS MAME eight-button controller selected in launch configuration and final overlay.
+PASS ARM optional USB packs: GB/GBC discovery/launch/return; missing, tampered, symlink and FIFO core refusal; missing Lynx BIOS refusal.
+PASS P43 GBA discovery, validated pinned core/ROM RAM staging, phase 7 launch and folder return.
+PASS ARM SMS/GG extension-preserving PicoDrive launches and verified PCE HuCard pack launch/return
+PASS actual pinned frontend: old duplicate ordering loads frameskip 0; corrected generated config loads 13
+PASS physical escape retains released joystick combo attempt and measured hold in Controllers diagnostics.
+PASS C64 Jiffy staging, preset persistence, six-slot compatibility, missing-pair fallback, compatible/fast-drive options and preservation of unrelated options.
+PASS ARM F710 Back+R3 dispatch publishes a game-PID-bound live shader request without returning to the menu.
+PASS real ARM supervisor F710 physical-node config precedes baseline and is included in final native overlay; Back Select, RB Reset and Atari Start/Reset reach the core socket; held Back+Start returns to Studio without a directional combo.
+PASS Console storage-health page, read-only health protocol and explicit power-off confirmation/cancel navigation.
+PASS explicit settings actions/information acknowledgement, cursor retention, USB/internal saved-profile launch, CRC mismatch refusal and durable USB-only bookmark launch/missing-file feedback.
+PASS real ARM internal-game removal: empty normal catalogue, BIOS refs retained, GC reclaims only unreferenced objects, settings/profiles/saves byte-for-byte preserved.
+PASS external USB folders/paging, nine-core RAM launches, held return chord and last selection, missing/header failure handling, unchanged internal catalogue; P5 live refresh and one-button RA/keyboard chords; empty boot, sharded verified object transfer, nine-core launch/return, 5200 compatibility startup, catalogue readback, malformed/interrupted activation protection, >512-entry backup, accurate 300-entry paging and recovery catalogue, cold-restart folder/page/theme/settings restoration, original userdata integrity.
+PASS ARM persisted SNES core switch, separate options/save paths, 2002 loader route and return to same folder.
+PASS ARM internal SNES metadata acceptance, object CRC verification, launch and return; existing fixed-size combo settings remain compatible.
+PASS three-state filtering: old 0 nearest / 1 bilinear retained, 2 Off leaves frontend default; persisted CRC and independent shader controls.
+PASS ARM V4 artwork catalogue activation, immutable image/description upload, capability reporting, internal menu media references and malformed-reference refusal preserving the active library.
+
+manual-menu-tests.log
+PASS P42 real worker/manual index and JPEG preview, full-screen paging and Fire return without game launch in Default and standard interfaces.
+PASS P42 unsafe manual reference rejected without affecting game details.
+
+gpsp-tests.log
+PASS ARM actual worker format routing, normalization and 7800 header diagnostics
+PASS ARM actual worker format routing, normalization and 7800 header diagnostics
+PASS ARM actual worker format routing, normalization and 7800 header diagnostics
+PASS ARM actual worker format routing, normalization and 7800 header diagnostics
+PASS all four ARM worker output payloads are byte-exact, with original files unchanged.
+PASS pinned ARM core cartridge accepted (load only; rendering requires console GPU)
+PASS pinned ProSystem ARM core accepts both raw 7800 payload and headered A78 (load only; console GPU rendering pending).
+PASS ARM core load/run/reset/serialize: frames=123 audio_samples=90405 input_calls=2952 state=679178
+PASS pinned PicoDrive ARM core canonical cartridge load/run/reset/serialize.
+PASS ARM core load/run/reset/serialize: frames=123 audio_samples=134449 input_calls=1476 state=425984
+PASS ARMv7 gpSP dynarec synthetic GBA load/run/reset/serialize with Studio controller bridge.
+
+gpsp-controls-tests.log
+PASS ARM core load/run/reset/serialize: frames=1203 audio_samples=1319222 input_calls=14436 state=425984
+PASS gpSP ARM controller bridge Start/Select/Reset/status/performance commands and subsequent core frames/state.
+
+shader-store-tests.log
+PASS per-core shader persistence: GBC LCD/Off, independent GB and SNES engines, MAME extra positions, toggle persistence/default fallback, write-failure rollback and corrupt-store refusal
+
+theme-menu-tests.log
+PASS Default and standard Studio interface switch live; old theme choice maps to Default
+PASS all twelve system headers including GB/GBC/Lynx, transparent artwork without backing boxes, silver numerals and MAME folder aliases
+PASS actual theme console/logo/controller textures, missing-art fallback and asynchronous system-folder game count
+PASS dedicated themed details artwork region with separate title/metadata, long description and timed alternate image
+PASS theme retained through settings/source switch and restored from firmware before first draw on menu restart
+PASS repeated themed redraws reuse text textures and wrapped line layouts without glyph rendering or text measurement; bounded to 8 MiB
+PASS transparent, dimmed and solid settings panels: distinct background pixels with alpha blending between transparent and solid
+PASS shutdown Back/RESET stay inert without pending requests in themed and standard views; normal Back still submits
+PASS default loading screen for every supported core, identical with theme cache present or absent
+
+self-test.log
+PASS: exact current / stock reconstruction, allowlisted image validation, write boundary rejection and installer layout. No console access.
+
+Live account/limits passed with embedded application defaults and existing member login; no values or raw responses logged.
+Reported local Mega Drive BIN is interleaved SMD: SEGA header recovered read-only. Local Asteroids A78 signature/length valid. No private ROMs distributed.
