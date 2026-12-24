@@ -14,6 +14,12 @@ P43.1 is an experimental **pre-release** with **GBA via gpSP**, **USB game manua
 
 **Upgrading from an earlier release?** Install the included **P43.1 firmware**. Existing ROMs, artwork and prepared manuals can be reused. Add the optional **GBA pack** if wanted; the P40 GB/Color, Lynx and PC Engine packs remain valid. [USB update guide](docs/USB-UPDATE-GUIDE.txt).
 
+## Video tutorial
+
+[Watch the GenX GrownUp Studio 2600+ tutorial on YouTube](https://www.youtube.com/watch?v=yr2AyyjRPcE).
+
+The video demonstrates **P40.2**, an older release. Download **[P43.1, the latest release](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p43.1)** and follow the current installation instructions below. P43.1 adds GBA support, USB manuals with zoom/pan, simpler scraper setup and further fixes; screens and options may differ from the video.
+
 ## What it does
 
 - USB folder browsing, search, wrapping lists and several artwork views.
