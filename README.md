@@ -54,6 +54,24 @@ USB play needs a suitable powered OTG connection; a USB hub is useful when using
 
 Before removing a USB stick, use **Settings → Prepare USB for removal** and wait for success. Before switching off, use **Prepare to power off**. Never disconnect power during a transfer, flash or storage repair.
 
+## Reading USB manuals
+
+**Open a manual from its game's details screen.** Browsing the `manuals` folder in the regular game list can show **“No supported games or folders here”** because that browser lists games, while manuals are linked to their associated games.
+
+1. On the PC, use **Setup → USB manuals…** to match supplied PDFs to the USB games and **prepare the checked manuals**. Copying PDFs alone does not prepare them for reading. Existing successfully prepared manuals can be reused.
+
+2. On the console, open **Settings → Menu appearance**.
+
+3. Change **Game selection** to **Details + USB manuals**.
+
+4. Return to the USB game list and select the corresponding game with **Fire** to open its details.
+
+5. Press **Right** to open the available manual full-screen.
+
+**Fit is the default.** Use **Left/Right** to turn pages in Fit. Hold **Fire and tap Up** to cycle **Fit → 2× → 3× → Fit**; directions pan while zoomed. **Fire + Down** restores Fit. A Fire click returns a zoomed page to Fit, then returns to details when already at Fit; controller **Back** returns directly to details.
+
+If no manual appears in the game's details, check that PC Studio matched and successfully prepared it for that same USB game. Manuals are USB-only; no manual collection is supplied. See the [USB manual preparation and reading guide](docs/USB-MANUALS.txt).
+
 ## Current limits
 
 - The distributed installer is for Windows. A community report confirms P34 installation and internal transfers through an unofficial Mac port; another Mac/libusb setup has repeatable read errors. These reports do not establish general Mac compatibility. Other console revisions remain unvalidated.
