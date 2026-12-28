@@ -1,0 +1,23 @@
+STUDIO 2600+ P49 - CHANGES AND TESTING
+
+Menu media responsiveness
+- Artwork, cover-carousel and manual workers now start through libc posix_spawn rather than copying the large SDL menu process with fork. Separate process groups, parent-death protection, bounded cancellation, stale-result rejection and worker-side image decoding remain.
+- New profiling counters separate worker startup, retired-job cleanup, result handling, cache eviction and manual work. Report format 3 is supported alongside older saved report formats. Timings remain in RAM until explicitly saved.
+- This targets a possible source of the remaining P48 media pauses. Local tests establish behavior and safety; a fresh console report is needed to quantify actual improvements. CPU remains at 1.2 GHz with no clock, voltage or governor changes.
+
+Restored Default graphics
+- Game Boy/Color, GBA, Atari Lynx, Master System, Game Gear, PC Engine, Neo Geo Pocket/Color and SNES use the restored Default console pictures, wordmarks and controller icons.
+- Header wordmarks retain transparency and the common black outline/drop shadow, with no backing boxes. Existing 2600/7800 contrast treatment is retained.
+- SNES, Super Nintendo and both Snes9x names now route to SNES graphics before the NES rule. NES remains separate. This is a graphics-routing change; game control remaps and core settings are preserved.
+- A checked shared compressed resource replaces duplicated embedded newer-core drawings in the menu and loading screen. Sources/credits are included. Palette transparency is preserved before scaling; originals are untouched. Missing or damaged resources fall back safely.
+- The fixed 32 MiB application image, official-firmware/boot/GPT checks and installer write bounds are unchanged.
+
+Suggested console checks
+1. Turn Demo Off, browse long artwork-rich USB and internal folders in Default and standard interfaces, and compare short taps, held scrolling, direction reversal and returning to recent games.
+2. Check new-core root/folder icons, header logos, missing-art fallback, carousel and loading screens. Check both SNES engines and an NES game to confirm their graphics remain distinct.
+3. Check details/manual pages, controller reconnect and returning from games. Save a fresh menu timing report after testing; Advanced/Read-MenuPerformance.ps1 accepts report versions 1, 2 and 3.
+
+Retained P48 behavior
+Demo defaults: On, 30-second idle, 4-second preview, 60-second game demonstration, 4-second return pause; adjustable in Settings. Automatic starts are blocked by settings, searches, details/manuals and active PC operations. Both SNES engines default threaded video On and fresh Auto frameskip; existing explicit choices are preserved. USB packs, artwork, manuals, favourites and libraries need no rebuild.
+
+P49 is a local test package. No console flash, user USB modification or GitHub publication was performed during packaging. Compatibility remains the tested Pac-Man Edition Standard 2.0.1.7 installation target. Hardware acceptance and unresolved game-specific speed limitations are not implied by local tests.

@@ -1,0 +1,13 @@
+P50 MEDIA / SDL INVESTIGATION
+
+P49 physical baseline: manual_tick caused 19 standard-USB pauses above 100 ms (max 137.093 ms), while worker startup max was 1.013 ms. Separate isolated SDL event pumping reached 301.240 ms and logic reached 141.205 ms. Counter scopes overlap and the saved report cannot identify individual kernel/driver calls or prove a sound-opening cause.
+
+Source inspection confirms manual JPEG decoding/texture creation occurred inside manual_tick on the UI thread. P50 moves decode to the worker and preserves every decoded pixel at the existing 1280x1280 maximum; UI raw upload stays on the render thread. The real ARM decoder test identifies SDL 2.0.12 and validates exact pixel output at 1280x1200.
+
+Upstream SDL 2.0.12 source shows PollEvent routes through WaitEventTimeout, which calls PumpEvents. The old explicit PumpEvents plus PollEvent loop therefore performed redundant backend polls. The queue-drain change uses PeepEvents after a single explicit pump, bounded to 64 events. No SDL driver binary is patched or rebuilt, and the physical 301 ms stall is not claimed solved without a new report.
+
+References:
+https://raw.githubusercontent.com/libsdl-org/SDL/release-2.0.12/src/events/SDL_events.c
+https://raw.githubusercontent.com/libsdl-org/SDL/release-2.0.12/src/core/linux/SDL_evdev.c
+
+Profiler v4 separately times SDL queue draining, sound-device opening and full-resolution manual texture upload; all eight interface/menu scopes remain. Next physical capture should use Demo Off and the same game folders/details/manual interactions where possible. CPU stays at 1.2 GHz.

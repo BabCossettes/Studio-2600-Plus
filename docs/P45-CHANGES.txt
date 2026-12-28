@@ -1,0 +1,23 @@
+Studio 2600+ P45 - local test candidate
+
+Manual controls
+- Fire + Left/Right turns manual pages while retaining zoom. Folder search and browser shortcuts stay inactive while the reader owns focus.
+- Normal folder search still works after leaving details. Both Default and standard interfaces are covered by the USB-folder regression.
+
+Optional USB controller speed controls
+- Settings > Controllers: R2 fast-forward and L2 rewind are independent switches. Both default Off; changes apply on the next game launch.
+- Use a supported Logitech F710 X-mode or tested 8BitDo XInput/Switch-style profile. PS4: R2/L2; Switch-style: ZR/ZL. A compatible receiver presentation is required.
+- Hold R2/ZR for fast-forward (up to a configured 2x); release for normal play. Available speed depends on the game, core, shaders and spare CPU capacity.
+- Enable L2/ZL rewind explicitly to record a bounded 8 MiB RAM history, sampled every three frames. Hold to move back through available history; release to resume. History begins at game launch and is not saved between sessions. Core save-state support is required.
+- Rewind can reduce performance even when not held. Turn it Off and relaunch if a game slows down or the core does not support it. No history recording is enabled by default.
+- Enabled speed controls reserve their triggers. In particular R2 ordinarily supplies SNES R; turn fast-forward Off for games that need that mapping. Disabled controls preserve the usual mappings. Existing custom RetroArch remaps may require review.
+- No new per-frame controller polling loop is added; the native frontend handles the hold controls.
+
+Existing collections
+- No ROM, artwork, manual or optional-core-pack rebuild is needed. Existing p40/p43/p44 packs are unchanged; gpSP and RACE remain optional USB packs.
+- Installer safety checks and the tested Pac-Man Edition 2.0.1.7 target are retained. P45 hardware acceptance is pending.
+
+Validation
+- Actual pinned ARM RetroArch plus a synthetic stateful core and linuxraw input events: independent hold/release controls, rewind history, disabled history and game-trigger ownership.
+- Synthetic core state size matches gpSP's tested state size; this is not a claim about game speed on physical hardware.
+- USB manual/search regression, saved settings, full ARM supervisor and source-bound installer/image checks. Unchanged P44 core/artwork evidence is inherited and identified.

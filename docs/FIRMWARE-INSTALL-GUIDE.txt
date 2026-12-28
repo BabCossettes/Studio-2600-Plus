@@ -1,34 +1,16 @@
-STUDIO 2600+ P43.1 - LOCAL TEST BUILD
+STUDIO 2600+ P50 - LOCAL TEST BUILD
 
-Extract the complete ZIP and run Studio 2600+ Setup P43.1.exe.
-Install/update console installs the P43.1 GBA browsing and menu-recovery fix.
-Existing GBA files, P43 core pack, artwork and prepared manuals can be reused.
-Target remains the tested yellow 2600+ Pac-Man Edition on official 2.0.1.7;
-official-image, boot, partition and fixed write-range checks remain enabled.
+Extract the complete ZIP and open Studio 2600+ Setup P50.exe.
+Console firmware: REQUIRED (P50). Install / update console uses the verified official Standard 2.0.1.7 image and tested Pac-Man Edition target. The PC update check never flashes a console automatically.
 
-GBA: use Optional USB cores and select Game Boy Advance (gpSP), or Update USB
-stick and check the new GBA pack. Put uncompressed .gba files in Roms/Game Boy
-Advance. Existing stick contents can stay; no complete-library recopy required.
-The new verified core installs under .studio-core-packs/p43. Earlier GB/Lynx/PCE
-packs keep their p40 paths and unchanged hashes. GBA supports up to 32 MiB from
-USB only; other cores retain their existing limits. The bundled upstream
-open-source BIOS replacement is used; no proprietary BIOS or games supplied.
-GBA effects start Off; benchmark games before enabling shaders. Hardware
-performance/compatibility is pending, even though ARM synthetic tests pass.
+Core features: USB and internal libraries, optional extra cores, artwork/screenshots, USB manuals with zoom/pan, search, USB favourites and controller support. No ROMs or BIOS included. Built for couch-compliant beer buddies!
 
-Manuals: Fit remains the default whenever full-screen reading opens.
-Hold FIRE and tap UP to cycle Fit -> 2x -> 3x -> Fit. Hold FIRE and tap DOWN
-for Fit. At 2x/3x, directions pan; at Fit, LEFT/RIGHT turns pages.
-A FIRE click while zoomed returns to Fit; a FIRE click at Fit returns to details.
-Controller Back returns to details directly. Zoom is bounded to prepared page
-resolution; no new PDF conversion is needed for existing prepared manuals.
+P50 adds background full-resolution manual decoding, per-core threaded-video controls and standard-interface artwork presentation fixes. CPU stays at stock 1.2 GHz. See docs/P50-CHANGES.txt for details and testing.
 
-P42.1 batch preparation fixes, select/deselect-all and global layouts remain.
-All changes/testing limits are in docs/P43.1-CHANGES.txt. Console acceptance is
-pending. This package has not been flashed or published during preparation.
+Existing USB core packs, ROMs, artwork, manuals and prepared libraries can be reused. No re-scrape, manual conversion or USB core-pack reinstall is required.
 
-For couch-compliant beer buddies: choose the next game without leaving the couch.
+Settings > Core settings > Threaded video by core provides On/Off for each shared core, plus Restore defaults. Reload a game after changing it. Existing MAME/SNES threaded defaults are retained; other cores retain their previous behavior until explicitly changed. Settings > Controllers contains Fast-forward/Rewind controls. Threaded video enabled fast-forward in user testing, including GBA; compare with the same game after relaunch.
 
-P43.1 fixes GBA folder menu/cache limits and recovers menu failures to Studio. Existing USB ROMs/artwork/manuals and P43 gpSP pack can be reused; install the P43.1 firmware.
+For a browsing comparison, turn Demo Off and test both interfaces. After at least five seconds of browsing, use Settings > Advanced settings > Save menu timing report, reconnect to the PC and use Advanced/Read-MenuPerformance.ps1 -Saved -Port COM7. P50 report format 4 separates manual upload, SDL queue processing and audio-device opening.
 
-Application target SHA256: ed4c5b98abbcd0063de83b59cf086d26182ccecb39068638e2d202772f8cec55
+Application target SHA256: 840d633260491587fbb1e348eea2c9fb2e274430e8c6072bafcbcad852b2fd4d

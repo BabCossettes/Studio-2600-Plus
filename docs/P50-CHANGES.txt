@@ -1,0 +1,32 @@
+STUDIO 2600+ P50 - CHANGES AND TESTING
+
+Manual reader responsiveness and quality
+- Prepared USB manual JPEGs now decode in the cancellable background worker. Full decoded dimensions (up to the existing 1280-pixel bound in either direction) and every decoded BGRA pixel are retained; there is no reduction to artwork-preview size.
+- The UI accepts checked raw pixel packets and uploads textures, without JPEG decoding. A current page stays visible until its replacement is validated. Fit default, zoom/pan, zoom-preserving Fire+Left/Right page turns, Fire+Up/Down zoom and Fire/Back exit remain.
+- Native and actual ARM SDL 2.0.12 tests compare a synthetic 1280x1200 JPEG pixel-for-pixel with the direct decoder. Reader tests cover both interfaces, paging while zoomed, cancellation, unsafe references and RAM cleanup. Existing prepared manuals need no conversion.
+
+Per-core threaded video
+- Settings > Core settings > Threaded video by core provides persistent On/Off controls for 16 frontend core slots, including both SNES engines, built-in Atari cores and optional USB cores.
+- Mega Drive/Master System/Game Gear share PicoDrive; Game Boy/Color share Gambatte. Settings follow the actual core, not each system folder.
+- Existing defaults remain: MAME and both SNES engines On; other cores retain prior configuration until overridden. Restore defaults clears only these overrides. Explicit Off is respected even for MAME/SNES. Reload the game after changing a value.
+- Threaded video improves speed and enables fast-forward in reported console testing (including GBA). This finding is recorded; universal full-speed or controller compatibility is not implied. Threaded rendering can change latency/compatibility, so On and Off remain available. Fast-forward also needs its controller option enabled.
+- Tests cover the actual settings page, independent persistent choices, explicit On/Off before/after conflicting base configuration and in the final overlay, corrupt-file refusal and failed-save behavior.
+
+Standard Studio interface artwork
+- Artwork has a fixed reserved region, so clearing/loading metadata cannot enlarge the retained previous picture. The metadata summary uses two lines above that region; full descriptions remain in details.
+- Console photographs now remain available with Default Off, including system-folder/list and game-details no-art fallbacks. Details use console pictures instead of controller pictures. Existing restored resources and SNES/NES routing are retained.
+- Pixel-bound checks verify retained artwork dimensions during delayed replacement; real SDL screenshots check standard list/details console fallbacks and both interface modes.
+
+SDL/input investigation and shortcuts
+- SDL 2.0.12 PollEvent internally pumps events. The menu previously explicitly pumped and then repeatedly called PollEvent, duplicating backend polling. P50 pumps once and drains at most 64 queued events via PeepEvents. It retains window/quit handling and the raw controller reader.
+- Separate event-queue, audio-device-open and manual-upload counters are added in report v4; old reports v1-v3 remain readable. This removes redundant work but does not establish that the isolated 301 ms backend stall is fixed. A fresh physical report is needed to distinguish the remaining driver and first-sound costs.
+- PicoDrive previously has no quick-menu action assigned by the normal default combo set. If Fire+Left is unassigned and a spare combo slot exists, a two-second Fire+Left/release quick-menu default is supplied for Mega Drive/Master System/Game Gear. Existing assigned chords/actions take priority and saved combos are not rewritten. Explicit advanced combo settings remain available.
+
+Console checks
+1. Open details/manuals, zoom/pan, and turn pages while zoomed. Compare crispness and selection responsiveness with P49.
+2. With Default Off, browse artwork-rich and missing-art games/folders in USB and internal libraries; watch retained-image size, console fallbacks and details.
+3. Toggle GBA or another tested core's threaded video On, relaunch, enable fast-forward and compare R2. Check persistence after restart. Check explicit Off and Restore defaults independently.
+4. On Mega Drive, hold Fire+Left for two seconds then release; an existing conflicting custom combo is preserved.
+5. Turn Demo Off, browse both interfaces, save a fresh menu timing report and reconnect for read-only collection.
+
+CPU remains stock 1.2 GHz. Installer boot/GPT/partition/write safeguards and the fixed 32 MiB application target remain unchanged. This is a local test package; no console flash, real USB modifications or GitHub publication was performed during packaging. Actual P50 browsing/fast-forward behavior awaits user testing.

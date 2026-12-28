@@ -62,3 +62,12 @@ The separate PS4 / Xbox XInput profile retains its existing arrangement.
 Minus + Plus held returns to Studio; Minus + R3 cycles shaders;
 Minus + L3 opens the MAME menu. The receiver's input mode must match testing.
 
+
+P50 SPEED / FAVOURITES
+Enable optional R2 fast-forward and L2 rewind under Controllers; rewind starts
+Off. For reported fast-forward improvement, enable that core's threaded video
+and relaunch. Compatibility varies; Atari 2600/7800 rewind remains unconfirmed.
+The assigned top face button marks/unmarks a selected USB game as a favourite:
+Y on F710/XInput, X at the top on Switch-style. Browse USB Favourites afterward.
+PicoDrive: Fire+Left held for two seconds, then released, opens Quick Menu when
+Left is unassigned and an action slot is free. Saved custom combos take priority.

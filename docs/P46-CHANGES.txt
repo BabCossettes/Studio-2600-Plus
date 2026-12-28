@@ -1,0 +1,21 @@
+Studio 2600+ P46 - diagnostic/test candidate
+
+Power capability inventory
+- Adds a bounded, fixed-path read-only serial collector for available sleep states, CPU idle/frequency controls, software LED controls, USB/controller wake attributes and selected runtime diagnostics.
+- Advanced/Read-PowerCapabilities.ps1 reads the report over COM7 and saves it beside the script. The collector never attempts suspend, changes clocks/USB role, writes sysfs or installs anything. Installing this firmware is a separate explicit action.
+- P45 exposes only eight existing system files and cannot report power capabilities. Linux 4.4.194 was read successfully, but this does not establish suspend/wake support. Missing files are reported as unavailable. Listed capability flags do not prove working resume or receiver wake.
+
+Internal library browsing
+- Hides empty metadata, screenshots, manuals and other recognized media-support folder subtrees in the internal catalogue. Already-transferred libraries benefit without retransferring or deleting folders.
+- Support names containing actual games remain visible. Ordinary intentionally empty folders remain visible. Paging/counts use visible entries; a saved location in a hidden support folder returns to its parent.
+- Original catalogue and stored game/artwork objects are preserved.
+
+GBA fast-forward candidate
+- Uses gpSP's dedicated native R2 fast-forward action when Studio R2 fast-forward is On, avoiding two independent owners of the same trigger. Off disables that dedicated action. No optional core-pack reinstall is needed.
+- Other cores retain the existing frontend hold action. L2 rewind remains optional and Off by default. Existing saved preferences are retained.
+- Actual ARM gpSP tests verify native hold/release requests. This is a candidate for the reported P45 no-speed-change issue, not a claim of a confirmed hardware fix. Physical tests should begin with shaders Off, the matching USB gamepad profile and the game relaunched after changing settings.
+- Studio disables normal RetroArch OSD notifications, so the absence of a fast-forward indicator is not proof that the trigger was ignored. Available speed still depends on CPU/GPU headroom.
+
+Target and safeguards
+- Tested installation target remains Pac-Man Edition with the exact official Standard 2.0.1.7 image. Boot/GPT/write-range safeguards remain.
+- No sleep feature or automatic power changes are enabled. No ROMs, BIOS, manuals or private console captures are included.

@@ -1,0 +1,7 @@
+{
+  "bytes": 279680,
+  "sha256": "d6e5f481e7b96d9fee8137bc6f03d0a323d05083179ecec756770ff6dbcfff0d",
+  "commit": "c660d9ab5aafb47aefff90182ca90d319ad9b077",
+  "studio_bridge": true,
+  "architecture": "ARMv7 hard-float"
+}

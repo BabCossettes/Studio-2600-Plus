@@ -1,0 +1,22 @@
+Studio 2600+ P47
+Console firmware: REQUIRED (P47) for console changes; PC update check is separate.
+
+Menu responsiveness
+- Navigation audio keeps one paused output device between cues instead of reopening it for every item. Mute/theme changes and game launch still release it.
+- Long labels use bounded UTF-8 prefix fitting. A local real-TTF test reduced a representative label from 176 measurements to 9; 300 synthetic labels took about 55 ms rather than 311 ms on the host. These are WSL software-rendering results, NOT console latency or FPS.
+- Artwork work is deferred while held scrolling changes selections quickly, retaining the previous image. Existing four-pair cache, fast-scroll onset of one second and ROM-list-only fast scrolling remain.
+- Aggregated microsecond counters cover root, settings, internal and USB browsing separately, in Default and standard interfaces: input, bridge, logic, artwork, theme/carousel, text/texture creation, draw/present and selection-to-present. Automatic collection stays in RAM, cumulative across menu restarts until power-off, refreshed at most every five seconds and on exit. Settings > Advanced settings > Save menu timing report explicitly saves a small aggregate snapshot internally so it can be retrieved after power-off with Read-MenuPerformance.ps1 -Saved. There are no automatic persistent profiling writes. Nested phases overlap and must not be added together. Worker wall time includes scheduling/waiting, not just CPU time. Selection-to-present starts at the input-processing loop, not at the physical switch.
+- Physical console responsiveness and final GPU/storage bottlenecks require the P47 hardware report. No CPU/voltage/governor change; retain the stock 1.2 GHz setting.
+
+MAME
+- Fresh MAME settings default to Auto frameskip; saved Off/advanced/Auto/Aggressive preferences remain available and are preserved. When upgrading with older saved preferences, choose Settings > Arcade frameskip > Auto if needed.
+- Threaded video defaults On for MAME only, including the final launch overlay. The user reports full-speed playback in tested games with it enabled, without frameskip. This is not a guarantee for every game. Other cores retain their defaults pending comparison; threading can affect latency/frame pacing. The RetroArch setting remains available during a session.
+
+PC updates
+- Nonblocking startup check of public GitHub releases, with a manual Studio updates button and a remembered opt-out.
+- Published experimental releases are included and labelled. Numeric versions prevent downgrade from a newer local test build. Offline/rate-limit failures do not prevent ordinary use.
+- Shows release notes and the Console firmware line before download. Packages are optional; console installation remains a separate deliberate step.
+- Downloads only the pinned repository asset, validates size and GitHub SHA-256 digest, bounds archive extraction and rejects unsafe paths. A release lacking a digest offers manual download instead.
+- Opens the verified package from a new LocalAppData version folder. The previous installation, ROMs, artwork, manuals and existing settings remain available. Use the updated folder or a shortcut to it next time.
+
+Existing P46.1 diagnostic deadlines, manual controls, optional core packs and installer safety checks remain. Fast-forward/VSync physical comparison and actual suspend/controller wake remain unresolved; no new sleep feature or universal speed claim.

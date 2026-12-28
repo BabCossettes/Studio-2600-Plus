@@ -13,3 +13,5 @@ Studio 2600+ is a collection of components under different licences. **No single
 See `licenses/THIRD-PARTY.txt` and the accompanying component-specific notices for details.
 
 The optional gpSP pack retains its upstream GPL-2.0 licence; matching modified source and build wrappers are in `docs/GBA-Core-Sources-P43.zip`. PDFium and its dependencies retain their individual upstream terms under `licenses/pdfium/` and in the full release. Game manuals are user-supplied and excluded.
+
+The optional RACE Neo Geo Pocket/Color pack retains its upstream terms. Matching modified source, build wrappers and notices are in docs/RACE-Core-Sources-P44.zip. Restored Default graphics retain the original theme/artwork credits in docs/restored-theme-credits.txt and the matching source archive. No new GSG theme pack is included in P50.

@@ -1,0 +1,11 @@
+P44 - Manuals, artwork, favourites and Neo Geo Pocket/Color
+
+Manuals: Fit on entry. Fire+Up zooms in; Fire+Down zooms out (Fit/2x/3x). Fire+Left/Right turns pages without losing zoom; new pages start at the top. Directions pan while zoomed. Fire alone or controller Back returns directly to details. Modifier release does not also exit.
+PDF picker commits the active edit, updates the model and refreshes the chosen row immediately. Suggested title matches are clearly labelled and unchecked for review; sequel numbers and systems are respected.
+Artwork: previous image remains until replacement is ready; stale metadata is cleared. A four-pair decoded cache reuses recently viewed artwork. Smooth eased two-image fades or Instant transitions can be selected in Menu appearance. Image loading remains paused during fast scrolling. No blanket conversion of existing artwork required.
+Favourites: in USB game browsing, the top face button on supported USB/XInput profiles (F710 Y, PS4 Triangle, Switch-style X) toggles a star. Open Favourites from the USB root. The USB stick stores bounded original-path references, not copied ROMs. Missing games fail clearly and can be removed from favourites. Favourites are currently USB-library only (512 maximum).
+Browser filtering hides FOUND.nnn recovery folders and recognized flat artwork/manual support folders without game-like content. Real game folders are preserved; old folder caches rebuild once.
+Game loading/menu hints emphasize joystick Down+Fire hold and USB profile Back+Start exit combos. Select+Reset remains a fallback.
+Optional USB RACE pack adds Neo Geo Pocket/Color (.ngp/.ngc/.ngpc, up to 4 MiB). P44 header/loading artwork, source pins and independent saved shader choice are included. Install the P44 firmware and RACE pack. Older p40 and p43 optional packs stay unchanged. Physical performance, game saves and controller behaviour require testing on console.
+Prior P43.1 GBA/menu fixes and P42.1 batch manual fixes remain. No ROMs, proprietary BIOS, manuals or full official firmware image supplied. All current installer safeguards remain.
+Still couch-compliant beer buddies!

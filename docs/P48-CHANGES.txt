@@ -1,0 +1,32 @@
+Studio 2600+ P48
+Console firmware: REQUIRED (P48) for these console changes.
+
+Controller navigation
+- Retains bounded discovery handles and immutable names/axis maps for js0..js7, including ignored Deeplay keyboard-style input. Stable rescans no longer repeatedly open/query/close each discovered device.
+- Poll-based hangup handling and generation tags recognize replacement at the same joystick number. Manual selection, F710/8BitDo preference and DB9 co-existence remain.
+- Cached event queues are drained on adoption, with the existing neutral/release guards retained. Handles are close-on-exec; TTY-based tests use no-controlling-terminal opens.
+- P47 hardware showed repeated 100-520 ms pauses in the coarse input stage. P48 targets that source pattern; physical improvement still needs the new console timing report. CPU remains 1.2 GHz.
+
+Artwork
+- The existing cancellable worker now decodes and scales bounded PNG/JPEG/BMP/gzip-BMP artwork. It returns a fixed 480x360 BGRA RAM buffer; the menu primarily performs texture upload.
+- Original USB/internal artwork is unchanged. Existing reference indexes and prepared art are reusable. Malformed images remain optional failures; missing SDL in a minimal/legacy runtime preserves encoded compatibility fallback.
+- Previous-art retention, bounded decoded cache, stale-worker cancellation and manual image rendering remain. Temporary decoding files are cleaned with retired workers. SDL textures stay on the menu thread.
+
+Profiler
+- Explicit production settings marker replaces the incorrect safe-power-off-bit classification. Real settings now have their own buckets in Default and standard views.
+- Report version 2 splits SDL events, audio tick, primary discovery and alternate discovery, and records any compatibility decoding on the UI. Nested timings are wall times, not CPU utilization or additive totals.
+- Automatic collection stays in RAM. The explicit Save menu timing report action stores a small snapshot internally for read-only PC retrieval after power-off. Reader supports v1/v2 and aligned bounded reads up to 32 KiB.
+
+Demo mode
+- On by default; configured from Settings > Demo mode. Separate CRC-protected preferences preserve existing library/controller formats.
+- Current game folder/catalogue window only; does not recursively scan the stick or enter arbitrary folders. Chooses another eligible game where possible, shows its title/artwork, launches through normal validation and returns to that same selection.
+- Original archived defaults verified: idle 30s, preview 4s, game 60s, after-demo hold 4s (the next 4s preview follows). All timings adjustable, including 10/15s pauses. No automatic Start/coin/button inputs are injected; actual attract behavior depends on the game.
+- Meaningful controller input, physical SELECT/RESET or the timer ends a demo. Normal exit combos still work. Selection after return uses normal Show details/Launch behavior.
+- No auto start from settings, searches, details, manuals, pending UI work, maintenance or transfers. Recent PC protocol activity defers automatic starts. Failed loads return safely through Studio.
+- Demo SRAM/state paths use a private RAM namespace. Explicit save arguments are redirected too; normal save paths are restored for manual play. Bounded nonrecursive cleanup only touches the private demo RAM directory. No ROM/BIOS or manual progress is deleted. Normal manually launched games have no demo timeout.
+
+SNES
+- Both Snes9x 2005 and 2002 (actual frontend core slots 9/10) get threaded video On. Fresh per-core options seed Auto frameskip; existing explicit choices remain. NES/GBA/other defaults are unchanged. MAME P47 defaults remain.
+- User reports a substantial benefit with SNES threading/Auto; compatibility, latency and shader performance still vary by game. Existing SNES engines/core binaries are unchanged.
+
+PC startup updates, existing controls/manual features and installer GPT/boot/write-bound safety checks remain. No console flashing or GitHub publication occurred during preparation.

@@ -1,4 +1,4 @@
-USB MANUALS - P43.1
+USB MANUALS - P50
 
 1. Extract the complete release, including Manual Tools beside Setup.
 2. Use Setup -> USB manuals... and choose the USB system/ROM folder (for example
@@ -14,11 +14,10 @@ USB MANUALS - P43.1
 6. Prepare checked manuals. Completed work is retained if cancelled. Repeating
    preparation reuses the cache unless the document/layout changes. Leave at
    least 100 MiB free during preparation. Safely eject the USB stick afterward.
-7. Install P43.1 firmware. In console appearance/library settings cycle Game
+7. Install P50 firmware. In console appearance/library settings cycle Game
    selection to Details + USB manuals. Select a USB game with FIRE.
    RIGHT opens the available manual full-screen. LEFT/RIGHT turns pages.
-   At Fit, FIRE returns to details. Controller Back returns directly. FIRE in
-   game details plays the game.
+   FIRE or controller Back returns directly to game details, at any zoom.
 
 Manuals are optional; no PDF collection is supplied. The USB manual tool can
 also use other readable, unencrypted PDFs. Original PDF/source files stay intact.
@@ -32,15 +31,23 @@ PDFs plus the gamelist links so Update USB stick can rebuild missing caches.
 Do not delete those caches until ready to prepare again. Update acts only on
 selected system folders; opening an artwork collection does not render PDFs.
 Internal libraries do not copy manuals or pages. Reading manuals for internal
-ROMs through a separate USB link is not implemented in P43.
+ROMs through a separate USB link is not implemented.
 
 The renderer runs as a separate process. Invalid/encrypted/oversized PDFs or
 conversion limits leave a named error; completed manuals remain available.
 Renderer licences, version/pins and original upstream wheel are included.
 
-P43 FULL-SCREEN ZOOM/PAN
-Fit on entry. Hold FIRE and tap UP to cycle Fit, 2x, 3x; FIRE+DOWN resets Fit.
-Directions pan while zoomed. Return to Fit to turn pages with LEFT/RIGHT.
-FIRE click resets Fit when zoomed; at Fit it returns to details. Controller
-Back returns directly. Existing prepared pages work; zoom cannot add detail
-beyond their cached resolution. No interactive PDF parsing is performed.
+P44 FULL-SCREEN ZOOM/PAN
+Fit on entry. Hold FIRE+UP to step in and FIRE+DOWN to step out (Fit, 2x, 3x).
+Hold FIRE+LEFT/RIGHT for previous/next page at the same zoom, starting at top.
+Directions pan while zoomed; LEFT/RIGHT also page directly in Fit.
+A FIRE click or controller Back returns directly to details, at any zoom.
+Existing prepared pages work; zoom cannot add detail beyond their resolution.
+
+PDF choice: double-click the PDF field. The chosen path is committed immediately.
+Suggested title matches are labelled and unchecked: review before checking Use.
+Prepare checked manuals continues past individual failures; completed caches stay.
+
+P50 reader focus: Fire+Left/Right pages never open folder search while a manual is open. Fire or Back returns to details.
+
+P50 decodes manual JPEGs in the background at their original prepared resolution. Existing pages work without reconversion. Fit default, zoom/pan and zoom-preserving page controls remain.

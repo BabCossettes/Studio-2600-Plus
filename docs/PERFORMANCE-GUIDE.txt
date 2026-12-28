@@ -1,3 +1,20 @@
+P50 THREADED VIDEO / FAST-FORWARD
+
+Settings > Core settings > Threaded video by core provides persistent On/Off.
+Reload the game after changing it. Existing MAME/SNES threaded defaults remain
+On; other cores retain earlier defaults until overridden. Restore defaults
+only clears these overrides. Shared systems use their core's common setting.
+
+Threaded video improved speed and enabled fast-forward in reported console
+testing, including GBA. Enable R2 fast-forward under Controllers and relaunch
+after changing threaded video. Rewind is Off by default; Atari 2600/7800 rewind
+remains an open report. Not every game/core/controller combination is validated.
+Threaded rendering can change latency or compatibility, so compare On and Off.
+
+P50 browsing is reported very good in both interfaces. CPU stays at 1.2 GHz.
+Background manual decode preserves full page resolution. Remaining occasional
+SDL/audio costs need fresh timings before claiming all pauses are eliminated.
+
 PERFORMANCE AND PICTURE SETTINGS
 
 Performance depends on the core, game, scene and picture settings. Shaders

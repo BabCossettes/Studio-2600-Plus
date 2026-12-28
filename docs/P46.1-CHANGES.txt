@@ -1,0 +1,11 @@
+Studio 2600+ P46.1 - power collector safety correction
+
+The P46 read-only inventory attempted /sys/power/wakeup_count in the supervisor. On the tested Linux 4.4.194 console, that read stalled while wake events were active. Read-only does not mean nonblocking; O_NONBLOCK does not protect this sysfs callback.
+
+P46.1 excludes that file and isolates every power-inventory file/attribute read in a short-lived child process. An 850 ms parent deadline returns unavailable rather than waiting indefinitely. Stuck children are bounded and reaped without blocking the supervisor. The PC collector skips the counter too. No suspend, clock, USB-role, power-setting or firmware-writing commands are part of the inventory.
+
+The partial live report confirms /sys/power/state lists freeze and mem. This is kernel suspend capability, not confirmation that the board resumes correctly or that a controller can wake it. No suspend was attempted.
+
+P46 GBA fast-forward routing and internal support-folder filtering remain unchanged. Hardware fast-forward is still unresolved. User reports rewind works on most tested cores, with 2600/7800 exceptions. Those exceptions need separate investigation; no compatibility claim is changed.
+
+Existing ROMs, artwork, manuals and optional core packs can be reused. Kernel/boot/write-range installer safeguards remain. P46.1 is a local diagnostic correction, not a sleep-mode release.

@@ -1,0 +1,17 @@
+{
+  "environment": "WSL x86_64 software SDL/real TTF; not console FPS",
+  "results": {
+    "baseline_p461": {
+      "labels": 300,
+      "first_label_measures": 176,
+      "total_measures": 52885,
+      "elapsed_us": 310519
+    },
+    "candidate_p47": {
+      "labels": 300,
+      "first_label_measures": 9,
+      "total_measures": 2708,
+      "elapsed_us": 55262
+    }
+  }
+}
