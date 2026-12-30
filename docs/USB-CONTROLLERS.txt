@@ -30,7 +30,7 @@ XINPUT PROFILE CONTROLS (F710 / OBSERVED 8BITDO XBOX MODE)
 Menu: bottom face button selects, right face button goes Back. D-pad and left
 stick navigate. Extra face buttons are not combined with the main Fire action.
 Games: Back/Minus/Share is Select or coin; Start/Plus/Options is Start.
-Hold Back + Start for one second to return to the library. RB/R1 resets
+Hold Back + Start for about 0.3 seconds to return to the library. RB/R1 resets
 (except Lynx: LB/RB are Option 1/2, Start pauses, Back rotates, Back+RB resets).
 Back + R3 cycles shaders. Back + L3 opens the MAME menu; L3 alone does not.
 On 2600, Back+LB / Back+RB toggle left/right difficulty switches.
@@ -63,11 +63,4 @@ Minus + Plus held returns to Studio; Minus + R3 cycles shaders;
 Minus + L3 opens the MAME menu. The receiver's input mode must match testing.
 
 
-P50 SPEED / FAVOURITES
-Enable optional R2 fast-forward and L2 rewind under Controllers; rewind starts
-Off. For reported fast-forward improvement, enable that core's threaded video
-and relaunch. Compatibility varies; Atari 2600/7800 rewind remains unconfirmed.
-The assigned top face button marks/unmarks a selected USB game as a favourite:
-Y on F710/XInput, X at the top on Switch-style. Browse USB Favourites afterward.
-PicoDrive: Fire+Left held for two seconds, then released, opens Quick Menu when
-Left is unassigned and an action slot is free. Saved custom combos take priority.
+P53: Back first + top face cycles session aspect (F710 Y, PS4 Triangle, Switch-profile X). Dedicated USB Back+Start and physical Select+Reset holds use about 0.3 seconds; Atari/BlueRetro joystick combo settings are unchanged.

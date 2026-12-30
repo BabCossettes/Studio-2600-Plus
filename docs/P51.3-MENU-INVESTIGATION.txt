@@ -1,0 +1,7 @@
+P51.3 investigation notes
+
+P51.2 saved COM7 report: root Default selection-to-present mean 13.269 ms over 101 samples, max 24.018 ms. Default USB mean 15.500 ms over 665 samples, max 34.666 ms, two over 33 ms and none over 100 ms. Fast and Detailed share the same scope, so the report is not a controlled comparison. One root SDL event-pump pause reaches 301.305 ms; one USB manual upload reaches 63.122 ms. These are separate from held-scroll state and are not claimed fixed.
+
+Physical feedback confirms P51.2 cartridge loading, Fast appearance and interface-specific setting visibility. Third-tier scrolling can leave later holds double-jumping. Timing reports do not capture the hold state. Isolated tests reproduce stale acceleration with a batched neutral/repress in original P51.2 and verify the P51.3 per-event reset. Window reload axis-state loss and folder acceleration inheritance are also corrected. Physical verification of this correction remains pending.
+
+Private hardware evidence stays outside this distribution. CPU remains 1.2 GHz; no console flash or public release is performed by packaging.

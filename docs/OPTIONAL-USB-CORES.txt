@@ -1,6 +1,6 @@
-OPTIONAL USB CORES - P50
+OPTIONAL USB CORES - P53
 
-Install P50 firmware and use Setup > Optional USB cores or Update USB stick. Existing verified p40 (GB/Color, Lynx, PC Engine), p43 (GBA) and p44 (Neo Geo Pocket/Color) packs remain valid. No pack reinstall is needed for P50.
+Install P53 firmware and use Setup > Optional USB cores or Update USB stick. Existing verified p40 (GB/Color, Lynx, PC Engine), p43 (GBA) and p44 (Neo Geo Pocket/Color) packs remain valid. No pack reinstall is needed for P53.
 
 Original p40 pack details:
 Extract the complete ZIP and open Setup > Optional USB cores.
@@ -24,8 +24,8 @@ P43 adds optional Game Boy Advance / gpSP. Install its pack under p43; older
 p40 GB/Lynx/PCE packs remain valid. Only uncompressed .gba is recognised as GBA;
 zip remains the arcade route. ROMs are USB-only and at most 32 MiB. Use the new
 firmware and PC tools together. Effects start Off. Use Back+RB for reset with
-F710, preserving RB for GBA R. Console feedback reports good GBA performance in the games tried; this is not
-an all-game compatibility or speed claim. Source/build pins: GBA-Core-Sources-P43.zip.
+F710, preserving RB for GBA R. Native GBA game speed/compatibility is unconfirmed
+until hardware testing. Source/build pins: GBA-Core-Sources-P43.zip.
 
 P44 adds RACE for Neo Geo Pocket/Color, verified under .studio-core-packs/p44.
 Uncompressed .ngp/.ngc/.ngpc files up to 4 MiB are accepted from USB only. Mono

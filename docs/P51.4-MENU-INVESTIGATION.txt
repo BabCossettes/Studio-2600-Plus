@@ -1,0 +1,7 @@
+P51.4 post-held-scroll investigation
+
+P51.3 physical testing did not resolve the slowdown; Fast is affected too. USB aggregate selection-to-present averages 13.676 ms over 784 samples, max 31.258 ms. Discovery max 0.876 ms and spawn max 1.219 ms are short; worker wall time averages 96.365 ms/max 191 ms, including pickup delay. Aggregates cannot attribute the transition. The separate root SDL pause and manual upload remain open.
+
+P51.4 separates before/fast/after hold timings and adds bounded cache/worker/memory/input queue/actual-step evidence. It cancels obsolete artwork workers during fast browsing. This is a diagnostic candidate, not a confirmed hardware fix. Start cold, use Detailed for the first run, reproduce, and save the report before game launch/restart. Fast can be captured separately after another cold boot.
+
+Raw hardware reports stay private. No flash, setting change or public release is performed by packaging. Uninstall support is deferred to the next release.

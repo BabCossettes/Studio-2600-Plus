@@ -1,0 +1,1485 @@
+{
+  "environment": "WSL x86_64 SDL software/dummy display; not console latency",
+  "measurements": [
+    {
+      "scope": "0",
+      "phase": "input",
+      "calls": "68",
+      "total_us": "390",
+      "max_us": "59",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "bridge",
+      "calls": "68",
+      "total_us": "85",
+      "max_us": "15",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "logic",
+      "calls": "68",
+      "total_us": "32",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "media",
+      "calls": "68",
+      "total_us": "451",
+      "max_us": "89",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "theme",
+      "calls": "68",
+      "total_us": "6",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "carousel",
+      "calls": "68",
+      "total_us": "5",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "draw",
+      "calls": "27",
+      "total_us": "211762",
+      "max_us": "163530",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "0",
+      "phase": "present",
+      "calls": "27",
+      "total_us": "39",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "text",
+      "calls": "37",
+      "total_us": "128886",
+      "max_us": "31250",
+      "over16ms": "3",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "loop",
+      "calls": "68",
+      "total_us": "212755",
+      "max_us": "163691",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "0",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "13529",
+      "max_us": "4623",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "sdl_events",
+      "calls": "68",
+      "total_us": "43",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "audio_tick",
+      "calls": "68",
+      "total_us": "9",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "45",
+      "max_us": "45",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "6",
+      "max_us": "6",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "worker_reap",
+      "calls": "136",
+      "total_us": "16",
+      "max_us": "10",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "manual_tick",
+      "calls": "68",
+      "total_us": "54",
+      "max_us": "10",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "0",
+      "phase": "event_poll",
+      "calls": "68",
+      "total_us": "33",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "input",
+      "calls": "66",
+      "total_us": "481",
+      "max_us": "46",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "bridge",
+      "calls": "66",
+      "total_us": "100",
+      "max_us": "21",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "logic",
+      "calls": "66",
+      "total_us": "43",
+      "max_us": "4",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "media",
+      "calls": "66",
+      "total_us": "473",
+      "max_us": "102",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "theme",
+      "calls": "66",
+      "total_us": "4",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "carousel",
+      "calls": "66",
+      "total_us": "12",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "draw",
+      "calls": "27",
+      "total_us": "214426",
+      "max_us": "160821",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "1",
+      "phase": "present",
+      "calls": "27",
+      "total_us": "47",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "text",
+      "calls": "37",
+      "total_us": "135427",
+      "max_us": "33006",
+      "over16ms": "3",
+      "over33ms": "1",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "loop",
+      "calls": "66",
+      "total_us": "215576",
+      "max_us": "160985",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "1",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "16321",
+      "max_us": "7079",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "sdl_events",
+      "calls": "66",
+      "total_us": "61",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "audio_tick",
+      "calls": "66",
+      "total_us": "13",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "35",
+      "max_us": "35",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "5",
+      "max_us": "5",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "worker_reap",
+      "calls": "132",
+      "total_us": "6",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "manual_tick",
+      "calls": "66",
+      "total_us": "60",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "1",
+      "phase": "event_poll",
+      "calls": "66",
+      "total_us": "46",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "input",
+      "calls": "66",
+      "total_us": "573",
+      "max_us": "63",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "bridge",
+      "calls": "66",
+      "total_us": "113",
+      "max_us": "19",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "logic",
+      "calls": "66",
+      "total_us": "52",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "media",
+      "calls": "66",
+      "total_us": "481",
+      "max_us": "28",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "theme",
+      "calls": "66",
+      "total_us": "5",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "carousel",
+      "calls": "66",
+      "total_us": "19",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "draw",
+      "calls": "27",
+      "total_us": "241370",
+      "max_us": "180110",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "2",
+      "phase": "present",
+      "calls": "27",
+      "total_us": "57",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "text",
+      "calls": "36",
+      "total_us": "151316",
+      "max_us": "34885",
+      "over16ms": "3",
+      "over33ms": "2",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "loop",
+      "calls": "66",
+      "total_us": "242655",
+      "max_us": "180211",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "2",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "16679",
+      "max_us": "5757",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "sdl_events",
+      "calls": "66",
+      "total_us": "76",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "audio_tick",
+      "calls": "66",
+      "total_us": "13",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "50",
+      "max_us": "50",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "7",
+      "max_us": "7",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "worker_reap",
+      "calls": "132",
+      "total_us": "8",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "manual_tick",
+      "calls": "66",
+      "total_us": "84",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "2",
+      "phase": "event_poll",
+      "calls": "66",
+      "total_us": "49",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "input",
+      "calls": "67",
+      "total_us": "450",
+      "max_us": "45",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "bridge",
+      "calls": "67",
+      "total_us": "118",
+      "max_us": "28",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "logic",
+      "calls": "67",
+      "total_us": "45",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "media",
+      "calls": "67",
+      "total_us": "495",
+      "max_us": "89",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "theme",
+      "calls": "67",
+      "total_us": "11",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "carousel",
+      "calls": "67",
+      "total_us": "8",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "draw",
+      "calls": "27",
+      "total_us": "237292",
+      "max_us": "177715",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "3",
+      "phase": "present",
+      "calls": "27",
+      "total_us": "49",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "text",
+      "calls": "36",
+      "total_us": "150706",
+      "max_us": "33242",
+      "over16ms": "3",
+      "over33ms": "1",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "loop",
+      "calls": "67",
+      "total_us": "238455",
+      "max_us": "177864",
+      "over16ms": "1",
+      "over33ms": "1",
+      "over100ms": "1"
+    },
+    {
+      "scope": "3",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "16227",
+      "max_us": "4398",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "sdl_events",
+      "calls": "67",
+      "total_us": "60",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "audio_tick",
+      "calls": "67",
+      "total_us": "11",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "34",
+      "max_us": "34",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "6",
+      "max_us": "6",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "worker_reap",
+      "calls": "134",
+      "total_us": "5",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "manual_tick",
+      "calls": "67",
+      "total_us": "53",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "3",
+      "phase": "event_poll",
+      "calls": "67",
+      "total_us": "41",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "input",
+      "calls": "75",
+      "total_us": "381",
+      "max_us": "47",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "bridge",
+      "calls": "75",
+      "total_us": "85",
+      "max_us": "13",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "logic",
+      "calls": "75",
+      "total_us": "214",
+      "max_us": "160",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "media",
+      "calls": "75",
+      "total_us": "425",
+      "max_us": "92",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "theme",
+      "calls": "75",
+      "total_us": "9",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "carousel",
+      "calls": "75",
+      "total_us": "2",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "draw",
+      "calls": "14",
+      "total_us": "43975",
+      "max_us": "5008",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "present",
+      "calls": "14",
+      "total_us": "25",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "text",
+      "calls": "48",
+      "total_us": "2492",
+      "max_us": "426",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "loop",
+      "calls": "75",
+      "total_us": "45121",
+      "max_us": "5162",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "16244",
+      "max_us": "4187",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "sdl_events",
+      "calls": "75",
+      "total_us": "48",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "audio_tick",
+      "calls": "75",
+      "total_us": "24",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "36",
+      "max_us": "36",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "6",
+      "max_us": "6",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "worker_reap",
+      "calls": "150",
+      "total_us": "1",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "manual_tick",
+      "calls": "75",
+      "total_us": "41",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "event_poll",
+      "calls": "75",
+      "total_us": "23",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "4",
+      "phase": "audio_open",
+      "calls": "1",
+      "total_us": "156",
+      "max_us": "156",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "input",
+      "calls": "75",
+      "total_us": "421",
+      "max_us": "49",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "bridge",
+      "calls": "75",
+      "total_us": "92",
+      "max_us": "15",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "logic",
+      "calls": "75",
+      "total_us": "200",
+      "max_us": "150",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "media",
+      "calls": "75",
+      "total_us": "454",
+      "max_us": "96",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "theme",
+      "calls": "75",
+      "total_us": "10",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "carousel",
+      "calls": "75",
+      "total_us": "9",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "draw",
+      "calls": "14",
+      "total_us": "45343",
+      "max_us": "4971",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "present",
+      "calls": "14",
+      "total_us": "21",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "text",
+      "calls": "48",
+      "total_us": "2438",
+      "max_us": "395",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "loop",
+      "calls": "75",
+      "total_us": "46566",
+      "max_us": "5133",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "16084",
+      "max_us": "4254",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "sdl_events",
+      "calls": "75",
+      "total_us": "49",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "audio_tick",
+      "calls": "75",
+      "total_us": "36",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "38",
+      "max_us": "38",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "6",
+      "max_us": "6",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "worker_reap",
+      "calls": "150",
+      "total_us": "3",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "manual_tick",
+      "calls": "75",
+      "total_us": "40",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "event_poll",
+      "calls": "75",
+      "total_us": "30",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "5",
+      "phase": "audio_open",
+      "calls": "1",
+      "total_us": "146",
+      "max_us": "146",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "input",
+      "calls": "74",
+      "total_us": "373",
+      "max_us": "50",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "bridge",
+      "calls": "74",
+      "total_us": "84",
+      "max_us": "14",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "logic",
+      "calls": "74",
+      "total_us": "193",
+      "max_us": "153",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "media",
+      "calls": "74",
+      "total_us": "431",
+      "max_us": "103",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "theme",
+      "calls": "74",
+      "total_us": "6",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "carousel",
+      "calls": "74",
+      "total_us": "10",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "draw",
+      "calls": "14",
+      "total_us": "44992",
+      "max_us": "4930",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "present",
+      "calls": "14",
+      "total_us": "22",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "text",
+      "calls": "47",
+      "total_us": "2541",
+      "max_us": "559",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "loop",
+      "calls": "74",
+      "total_us": "46123",
+      "max_us": "5097",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "15917",
+      "max_us": "3843",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "sdl_events",
+      "calls": "74",
+      "total_us": "36",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "audio_tick",
+      "calls": "74",
+      "total_us": "27",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "39",
+      "max_us": "39",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "6",
+      "max_us": "6",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "worker_reap",
+      "calls": "148",
+      "total_us": "3",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "manual_tick",
+      "calls": "74",
+      "total_us": "39",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "event_poll",
+      "calls": "74",
+      "total_us": "32",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "6",
+      "phase": "audio_open",
+      "calls": "1",
+      "total_us": "149",
+      "max_us": "149",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "input",
+      "calls": "75",
+      "total_us": "435",
+      "max_us": "48",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "bridge",
+      "calls": "75",
+      "total_us": "92",
+      "max_us": "16",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "logic",
+      "calls": "75",
+      "total_us": "210",
+      "max_us": "161",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "media",
+      "calls": "75",
+      "total_us": "459",
+      "max_us": "90",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "theme",
+      "calls": "75",
+      "total_us": "9",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "carousel",
+      "calls": "75",
+      "total_us": "6",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "draw",
+      "calls": "14",
+      "total_us": "45791",
+      "max_us": "4913",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "present",
+      "calls": "14",
+      "total_us": "21",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "text",
+      "calls": "47",
+      "total_us": "2355",
+      "max_us": "512",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "loop",
+      "calls": "75",
+      "total_us": "47031",
+      "max_us": "5066",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "selection_to_present",
+      "calls": "5",
+      "total_us": "15232",
+      "max_us": "3575",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "sdl_events",
+      "calls": "75",
+      "total_us": "48",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "audio_tick",
+      "calls": "75",
+      "total_us": "30",
+      "max_us": "3",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "primary_scan",
+      "calls": "1",
+      "total_us": "38",
+      "max_us": "38",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "alternate_scan",
+      "calls": "1",
+      "total_us": "5",
+      "max_us": "5",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "worker_reap",
+      "calls": "150",
+      "total_us": "7",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "manual_tick",
+      "calls": "75",
+      "total_us": "51",
+      "max_us": "2",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "event_poll",
+      "calls": "75",
+      "total_us": "33",
+      "max_us": "1",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    },
+    {
+      "scope": "7",
+      "phase": "audio_open",
+      "calls": "1",
+      "total_us": "155",
+      "max_us": "155",
+      "over16ms": "0",
+      "over33ms": "0",
+      "over100ms": "0"
+    }
+  ]
+}

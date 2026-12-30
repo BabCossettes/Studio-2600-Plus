@@ -1,0 +1,18 @@
+P51 - LOCAL TEST BUILD
+Console firmware: REQUIRED for the P51 menu changes. PC updates never flash a console automatically.
+
+Permanent PC launcher and updates
+Extract the complete package and open Studio 2600+ Launcher.exe (Setup P51 also performs the same first-time setup). A per-user installation and Studio 2600+ desktop shortcut are created without an administrator account. The shortcut always opens the selected managed version. Reopening this extracted package uses a same/newer managed version when available.
+Verified update ZIPs are retained and reused after their published SHA-256/size and installed files are checked. A damaged extraction can be rebuilt from its retained verified ZIP without another download. Updates wait for the new Studio window to open before switching the launcher and closing the window that started the update. A failed startup keeps the previous launch target. Previous version files and the previous target are retained for rollback.
+Update dialogs show a brief plain-text summary, clear firmware guidance, a full release-notes link, and explicit Later/Close buttons. Firmware installation remains separate and explicit. P50 and earlier cannot close themselves through this new mechanism; close those older windows manually once. Existing random P50 download folders remain untouched.
+
+Console browsing
+Settings action rows are grouped before ordinary options: Back/navigation first, Restore/default actions next, then other bracketed actions, with alphabetic ordering within each group. Actual ROM/folder names containing brackets remain ordinary library entries. Root library actions stay together; Prepare to power off remains readily accessible.
+The Default aligned list shows the selected system folder's cached console picture with its title and explanatory text below. The standard interface retains its console-picture fallback.
+Settings > Menu appearance > Theme display offers Detailed (default) and Fast. Fast uses the standard text-only browsing layout in either interface, suppressing automatic artwork jobs, carousel motion, title scrolling and theme sounds. Explicit game details and USB manuals remain available. Returning to Detailed restores individual appearance preferences.
+
+Retained behavior and scope
+P50 asynchronous manual decoding, crisp full-resolution zoom/pan, controller discovery, artwork cache, threaded-video options and core behavior are retained. CPU remains stock 1.2 GHz. Existing USB packs, artwork, manuals and libraries need no conversion or re-scraping. The optional GSG theme remains future work; no cartridge extraction/export feature is included.
+
+Testing
+Targeted Windows download/cache/dialog/real-window readiness, menu/settings/rendering and ARM supervisor checks accompany this package. Physical P51 installation and user acceptance remain pending. Console/ROM storage and public GitHub releases were not modified while packaging.

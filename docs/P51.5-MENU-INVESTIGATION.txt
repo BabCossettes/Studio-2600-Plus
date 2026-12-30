@@ -1,0 +1,7 @@
+P51.5 visible-frame investigation
+
+Hardware clarification: missing visible updates happen immediately on a later hold; the selection cue still fires for every logical move. P51.4 input/step/cache counters therefore do not rule out a presentation problem. The remaining symptom is not explained as intentional two/three-item acceleration.
+
+The menu previously requested an unsynchronised renderer. SDL 2.0.12 KMS/DRM source can return success on an unqueued page flip. A pinned upstream-function regression reproduces six successful logical submissions with three visible updates when redraws overlap a pending flip. Synchronised double buffering produces all six updates. This is a controlled backend simulation; actual console acceptance remains pending.
+
+P51.5 requests menu-only VSync and low-latency double buffering, preserving a compatible fallback with actual flags/error counts in the report. No vendor SDL patch or game video changes are made. Raw reports remain private. Test the same sequence and save before game launch/restart if the visual skip persists. The separate SDL event-pump pause remains open; no unrelated performance claim is made.

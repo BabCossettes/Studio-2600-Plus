@@ -1,0 +1,6 @@
+P51 menu and updater validation notes
+
+CPU remains at the stock 1.2 GHz. P50 worker-side artwork/manual decoding, controller discovery cache, full-resolution manual pixels, profiler v4 and bounded event draining are retained.
+P51 adds semantic action grouping, cached system-folder console pictures and a saved Detailed/Fast browsing preset. Fast skips automatic media requests and uses the standard static text layout, while explicit details/manuals continue to use the asynchronous workers. Existing individual display preferences are retained.
+P51 Windows updates use a stable per-user launcher and atomic current/previous targets. Published size/SHA-256 and every cached extraction file are checked before reuse. Startup acknowledgement is session-specific and tied to the launched process ID. A new target is committed only after the new window signals readiness; failure leaves the selected version intact. Temporary download work and readiness files are cleaned up. Original portable folders and old random P50 downloads remain unchanged.
+Targeted production-code Windows cache/readiness/dialog checks, real SDL Fast/details rendering tests and the actual ARM supervisor regression pass. P50 pixel-quality results are inherited where implementation is unchanged. Physical P51 acceptance and any measured browsing comparison remain pending.

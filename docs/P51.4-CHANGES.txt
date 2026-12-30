@@ -1,0 +1,19 @@
+P51.4 - LOCAL POST-HOLD DIAGNOSTIC CANDIDATE
+Console firmware: REQUIRED. Install the included firmware explicitly.
+
+Status
+Physical feedback reports P51.3 still slows after fast scrolling in both Detailed and Fast. Brief taps/artwork are fast after cold boot or a game return. Existing aggregate timings do not separate those periods. P51.4 does not claim the underlying fault is fixed.
+
+Focused diagnostics
+The saved report retains the existing format-4 prefix and scoped totals, adding fresh/before-hold, fast/holding and after-hold timing bands. Post-hold short taps belong to after-hold, rather than being mixed with fast holds. Input, draw, artwork-result work, selection-to-present and worker wall times are counted per band. Display masks identify mixed Detailed/Fast captures.
+
+Bounded high-water counts cover text-cache bytes/entries and active/retired workers. Resident-page samples are taken at band changes. Primary joystick event batches, drain-limit hits and additional timestamp delivery delay above the observed per-process baseline help detect a queue backlog. This is relative delay, not a calibrated physical input latency. A fixed 16-move ring records requested/actual step sizes and direction/hold duration without game names, paths or controller identities. No screenshots, recordings or ROM data are gathered. The fixed report remains below the existing 64 KiB save/read limit; maximum-value testing produces 61,427 bytes.
+
+Lifecycle correction
+Fast browsing cancels obsolete primary/carousel artwork requests nonblockingly, rather than leaving them active while result processing is paused. Existing textures remain available; no theme reload, image-quality reduction or speculative artwork reads are added. A real delayed-worker test verifies cancellation/reaping during the hold and final-selection loading on release. Fast-mode feedback means this alone cannot be assumed to fix the shared slowdown.
+
+Validation and retained scope
+Before/after classification, queued-event counter arithmetic, bounded reports/persistence, actual movement records and real SDL repeated holds/folder return are tested. Existing 3/6-second stages, page controls, appearance, cartridge launch and manual zoom/pan remain. Published and earlier ZIPs are unchanged; this candidate is for local diagnosis.
+
+Next release only
+A visible per-user Windows Installed apps / uninstall entry and clear retention choices are planned separately. No uninstall behavior is changed here. Existing libraries/media/core packs need no rebuilding.

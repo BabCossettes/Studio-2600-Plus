@@ -1,0 +1,26 @@
+P51.5 - LOCAL MENU PRESENTATION CANDIDATE
+Console firmware: REQUIRED. Install the included firmware explicitly.
+
+Clarified hardware symptom
+Immediately after fast scrolling, six logical moves can produce six selection cues but only three visible highlight movements. P51.4 records valid single-item input/selection steps and similar frame-submission timings. Those counters cannot establish that every submitted frame became visible. The earlier viewport-only explanation is not established as the cause.
+
+Presentation change
+The menu sets SDL_VIDEO_DOUBLE_BUFFER=1 before creating its window and requests an accelerated renderer with SDL_RENDERER_PRESENTVSYNC. These are process-local SDL choices: game/core video settings and emulator binaries are unchanged. If the synchronised renderer cannot be created, the existing compatible renderer fallback remains available and is reported explicitly.
+
+SDL 2.0.12 KMS/DRM can return success when a page flip cannot be queued. Its unsynchronised path does not wait for the just-submitted flip to finish; the low-latency double-buffer path waits when the swap interval is enabled. The bundled SDL contains the matching backend/hint/error strings. This is a source-backed candidate mechanism, not a completed physical diagnosis.
+
+The exact pinned upstream swap function is exercised with a simulated busy DRM queue and overlapping background redraws: six selection submissions report success while only three become visible in the asynchronous case; the synchronised double-buffer case displays all six without busy-queue drops. The unmodified upstream test fixture retains its zlib licence notice and source pin. The vendor SDL library itself is not replaced or patched.
+
+Diagnostics
+The saved report now includes actual video/renderer names, renderer flags, double-buffer hint and fallback status. Bounded counters track known page-flip, EGL swap and buffer-lock errors while forwarding normal SDL logging unchanged. Before/holding/after counters are retained. Timing comparisons with older builds must account for waiting for display completion rather than measuring only queued submission.
+
+Validation and scope
+The SDL swap-function regression, real SDL renderer-policy/fallback/logging tests, native and actual ARM report tests, existing scrolling/window tests, artwork retention and full-screen manual controls pass. Console confirmation is pending. Existing acceleration stages, page directions and list anchoring are preserved to keep this comparison focused. No additional cache flushing, artwork-quality changes, driver installation or new runtime dependency is added.
+
+Sources
+https://raw.githubusercontent.com/libsdl-org/SDL/release-2.0.12/src/video/kmsdrm/SDL_kmsdrmopengles.c
+https://raw.githubusercontent.com/libsdl-org/SDL/release-2.0.12/src/video/kmsdrm/SDL_kmsdrmvideo.c
+https://wiki.libsdl.org/SDL2/SDL_HINT_VIDEO_DOUBLE_BUFFER
+
+Deferred
+The visible per-user Windows uninstall workflow remains next-release work. Existing libraries, artwork, manuals and optional packs need no rebuilding. P51.4 and earlier ZIPs remain immutable; this package is local testing only.

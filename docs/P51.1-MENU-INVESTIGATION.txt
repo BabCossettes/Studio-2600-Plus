@@ -1,0 +1,5 @@
+P51.1 theme/audio follow-up
+
+The P51 fixed-endpoint saved console report is recorded privately as aggregate timings in testing/p51-live-readonly. Default USB selected-to-present mean 12.594 ms, max 21.916 ms; internal audio opening reaches 138.583 ms. Settings theme-stage maxima are 534.214/590.656 ms. There is no matched P50 run, so no percentage improvement is claimed.
+P51.1 separates Fast from actual theme selection, preserves decoded theme resources and fonts across Fast/Detailed toggles and keeps Default visible while suppressing automatic artwork/row graphics/motion/sounds. Existing Detailed preferences and system-folder pictures remain. Sound warms during initial preparation and stays paused across Fast/mute; actual Theme Off and game launch release it. Targeted tests verify reuse, silence/queue clearing and release behavior.
+The separate SDL PumpEvents maximum 301.309 ms has a similar earlier P49 observation. Its backend cause remains unknown; P51.1 does not change or claim to solve that path. CPU stays at 1.2 GHz. P51.1 physical acceptance remains pending. No console access or flash is required to build this package.

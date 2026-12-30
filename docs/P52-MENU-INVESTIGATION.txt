@@ -1,0 +1,15 @@
+STUDIO 2600+ P52 - BROWSING AND COUCH CONTROLS
+
+Extract the complete ZIP and open Studio 2600+ Launcher.exe. The permanent launcher opens the current PC version. Console firmware: REQUIRED. Install the included P52 firmware explicitly using the usual verified official image.
+
+ROM item scrolling starts at ordinary folder-list speed. The first visible page has one-item steps and selection cues, then the repeat rate increases while keeping one-item steps. Sound Off and Fast display remain silent. Release, reversal or a folder change resets the hold; RAM window changes preserve it.
+
+In large ROM folders using aligned-list view, hold Left/Right for one second to show a large two-character position and entry count. List/artwork work pauses while paging. Release restores the normal list and final selection. Carousel, settings, search and manual controls keep their existing behavior.
+
+In a game, hold Back first, then press the top face button: F710 Back + Y; PS4 Share + Triangle; supported Switch-style profile Minus + X. Cycle Core Default -> 16:9 -> 4:3 -> Core Default. The choice is session-only and resets at every game launch. Native Atari and libretro paths are covered; physical console testing across cores remains needed. An explicit physical aspect-switch change takes precedence until another controller choice. A brief label is shown when the frontend supports it. Existing shader, quit and MAME-menu shortcuts stay separate.
+
+PC Studio now has an Uninstall PC Studio link and a per-user Windows Installed apps entry. Close other Studio windows before uninstalling. Downloaded update ZIPs and saved settings are retained unless selected for removal. Checksum-owned installation files are removed; unlisted/modified files, ROM libraries, USB drives and console firmware are preserved. No administrator account is required. Managed PC files are in %LOCALAPPDATA%\Studio2600Plus.
+
+P51.6's USB filename recovery and accepted fast browsing presentation are retained. No ROM/artwork/manual transfer or core-pack update is needed for these changes. Test ordinary/held scrolling, the letter display and each controller's aspect gesture with native Atari and additional cores. Manual zoom/pan and page shortcuts should be unchanged.
+
+No ROMs or BIOS included. Built for couch-compliant beer buddies!

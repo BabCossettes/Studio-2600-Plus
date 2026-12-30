@@ -1,4 +1,4 @@
-USB MANUALS - P50
+USB MANUALS - P44
 
 1. Extract the complete release, including Manual Tools beside Setup.
 2. Use Setup -> USB manuals... and choose the USB system/ROM folder (for example
@@ -14,7 +14,7 @@ USB MANUALS - P50
 6. Prepare checked manuals. Completed work is retained if cancelled. Repeating
    preparation reuses the cache unless the document/layout changes. Leave at
    least 100 MiB free during preparation. Safely eject the USB stick afterward.
-7. Install P50 firmware. In console appearance/library settings cycle Game
+7. Install P44 firmware. In console appearance/library settings cycle Game
    selection to Details + USB manuals. Select a USB game with FIRE.
    RIGHT opens the available manual full-screen. LEFT/RIGHT turns pages.
    FIRE or controller Back returns directly to game details, at any zoom.
@@ -31,7 +31,7 @@ PDFs plus the gamelist links so Update USB stick can rebuild missing caches.
 Do not delete those caches until ready to prepare again. Update acts only on
 selected system folders; opening an artwork collection does not render PDFs.
 Internal libraries do not copy manuals or pages. Reading manuals for internal
-ROMs through a separate USB link is not implemented.
+ROMs through a separate USB link is not implemented in P43.
 
 The renderer runs as a separate process. Invalid/encrypted/oversized PDFs or
 conversion limits leave a named error; completed manuals remain available.
@@ -48,6 +48,4 @@ PDF choice: double-click the PDF field. The chosen path is committed immediately
 Suggested title matches are labelled and unchecked: review before checking Use.
 Prepare checked manuals continues past individual failures; completed caches stay.
 
-P50 reader focus: Fire+Left/Right pages never open folder search while a manual is open. Fire or Back returns to details.
-
-P50 decodes manual JPEGs in the background at their original prepared resolution. Existing pages work without reconversion. Fit default, zoom/pan and zoom-preserving page controls remain.
+P53 reader focus: Fire+Left/Right pages never open folder search while a manual is open. Fire or Back returns to details.

@@ -1,6 +1,6 @@
 # Source layout and reproducibility
 
-This repository carries the matching P50 source archive, not a turnkey SDK. Extract `Studio-Sources.zip` to inspect/build the following directories.
+This repository carries the matching P53 source archive, not a turnkey SDK. Extract `Studio-Sources.zip` to inspect/build the following directories.
 
 - `console`: console menu/supervisor, controller hooks, storage helpers, shaders and local tests.
 
@@ -20,16 +20,18 @@ Read the included `compile-*.sh`, Windows `.ps1` scripts, and `new-cores/BUILD-N
 
 The original build uses Windows .NET Framework tools plus WSL/Linux, an ARM hard-float toolchain, the matching console runtime libraries, and QEMU for local ARM checks. Reconstructing the application also requires the user's exact official Pac-Man Standard 2.0.1.7 firmware and the prior pinned application baseline used by the build scripts. The hashes in `docs/vendor-pins.json`, `docs/xz-pins.json` and `docs/build-report.json` identify the release inputs/outputs; hashes alone do not supply proprietary inputs.
 
-The downloadable P50 release includes `docs/Studio-Sources.zip`, `docs/BaselineSources.zip`, `docs/ThirdPartySources/` and licence notices. Keep those with redistributed builds. ROMs, imported personal BIOS files, the complete official firmware image, personal settings and live console captures are not supplied.
+The downloadable P53 release includes `Studio/docs/Studio-Sources.zip`, `Studio/docs/BaselineSources.zip`, `Studio/docs/ThirdPartySources/` and licence notices. Keep those with redistributed builds. ROMs, imported personal BIOS files, the complete official firmware image, personal settings and live console captures are not supplied.
 
 For normal use, download the packaged pre-release from GitHub Releases instead of building from source.
 
 The inherited P35 MAME reset fix and exact modified source files are included in `console/mame-vector-reset.patch` and `console/mame-p35-source/`. See `docs/MAME-P35-SOURCE.txt` and `docs/MAME-P35-RESET-VALIDATION.json`.
 
-P50 updates both the console firmware and Windows tools. See `BUILD-P50.txt` inside `Studio-Sources.zip` and the included scripts for original staging paths and required pinned inputs. The gpSP USB binary remains the P43 build; `docs/GBA-Core-Sources-P43.zip` contains its matching modified source, ARMv7 build wrappers, Studio bridge, commit/binary pin and original licence. Earlier optional cores retain their P40 sources/pins. RACE retains its P44 binary, pins and matching source in docs/RACE-Core-Sources-P44.zip.
+P53 updates both the console firmware and Windows tools. See `BUILD-P53.txt` inside `Studio-Sources.zip` and the included scripts for original staging paths and required pinned inputs. The gpSP USB binary remains the P43 build; `docs/GBA-Core-Sources-P43.zip` contains its matching modified source, ARMv7 build wrappers, Studio bridge, commit/binary pin and original licence. Earlier optional cores retain their P40 sources/pins. RACE retains its P44 binary, pins and matching source in docs/RACE-Core-Sources-P44.zip.
 
 PDF preparation uses a separate C# helper and an unmodified 32-bit PDFium binary. Renderer provenance and upstream licence texts accompany the complete release; source pointers are in `licenses/pdfium/SOURCE-NOTICE.txt`. The released tool needs no Python runtime. No game manuals or proprietary BIOS files are supplied.
 
 Official PC executables embed application defaults supplied at build time through a private `-ScraperDefaultsFile` input. That input is excluded from public source. Source builds without it support offline artwork import and optional complete custom application credentials. Personal member passwords and developer debug credentials must never be included in a build or publication.
 
-P50 manual worker decoding, threaded-video preferences, shared restored assets and profiler v4 are covered in BUILD-P50.txt and the matching console tests. Theme source credits accompany the shared graphics. The packaged binary remains the tested application; the source archive is a curated snapshot with pinned external build dependencies.
+P53 manual worker decoding, threaded-video preferences, shared restored assets and profiler v4 are covered in BUILD-P53.txt and the matching console tests. Theme source credits accompany the shared graphics. The packaged binary remains the tested application; the source archive is a curated snapshot with pinned external build dependencies.
+
+P53 source adds native-size paging letters, full-folder RAM demo traversal, quick dedicated exits and the optional tidy PC install/portable workflow. The archive root contains the Install entry/config and Studio components. Root-relative checksums live in Studio/docs. Unchanged P52 updater fixtures are retained under windows/legacy-updater-p52 to reproduce new-layout compatibility tests. No native GSG game ports are included.

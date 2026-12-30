@@ -1,0 +1,22 @@
+P51.2 - LOCAL TEST BUILD
+Console firmware: REQUIRED. Install the included firmware explicitly through Studio.
+
+Cartridge launch and recovery
+The P51.1 image stored the original Atari menu dmenu2.bin with mode 0644, making it non-executable. P51.2 uses an explicit executable list and verifies actual filesystem-image permissions, including dmenu2.bin mode 0755 and data resources mode 0644. No content from cartridges is extracted/exported by this feature. Existing supported original cartridge play remains the intended path.
+A failed original-menu start now logs the failure and returns to Studio with an informational row instead of an automatic black retry loop. Stale launch scripts are removed before a new cartridge request. Cartridge entries use the Atari console graphic and a brief Reading inserted cartridge loading page, capped at one second and respecting loading-screen Off. Real cartridge launch remains pending physical testing.
+
+Folder-only demos
+The supervisor enables demos only inside an actual ROM folder containing playable ROM rows. Root/cartridge screens, empty/folder-only lists, settings and searches are excluded. The menu also excludes cartridge actions, and the supervisor rejects root/cartridge requests independently. Existing idle/preview/game/return timing options remain.
+
+Held scrolling
+Normal item scrolling stays at one game per repeat for 3 seconds, then two games from 3-6 seconds and three games after 6 seconds. Initial single-step repeats are spaced at 180 ms after the existing initial delay; later stages use 140/100 ms. Release or direction change restarts the single-step stage. Page controls remain unchanged. Preview work pauses after one second in a large ROM folder; top-row anchoring begins with the accelerated stage. RAM window changes retain the held direction and do not repeat before the new target has been displayed for a full repeat interval, avoiding an unintended extra move. Root/settings/short lists do not receive progressive acceleration.
+
+Appearance settings
+Fast shows Theme sounds: Off (Fast mode) and Browsing view: Aligned list (Fast mode) as read-only information. Carousel spacing is hidden while Fast overrides it. Saved Detailed sound/view/spacing preferences are retained and return with Detailed.
+Menu colours is shown only for the standard interface (Theme Off). Default-specific sounds, browsing view, settings panels and carousel spacing are hidden when Theme Off is selected. Shared game artwork, transitions, game details/manuals, theme selector and Fast/Detailed controls remain available in both interfaces.
+
+Retained behavior and limits
+P51.1 keeps the chosen theme visible in Fast and reuses theme/audio resources; the permanent PC launcher/cache/readiness handoff, folder console pictures, shaders, threaded video, manuals and existing core packs remain. CPU remains 1.2 GHz. No library or media conversion is required. The separate approximately 301 ms SDL event-pump pause is not claimed fixed. Saved P51.1 timings also show full-resolution manual allocation/read/texture-upload cost; quality is unchanged and further optimization is separate.
+
+Validation
+Real SDL settings/theme/manual/window tests and deterministic hold/window-repeat checks, actual ARM supervisor/demo/cartridge failure/success fixtures, Windows launcher/update tests, image permission checks, installer safety and package binding/privacy checks accompany this local build. Synthetic cartridge fixtures do not establish physical cartridge acceptance. No console flash, user USB changes or GitHub publication while packaging. Previous ZIPs remain immutable.

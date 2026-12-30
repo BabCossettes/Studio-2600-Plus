@@ -1,16 +1,21 @@
-STUDIO 2600+ P50 - LOCAL TEST BUILD
+STUDIO 2600+ P53 - RELEASE CANDIDATE
 
-Extract the complete ZIP and open Studio 2600+ Setup P50.exe.
-Console firmware: REQUIRED (P50). Install / update console uses the verified official Standard 2.0.1.7 image and tested Pac-Man Edition target. The PC update check never flashes a console automatically.
+PC INSTALLATION IS OPTIONAL
+Open Install Studio 2600+.exe and choose Install PC Studio or Run portable.
+Installation adds a permanent desktop shortcut and automatic PC update checks.
+For standalone use, open Studio/Studio 2600+ Setup P53.exe directly. The other tools in Studio and Studio/Advanced also run standalone. Portable tools do not create a desktop shortcut or PC uninstall entry; updates can be checked manually. Installing PC Studio does not flash the console automatically.
 
-Core features: USB and internal libraries, optional extra cores, artwork/screenshots, USB manuals with zoom/pan, search, USB favourites and controller support. No ROMs or BIOS included. Built for couch-compliant beer buddies!
+CONSOLE FIRMWARE: REQUIRED for the P53 menu changes. Use Install / update console in PC Studio with the usual verified official image.
 
-P50 adds background full-resolution manual decoding, per-core threaded-video controls and standard-interface artwork presentation fixes. CPU stays at stock 1.2 GHz. See docs/P50-CHANGES.txt for details and testing.
+P53 changes
+- Tidy extracted folder: the install entry point and its config are at the top; all components, documentation and USB packs are in Studio.
+- Uninstall shows an animated progress bar and current status while checking/removing owned files. Existing ownership, retention and link checks remain.
+- The fast-paging letters are rendered at native display size and cached, retaining the bounded text cache and paused artwork/list work during paging.
+- Demo selection uses the full folder index, including entries beyond the current RAM window. Large-folder choices spread across regions and retain traversal progress in RAM between demos; small folders progress through the list. Existing preview, post-demo pause and input-cancellation timings remain.
+- Console Select + Reset and supported USB Back + Start exits need about 0.3 seconds. Initial/release guards remain. Atari/BlueRetro joystick exit combos keep their configured settings.
 
-Existing USB core packs, ROMs, artwork, manuals and prepared libraries can be reused. No re-scrape, manual conversion or USB core-pack reinstall is required.
+P52 scrolling, F710 aspect cycling, USB filename recovery, manuals and artwork remain. No ROM/artwork/manual transfer or core-pack update is required. No ROMs or BIOS included. Built for couch-compliant beer buddies!
 
-Settings > Core settings > Threaded video by core provides On/Off for each shared core, plus Restore defaults. Reload a game after changing it. Existing MAME/SNES threaded defaults are retained; other cores retain their previous behavior until explicitly changed. Settings > Controllers contains Fast-forward/Rewind controls. Threaded video enabled fast-forward in user testing, including GBA; compare with the same game after relaunch.
+Test uninstall progress and portable/installed startup, letter sharpness and paging speed, demo choices in a large folder, and both dedicated exits. Physical P53 acceptance remains pending. Recharged and Balls of Steel are separate native-port investigations and are not included in this release.
 
-For a browsing comparison, turn Demo Off and test both interfaces. After at least five seconds of browsing, use Settings > Advanced settings > Save menu timing report, reconnect to the PC and use Advanced/Read-MenuPerformance.ps1 -Saved -Port COM7. P50 report format 4 separates manual upload, SDL queue processing and audio-device opening.
-
-Application target SHA256: 840d633260491587fbb1e348eea2c9fb2e274430e8c6072bafcbcad852b2fd4d
+Application target SHA256: 93f5f1630cac94a842348c35f3913a5f23c11286e788d1c6eee4020152f4b48f

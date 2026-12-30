@@ -1,0 +1,17 @@
+P51.1 - LOCAL TEST BUILD
+Console firmware: REQUIRED. Install the included P51.1 firmware explicitly through Studio.
+
+Fast retains the selected theme
+Fast now keeps Default background, fonts, colours and the top-left header. It uses a static aligned list and suppresses row pictures, automatic boxart/screenshots/console pictures, carousel motion, scrolling titles and theme sounds. Actual Theme Off remains independent. Explicit game details and USB manuals still work. Detailed restores the existing view/art/sound preferences and the successful ROM-folder console pictures.
+
+Theme and sound pauses
+Fast/Detailed toggles reuse the current theme resources instead of destroying and decoding the theme/fonts/graphics again. Repeated-switch tests verify that no theme restoration occurs. Audio is opened and paused during initial theme preparation before interactive browsing. Fast/mute clears queued cues and keeps the device paused, avoiding repeated opens when returning to Detailed. Actual Theme Off and launching a game still release the audio device. Failed warm attempts do not retry continuously during idle. Initial preparation can still take time; this work moves/avoids later initialization rather than removing the hardware cost.
+
+Timing evidence and limits
+The P51 console capture showed Default USB selection-to-present mean 12.594 ms (106 samples), max 21.916 ms. It also isolated a 138.583 ms audio open and settings theme-stage maxima around 0.53-0.59 seconds. There is no matched P50 hardware timing baseline. A separate 301.309 ms SDL event-pump pause remains unexplained and is not claimed fixed by P51.1. New console acceptance and performance measurements are pending.
+
+Retained behavior
+Permanent PC launcher, verified ZIP reuse/offline extraction repair and successful-window handoff, action-first menus, folder console pictures in Detailed, threaded-video controls, full-resolution manual zoom/pan/pages, libraries and core packs remain. CPU stays 1.2 GHz. No re-scrape, artwork conversion, manual preparation or core-pack reinstall is required. P51/P50 and older release ZIPs remain unchanged. No cartridge extraction/export feature.
+
+Testing
+ARM menu compilation, actual SDL theme/media/manual checks, audio warm/pause/release tests, saved preference/menu ordering checks, full ARM supervisor navigation, Windows builds and updater/cache/dialog fixtures, installer safety checks and package bindings are checked locally. Unchanged full-resolution decoder/core evidence is inherited. No console flash, real USB changes or GitHub publication while packaging.

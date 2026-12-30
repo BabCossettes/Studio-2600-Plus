@@ -1,0 +1,12 @@
+STUDIO 2600+ P51.6 - USB FOLDER RECOVERY TEST BUILD
+
+Close Studio, extract the complete ZIP and open Studio 2600+ Launcher.exe.
+Console firmware: REQUIRED. Install the included P51.6 firmware explicitly through Studio using the usual verified official image.
+
+Large USB folders keep their full entry count when a page cannot be read or contains unsupported filename text. An unreadable name is shown as a disabled, safely escaped row; the surrounding games remain browsable. Original filenames and files are preserved.
+
+If a page error occurs, the last valid page remains available. The error hint offers FIRE+UP to rebuild just the current folder index. Normal FIRE+UP list-top behavior remains when there is no page error.
+
+TEST: Open the Atari 800 folder and page forward past entry 515, through the full list, and backward. Check normal game selection, artwork, search and manual controls. A disabled filename row can be reviewed/renamed on a PC. The actual problematic filename on the user's stick has not been identified; source-backed native/ARM tests reproduce the validation failure.
+
+Existing ROMs, artwork, manuals and core packs need no retransferring or scraping. P51.5's accepted browsing presentation is retained. Future scrolling/aspect/uninstall features are separate work. No ROMs or BIOS included. Built for couch-compliant beer buddies!

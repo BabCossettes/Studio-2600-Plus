@@ -1,0 +1,19 @@
+P51.3 - LOCAL TEST BUILD
+Console firmware: REQUIRED. Install the included firmware explicitly through Studio.
+
+Held-scroll state recovery
+P51.2 physical feedback identified that reaching the third speed could leave subsequent holds double-jumping until a game launch or restart. The saved timing report contains presentation timings, not per-hold input state; it does not establish the exact physical trigger.
+
+An isolated real SDL regression reproduces stale acceleration in P51.2 when neutral and repress events arrive in one input drain after the third speed. P51.3 resets the hold timer on each actual direction edge before batched input is reduced to its final state. Disconnects also clear repeat/acceleration state.
+
+Large-list window reloads previously preserved x/y but discarded the underlying analog/hat state. P51.3 retains the physical axis components, held-button mask and blocked-axis state during reload. An unrelated axis event therefore cannot erase a still-held direction. Genuine folder navigation clears acceleration instead of inheriting the preceding folder's hold.
+
+Normal item holds still use one game per repeat for 3 seconds, two until 6 seconds and three afterward. Page directions stay unchanged. Preview suppression, initial delay, top-row anchoring and deferred window repeats remain. Root menus, settings and short lists do not gain acceleration.
+
+Validation
+Deterministic tests exercise all stages, queued neutral/repress, direction reversal, axis-state preservation, folder reset and exact window targets/deadlines. Real SDL tests exercise repeated post-third-tier holds and folder transitions in Detailed, Fast and the standard interface without restarting the process. The queued-release regression fails against unchanged P51.2 and passes with the correction. Physical acceptance remains pending.
+
+Retained behavior
+P51.2 cartridge launch/execute-mode safety, loading graphics, folder-only demos, locked Fast sound/view, active-interface appearance visibility and P51 managed launcher remain. Cartridge loading, Fast and appearance behavior were confirmed on installed P51.2. Original supported cartridge play remains in scope; cartridge extraction/export is excluded.
+
+CPU remains 1.2 GHz. Existing libraries/media/manuals/core packs need no rebuilding. The approximately 301 ms SDL pause and occasional manual texture upload remain separate investigations. No console flash, real USB-library changes or publication is performed during packaging.

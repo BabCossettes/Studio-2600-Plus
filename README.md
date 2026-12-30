@@ -8,17 +8,19 @@ An experimental menu, firmware application and Windows PC Studio for the **Atari
 
 ## Downloads
 
-Download [**Studio 2600+ P50**](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p50) and extract the complete **Studio.2600+.USB.Library.P50.zip** before running **Studio 2600+ Setup P50.exe**. GitHub's automatic “Source code” ZIP is for building, not the ready-to-run installer.
+Download [**Studio 2600+ P53**](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p53) and extract the complete **Studio.2600+.USB.Library.P53.zip**. GitHub's automatic “Source code” ZIP is for building, not normal use.
 
-P50 is an experimental **pre-release** focused on **faster browsing**, **per-core threaded video**, **USB favourites**, **Neo Geo Pocket/Color via RACE**, and smoother **manual reading with zoom/pan**. [Full changes](docs/RELEASE-P50.md) · [Test status](docs/TESTING.md).
+**PC installation is optional.** Open **Install Studio 2600+.exe** and choose **Install PC Studio** for the permanent shortcut/automatic update checks, or **Run portable**. The standalone **Studio/Studio 2600+ Setup P53.exe** and other tools in `Studio` can also be run directly. Manual update checks remain available in portable mode. Keep the Studio folder intact.
 
-**Upgrading?** Install the included **P50 firmware**. Existing libraries, artwork, prepared manuals and supported USB core packs can be reused. Add the RACE pack only if Neo Geo Pocket/Color support is wanted. [USB update guide](docs/USB-UPDATE-GUIDE.txt).
+P53 is an experimental **pre-release** with responsive browsing, sharper fast-paging letters, broader demo choices, temporary in-game aspect controls and a tidier optional PC installation with uninstall progress. [Full changes since P50](docs/RELEASE-P53.md) · [Test status](docs/TESTING.md).
+
+**Upgrading?** Install the included **P53 console firmware** explicitly. Existing supported libraries, artwork, prepared manuals and USB core packs can be reused. PC installation/update never flashes the console automatically. [USB update guide](docs/USB-UPDATE-GUIDE.txt).
 
 ## Video tutorial
 
 [Watch the GenX GrownUp Studio 2600+ tutorial on YouTube](https://www.youtube.com/watch?v=yr2AyyjRPcE).
 
-The video demonstrates **P40.2**, an older release. Download **[P50, the latest release](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p50)** and follow the current installation instructions below. P50 adds faster browsing, threaded-video controls, favourites, demo mode and newer manual controls; screens and options differ from the video.
+The video demonstrates **P40.2**, an older release. Download **[P53, the latest release](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p53)** and follow the current installation instructions below. P53 adds newer browsing, controller, manual and optional PC-install workflows; screens and options differ from the video.
 
 ## What it does
 
@@ -38,7 +40,7 @@ The video demonstrates **P40.2**, an older release. Download **[P50, the latest 
 
 Included cores: Stella (2600), ProSystem (7800), Atari800 (5200 and Atari computers), QuickNES (NES), PicoDrive (Genesis/Mega Drive and USB Master System/Game Gear), Gearcoleco (ColecoVision), VICE x64 (C64), MAME 2003-Plus (arcade), and Snes9x 2005 / optional Snes9x 2002 (SNES). Optional USB packs add Gambatte (Game Boy/Color), Handy (Lynx), Beetle PCE Fast (PC Engine HuCards), **gpSP (Game Boy Advance)** and **RACE (Neo Geo Pocket/Color)**. Lynx needs a user-supplied BIOS; gpSP uses an upstream open-source BIOS replacement. GBA uses uncompressed `.gba` files up to 32 MiB and is USB-only. RACE uses uncompressed `.ngp`/`.ngc`/`.ngpc` up to 4 MiB from USB. Compatibility and performance vary by core/game.
 
-See [P50 changes](docs/RELEASE-P50.md), [USB manuals](docs/USB-MANUALS.txt), [USB updates](docs/USB-UPDATE-GUIDE.txt), [controller profiles](docs/USB-CONTROLLERS.txt) and [performance guidance](docs/PERFORMANCE-GUIDE.txt).
+See [P53 changes](docs/RELEASE-P53.md), [USB manuals](docs/USB-MANUALS.txt), [USB updates](docs/USB-UPDATE-GUIDE.txt), [controller profiles](docs/USB-CONTROLLERS.txt) and [performance guidance](docs/PERFORMANCE-GUIDE.txt).
 
 ## Requirements and installation
 
@@ -46,9 +48,11 @@ See [P50 changes](docs/RELEASE-P50.md), [USB manuals](docs/USB-MANUALS.txt), [US
 
 2. Your own official **Pac-Man Edition Standard 2.0.1.7 `Atari_Firmware.img`**. The installer validates this exact image. The official firmware download is not included.
 
-3. Read `START-HERE.txt` in the release ZIP. Run **Studio 2600+ USB Library Installer P50.exe**, supply the official image, review the prepared target, and follow its recovery-mode instructions. Installation starts only when explicitly selected.
+3. Read **Studio/START-HERE.txt** in the extracted package. PC installation is optional: use the root **Install Studio 2600+.exe** choice, or run **Studio/Studio 2600+ Setup P53.exe** directly.
 
-4. Use **Studio 2600+ Setup P50.exe** for USB preparation or **Update USB stick** for additions to an existing stick. For internal transfers, use **Advanced/Studio 2600+ Advanced P50.exe** with the console connected directly to the PC in normal mode.
+4. Choose **Install / update console** in Setup, or run **Studio/Studio 2600+ USB Library Installer P53.exe**. Supply the official image and follow its recovery-mode instructions. Console flashing starts only when explicitly selected.
+
+5. Use Setup for USB preparation, or **Update USB stick** for additions to an existing stick. For internal transfers use **Manage internal library…**, or **Studio/Advanced/Studio 2600+ Advanced P53.exe**, with the console directly connected to the PC in normal mode.
 
 USB play needs a suitable powered OTG connection; a USB hub is useful when using a USB gamepad and storage together. The internal library avoids needing USB storage attached during play. Supply your own legally obtained games and any required BIOS files.
 
@@ -78,16 +82,30 @@ If no manual appears in the game's details, check that PC Studio matched and suc
 
 Use **Settings → Core settings → Threaded video by core**, then reload the game. Threaded video improved speed and enabled fast-forward in reported testing, including GBA. Enable optional R2 fast-forward under Controllers; rewind is Off by default and compatibility varies.
 
-**Demo mode defaults On** after 30 seconds idle in an open ROM folder. Change its timings or turn it Off under **Settings → Demo mode**. PC update checks are optional and never flash the console automatically. See [performance guidance](docs/PERFORMANCE-GUIDE.txt) and [PC updates](docs/STUDIO-UPDATES.txt).
+**Demo mode defaults On** after 30 seconds idle in an open ROM folder. Change its timings or turn it Off under **Settings → Demo mode**. Installed PC Studio provides optional automatic update checks; portable tools can check manually. PC updates never flash the console automatically. See [performance guidance](docs/PERFORMANCE-GUIDE.txt) and [PC updates](docs/STUDIO-UPDATES.txt).
+
+## Browsing, aspect and exit shortcuts
+
+Large aligned ROM lists show a two-character position/count during a long Left/Right hold; release returns to the normal page. Default **Fast** keeps the theme while reducing graphics/sounds; **Detailed** enables richer presentation. Settings follow the active interface.
+
+In a game, hold **Back first**, then the top face button: **F710 Back + Y**, **PS4 Share + Triangle**, or **Switch-profile Minus + X**. Cycle **Core Default → 16:9 → 4:3 → Core Default**; it resets each game launch. An explicit physical aspect-switch change takes precedence until the next controller choice.
+
+Console **Select + Reset** and supported USB **Back + Start** exit holds are about **0.3 seconds**. Atari/BlueRetro joystick combos retain their configured timings. For an unsupported USB filename/page error, the folder count remains intact; an error-only **Fire + Up** can rebuild just the current folder index.
+
+PC uninstall is available in Studio and Windows Installed apps, with progress/status and optional cache/settings removal. Portable use creates no shortcut or uninstall registration. See [PC installation and updates](docs/STUDIO-UPDATES.txt).
 
 ## Current limits
+
+- Some very long/deep source paths can stop internal-library preparation with a file-not-found message. Investigation is queued for the next version.
+- Exceeding the internal-library storage budget can make the PC preparation interface temporarily unresponsive. Responsiveness work is queued for the next version.
+
 
 - The distributed installer is for Windows. A community report confirms P34 installation and internal transfers through an unofficial Mac port; another Mac/libusb setup has repeatable read errors. These reports do not establish general Mac compatibility. Other console revisions remain unvalidated.
 - Choplifter still crashes the current MAME core. Crash recovery introduced in P35 retains normal full-folder browsing after a crash; it does not claim to fix that game.
 
 - Shader costs vary by core/game. Try shaders Off, bilinear filtering, a lighter effect, or frameskip where supported; some demanding games remain slow.
 
-- P50 console feedback reports very good browsing in both interfaces. Occasional backend/audio/media pauses can still depend on the workload; this is not a universal latency guarantee.
+- P53 feedback reports the tested features working very well. Performance still depends on the game, core and workload; broader compatibility is not implied.
 
 - Use the F710 in **X mode**, with its MODE light off. Its game profile is opt-in under Controllers. D mode is not established as working.
 
@@ -107,12 +125,12 @@ Please open an issue with the build number, exact console model/edition, officia
 
 ## Source and licences
 
-Matching Studio source is in [`Studio-Sources.zip`](Studio-Sources.zip) and in `docs/Studio-Sources.zip` inside the downloadable release. The release also carries pinned upstream source archives and notices. See [BUILDING.md](BUILDING.md) and [LICENSE.md](LICENSE.md). This repository is a curated release snapshot; personal ROM collections and the full development working directory are not included.
+Matching Studio source is in [`Studio-Sources.zip`](Studio-Sources.zip) and in `Studio/docs/Studio-Sources.zip` inside the downloadable release. The release also carries pinned upstream source archives and notices. See [BUILDING.md](BUILDING.md) and [LICENSE.md](LICENSE.md). This repository is a curated release snapshot; personal ROM collections and the full development working directory are not included.
 
 Cartridge dumping or cartridge-to-ROM export is outside Studio's scope.
 
 This is an independent community project, not affiliated with or endorsed by Atari, Plaion, Libretro or the emulator projects.
 
-## P50 highlights
+## P53 highlights
 
-Background artwork/manual decoding and cached controller discovery improve browsing. Per-core threaded-video On/Off, optional R2 fast-forward/L2 rewind, USB favourites, RACE for Neo Geo Pocket/Color, adjustable demo mode and PC update checks join the existing GBA, manuals and scraper features. [Full release notes](docs/RELEASE-P50.md).
+Fast/Detailed browsing, sharper held-page position letters, full-folder demos, temporary Back + top-face aspect cycling, quick dedicated exit holds, resilient USB paging and optional PC installation with responsive uninstall join the retained cores, manuals, artwork, favourites and threaded-video controls. [Full release notes](docs/RELEASE-P53.md).
