@@ -8,19 +8,19 @@ An experimental menu, firmware application and Windows PC Studio for the **Atari
 
 ## Downloads
 
-Download [**Studio 2600+ P53**](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p53) and extract the complete **Studio.2600+.USB.Library.P53.zip**. GitHub's automatic “Source code” ZIP is for building, not normal use.
+Download [**Studio 2600+ P55**](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p55) and extract the complete **Studio.2600+.USB.Library.P55.zip**. GitHub's automatic “Source code” ZIP is for building, not normal use.
 
-**PC installation is optional.** Open **Install Studio 2600+.exe** and choose **Install PC Studio** for the permanent shortcut/automatic update checks, or **Run portable**. The standalone **Studio/Studio 2600+ Setup P53.exe** and other tools in `Studio` can also be run directly. Manual update checks remain available in portable mode. Keep the Studio folder intact.
+**PC installation is optional.** Open **Install Studio 2600+.exe** and choose **Install PC Studio** for the permanent shortcut/automatic update checks, or **Run portable**. The standalone **Studio/Studio 2600+ Setup P55.exe** and other tools in `Studio` can also run directly. Keep the Studio folder intact; portable tools can check for updates manually.
 
-P53 is an experimental **pre-release** with responsive browsing, sharper fast-paging letters, broader demo choices, temporary in-game aspect controls and a tidier optional PC installation with uninstall progress. [Full changes since P50](docs/RELEASE-P53.md) · [Test status](docs/TESTING.md).
+P55 is an experimental **pre-release** adding internal **Master System/Game Gear and GB/GBC**, clearer USB-only exclusions and PC internal-library responsiveness/removal fixes. [Changes since P53](docs/RELEASE-P55.md) · [Test status](docs/TESTING.md).
 
-**Upgrading?** Install the included **P53 console firmware** explicitly. Existing supported libraries, artwork, prepared manuals and USB core packs can be reused. PC installation/update never flashes the console automatically. [USB update guide](docs/USB-UPDATE-GUIDE.txt).
+**Upgrading? Install the included P55 console firmware before transferring the new internal systems.** Existing supported libraries, artwork, prepared manuals and USB core packs can be reused. PC installation/update never flashes the console automatically. [USB update guide](docs/USB-UPDATE-GUIDE.txt).
 
 ## Video tutorial
 
 [Watch the GenX GrownUp Studio 2600+ tutorial on YouTube](https://www.youtube.com/watch?v=yr2AyyjRPcE).
 
-The video demonstrates **P40.2**, an older release. Download **[P53, the latest release](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p53)** and follow the current installation instructions below. P53 adds newer browsing, controller, manual and optional PC-install workflows; screens and options differ from the video.
+The video demonstrates **P40.2**, an older release. Download **[P55, the latest release](https://github.com/BabCossettes/Studio-2600-Plus/releases/tag/p55)** and follow the current installation instructions below. P55 adds newer browsing, controller, manual and optional PC-install workflows; screens and options differ from the video.
 
 ## What it does
 
@@ -32,15 +32,20 @@ The video demonstrates **P40.2**, an older release. Download **[P53, the latest 
 
 - USB PDF manual preparation and full-screen reading with Fit, zoom/pan and zoom-preserving page turns. Existing prepared pages remain usable; no manual collection is bundled.
 
-- An optional **40 MiB internal library**, including its BIOS/catalogue allowance, for playing without a USB stick or OTG cable attached.
+- An optional **40 MiB internal library**, including games, BIOS, optional emulator files, artwork and catalogue, for playing without a USB stick or OTG cable attached.
 
 - Controller profiles and button combos, including Logitech F710, 8BitDo Adapter 2 PS4/XInput and a separate Switch-style A-right/B-bottom profile. USB receivers can be enabled for the internal library without a ROM stick.
 
 - CRT effects with live cycling and saved per-core choices including Off, Off / Sharp-nearest / Bilinear filtering for extra cores, safe power-off and storage diagnostics.
 
-Included cores: Stella (2600), ProSystem (7800), Atari800 (5200 and Atari computers), QuickNES (NES), PicoDrive (Genesis/Mega Drive and USB Master System/Game Gear), Gearcoleco (ColecoVision), VICE x64 (C64), MAME 2003-Plus (arcade), and Snes9x 2005 / optional Snes9x 2002 (SNES). Optional USB packs add Gambatte (Game Boy/Color), Handy (Lynx), Beetle PCE Fast (PC Engine HuCards), **gpSP (Game Boy Advance)** and **RACE (Neo Geo Pocket/Color)**. Lynx needs a user-supplied BIOS; gpSP uses an upstream open-source BIOS replacement. GBA uses uncompressed `.gba` files up to 32 MiB and is USB-only. RACE uses uncompressed `.ngp`/`.ngc`/`.ngpc` up to 4 MiB from USB. Compatibility and performance vary by core/game.
+Included cores: Stella (2600), ProSystem (7800), Atari800 (5200 and Atari computers), QuickNES (NES), PicoDrive (Genesis/Mega Drive, Master System and Game Gear), Gearcoleco (ColecoVision), VICE x64 (C64), MAME 2003-Plus (arcade), and Snes9x 2005 / optional Snes9x 2002 (SNES).
 
-See [P53 changes](docs/RELEASE-P53.md), [USB manuals](docs/USB-MANUALS.txt), [USB updates](docs/USB-UPDATE-GUIDE.txt), [controller profiles](docs/USB-CONTROLLERS.txt) and [performance guidance](docs/PERFORMANCE-GUIDE.txt).
+**Internal storage now supports Master System/Game Gear and GB/GBC.** GB/GBC use Gambatte, automatically included once during transfer at **1.57 MiB within the 40 MiB allowance**. Internal play needs no USB library stick. Choose a collection that fits; the exact allowance includes its games, BIOS, emulator object, artwork and catalogue.
+
+Optional USB packs also provide Gambatte (GB/GBC), Handy (Lynx), Beetle PCE Fast (PC Engine HuCards), **gpSP (GBA)** and **RACE (Neo Geo Pocket/Color)**. GBA, Lynx, PC Engine HuCards and Neo Geo Pocket/Color remain USB-only. Lynx needs a user-supplied BIOS; gpSP uses an upstream open-source BIOS replacement. USB GBA accepts uncompressed `.gba` up to 32 MiB, and RACE accepts `.ngp`/`.ngc`/`.ngpc` up to 4 MiB. PC Engine CD BIN/CUE images are unsupported by the current import routes. Existing USB packs remain compatible. [Internal-library guide](docs/INTERNAL-LIBRARY-GUIDE.txt) · [Optional cores](docs/OPTIONAL-USB-CORES.txt).
+
+
+See [P55 changes](docs/RELEASE-P55.md), [USB manuals](docs/USB-MANUALS.txt), [USB updates](docs/USB-UPDATE-GUIDE.txt), [controller profiles](docs/USB-CONTROLLERS.txt) and [performance guidance](docs/PERFORMANCE-GUIDE.txt).
 
 ## Requirements and installation
 
@@ -48,11 +53,11 @@ See [P53 changes](docs/RELEASE-P53.md), [USB manuals](docs/USB-MANUALS.txt), [US
 
 2. Your own official **Pac-Man Edition Standard 2.0.1.7 `Atari_Firmware.img`**. The installer validates this exact image. The official firmware download is not included.
 
-3. Read **Studio/START-HERE.txt** in the extracted package. PC installation is optional: use the root **Install Studio 2600+.exe** choice, or run **Studio/Studio 2600+ Setup P53.exe** directly.
+3. Read **Studio/START-HERE.txt** in the extracted package. PC installation is optional: use the root **Install Studio 2600+.exe** choice, or run **Studio/Studio 2600+ Setup P55.exe** directly.
 
-4. Choose **Install / update console** in Setup, or run **Studio/Studio 2600+ USB Library Installer P53.exe**. Supply the official image and follow its recovery-mode instructions. Console flashing starts only when explicitly selected.
+4. Choose **Install / update console** in Setup, or run **Studio/Studio 2600+ USB Library Installer P55.exe**. Supply the official image and follow its recovery-mode instructions. Console flashing starts only when explicitly selected.
 
-5. Use Setup for USB preparation, or **Update USB stick** for additions to an existing stick. For internal transfers use **Manage internal library…**, or **Studio/Advanced/Studio 2600+ Advanced P53.exe**, with the console directly connected to the PC in normal mode.
+5. Use Setup for USB preparation, or **Update USB stick** for additions to an existing stick. For internal transfers use **Manage internal library…**, or **Studio/Advanced/Studio 2600+ Advanced P55.exe**, with the console directly connected to the PC in normal mode.
 
 USB play needs a suitable powered OTG connection; a USB hub is useful when using a USB gamepad and storage together. The internal library avoids needing USB storage attached during play. Supply your own legally obtained games and any required BIOS files.
 
@@ -96,8 +101,8 @@ PC uninstall is available in Studio and Windows Installed apps, with progress/st
 
 ## Current limits
 
-- Some very long/deep source paths can stop internal-library preparation with a file-not-found message. Investigation is queued for the next version.
-- Exceeding the internal-library storage budget can make the PC preparation interface temporarily unresponsive. Responsiveness work is queued for the next version.
+- GBA, Lynx, PC Engine HuCards and Neo Geo Pocket/Color remain USB-only. Internal preparation explains these exclusions and keeps them unchecked. PC Engine CD disc images remain unsupported.
+
 
 
 - The distributed installer is for Windows. A community report confirms P34 installation and internal transfers through an unofficial Mac port; another Mac/libusb setup has repeatable read errors. These reports do not establish general Mac compatibility. Other console revisions remain unvalidated.
@@ -105,7 +110,7 @@ PC uninstall is available in Studio and Windows Installed apps, with progress/st
 
 - Shader costs vary by core/game. Try shaders Off, bilinear filtering, a lighter effect, or frameskip where supported; some demanding games remain slow.
 
-- P53 feedback reports the tested features working very well. Performance still depends on the game, core and workload; broader compatibility is not implied.
+- P55 feedback reports the tested features working very well. Performance still depends on the game, core and workload; broader compatibility is not implied.
 
 - Use the F710 in **X mode**, with its MODE light off. Its game profile is opt-in under Controllers. D mode is not established as working.
 
@@ -131,6 +136,6 @@ Cartridge dumping or cartridge-to-ROM export is outside Studio's scope.
 
 This is an independent community project, not affiliated with or endorsed by Atari, Plaion, Libretro or the emulator projects.
 
-## P53 highlights
+## P55 highlights
 
-Fast/Detailed browsing, sharper held-page position letters, full-folder demos, temporary Back + top-face aspect cycling, quick dedicated exit holds, resilient USB paging and optional PC installation with responsive uninstall join the retained cores, manuals, artwork, favourites and threaded-video controls. [Full release notes](docs/RELEASE-P53.md).
+Internal SMS/GG and GB/GBC, visible USB-only/disc exclusions, long-source-path handling, responsive large-folder selection and clearer internal-removal completion join the retained browsing, artwork, manuals, favourites and couch controls. [Full release notes](docs/RELEASE-P55.md).

@@ -1,4 +1,4 @@
-P53: console feedback reports responsive browsing; game/core and effect costs still vary.
+P55: reported PC internal-library preparation is responsive with the tested collection; per-core/game/effect costs still vary.
 
 PERFORMANCE AND PICTURE SETTINGS
 

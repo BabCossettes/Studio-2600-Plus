@@ -1,3 +1,7 @@
+P55: SMS/GG AND GB/GBC INTERNAL GAMES
+Install P55 console firmware first. Add .sms/.gg/.gb/.gbc files or their folders; validate and transfer normally. GB/GBC share one pinned Gambatte emulator included automatically from the complete Studio package, using 1.57 MiB of the same 40 MiB allowance. Its content-addressed object is deduplicated and protected while referenced, then reclaimed when no GB/GBC games remain. No additional USB hardware is required for playback.
+Unsupported newer systems and PC Engine CD BIN/CUE are shown unchecked with explanations; Check all and folder checks keep them excluded. Earlier firmware refuses the new transfers before writes. Earlier PC tools cannot read newer GB-core catalogues; use P55 tools. Existing older internal catalogues and games remain supported.
+
 INTERNAL LIBRARY - P43
 
 Connect the console directly to the PC in normal mode. Open the internal
@@ -54,3 +58,9 @@ folders to prevent an ambiguous .bin falling back to Atari 2600.
 Internal transfers normalise supported Mega Drive formats in memory. Source
 files are never changed. USB transfers keep the originals; P43 firmware
 normalises its RAM staging copy. 32X remains unsupported.
+
+P55 PC preparation: Long/deep source paths are read without renaming. A source inspection error leaves the affected file unchecked; review Transfer details/ROM issues. Cancel scan keeps entries already found. Changing many selections updates the summary once per UI turn. Over-budget artwork processing is deferred when ROM/catalogue content alone is already too large; reduce the selection and analyze again. All final console budget, deduplication, reserve and source-change checks remain. P53 console firmware is unchanged.
+
+P55: Native folder-tree redraw is batched, unchanged node labels/check states are retained, and scan-view construction yields to the UI. Folder selection and whole-library checking no longer rewrite thousands of unchanged visible tree rows. The directory scan still needs to enumerate the source collection; this does not bypass validation or storage limits.
+
+P55 removal: The catalogue commit, activation verification and final unused-file cleanup are separate phases. Cleanup and the first post-commit reply allow a bounded five-minute wait; keep the console connected. If a reply is lost, Studio reports the known phase rather than claiming nothing was deleted. A verified updated inventory is retained if final cleanup confirmation is missing; its free-space figure precedes that cleanup. Read the console library before considering another removal. No destructive request is automatically retried. BIOS files, saves, settings and controller profiles remain protected.

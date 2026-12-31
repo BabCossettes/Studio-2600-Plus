@@ -1,21 +1,22 @@
-STUDIO 2600+ P53 - RELEASE CANDIDATE
+STUDIO 2600+ P55 - TEST CANDIDATE
+
+CONSOLE FIRMWARE: REQUIRED for the new internal systems. Install the included P55 console firmware through Install / update console using the usual verified official image. The installer retains its hardware/layout/boot checks. Existing internal games, settings and USB libraries remain supported; no rescrape, manual reprocessing or USB core-pack reinstall is required.
 
 PC INSTALLATION IS OPTIONAL
 Open Install Studio 2600+.exe and choose Install PC Studio or Run portable.
-Installation adds a permanent desktop shortcut and automatic PC update checks.
-For standalone use, open Studio/Studio 2600+ Setup P53.exe directly. The other tools in Studio and Studio/Advanced also run standalone. Portable tools do not create a desktop shortcut or PC uninstall entry; updates can be checked manually. Installing PC Studio does not flash the console automatically.
+Installation provides a permanent shortcut and automatic PC update checks. For standalone use open Studio/Studio 2600+ Setup P55.exe. Keep the components together. PC installation does not flash the console automatically.
 
-CONSOLE FIRMWARE: REQUIRED for the P53 menu changes. Use Install / update console in PC Studio with the usual verified official image.
+Supported installation target: Atari 2600+ Pac-Man Edition, Standard 2.0.1.7. Other console models remain unconfirmed.
 
-P53 changes
-- Tidy extracted folder: the install entry point and its config are at the top; all components, documentation and USB packs are in Studio.
-- Uninstall shows an animated progress bar and current status while checking/removing owned files. Existing ownership, retention and link checks remain.
-- The fast-paging letters are rendered at native display size and cached, retaining the bounded text cache and paused artwork/list work during paging.
-- Demo selection uses the full folder index, including entries beyond the current RAM window. Large-folder choices spread across regions and retain traversal progress in RAM between demos; small folders progress through the list. Existing preview, post-demo pause and input-cancellation timings remain.
-- Console Select + Reset and supported USB Back + Start exits need about 0.3 seconds. Initial/release guards remain. Atari/BlueRetro joystick exit combos keep their configured settings.
+P55 additions
+- Master System (.sms) and Game Gear (.gg) now transfer to internal storage and use the existing PicoDrive emulator.
+- Game Boy (.gb) and Game Boy Color (.gbc) now transfer internally. The matching verified Gambatte emulator is included automatically once (1.57 MiB) within the shared 40 MiB allowance, together with ROMs, BIOS, artwork and catalogue. No USB stick or core pack is needed to launch these internal games. Core integrity is checked before execution; the unused emulator object is reclaimed after the last GB/GBC game is removed.
+- New internal catalogue/capability validation blocks these transfers on older firmware before writes. Existing catalogue formats remain readable in P55. Use P55 PC tools for the newer internal catalogues.
+- GBA, Lynx, PC Engine HuCards and Neo Geo Pocket/Color remain USB-only. They appear as unchecked entries with explanations in Source / validation; Check all keeps unsupported entries unchecked.
+- PC Engine CD BIN/CUE entries, including Loom, are identified as unsupported disc images instead of being offered as Atari cartridges. PC Engine CD remains outside the supported USB HuCard route.
 
-P52 scrolling, F710 aspect cycling, USB filename recovery, manuals and artwork remain. No ROM/artwork/manual transfer or core-pack update is required. No ROMs or BIOS included. Built for couch-compliant beer buddies!
+P54.x long-path, large-tree responsiveness and removal-completion fixes are retained. All transfer/removal scope, storage reserve, source-change and verification checks remain. Tests are isolated/synthetic; physical P55 acceptance is pending.
 
-Test uninstall progress and portable/installed startup, letter sharpness and paging speed, demo choices in a large folder, and both dedicated exits. Physical P53 acceptance remains pending. Recharged and Balls of Steel are separate native-port investigations and are not included in this release.
+After installing P55 firmware, test a small mixed internal library with SMS, Game Gear, GB and GBC; artwork, launch/return, saves, controller shortcuts and removal. Check that USB-only entries and disc images remain unchecked with reasons. No ROMs or BIOS included. Built for couch-compliant beer buddies!
 
-Application target SHA256: 93f5f1630cac94a842348c35f3913a5f23c11286e788d1c6eee4020152f4b48f
+Application target SHA256: 6eb1e4788c9efe42e8e048a02d5b9abf0d7d9ae868d4ca47be55713b0a647de9

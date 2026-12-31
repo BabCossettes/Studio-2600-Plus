@@ -3,7 +3,7 @@ STUDIO 2600+ P53 - RELEASE CANDIDATE
 PC INSTALLATION IS OPTIONAL
 Open Install Studio 2600+.exe and choose Install PC Studio or Run portable.
 Installation adds a permanent desktop shortcut and automatic PC update checks.
-For standalone use, open Studio/Studio 2600+ Setup P53.exe directly. The other tools in Studio and Studio/Advanced also run standalone. Portable tools do not create a desktop shortcut or PC uninstall entry; updates can be checked manually. Installing PC Studio does not flash the console automatically.
+For standalone use, open Studio/Studio 2600+ Setup P55.exe directly. The other tools in Studio and Studio/Advanced also run standalone. Portable tools do not create a desktop shortcut or PC uninstall entry; updates can be checked manually. Installing PC Studio does not flash the console automatically.
 
 CONSOLE FIRMWARE: REQUIRED for the P53 menu changes. Use Install / update console in PC Studio with the usual verified official image.
 

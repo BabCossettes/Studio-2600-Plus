@@ -48,4 +48,4 @@ PDF choice: double-click the PDF field. The chosen path is committed immediately
 Suggested title matches are labelled and unchecked: review before checking Use.
 Prepare checked manuals continues past individual failures; completed caches stay.
 
-P53 reader focus: Fire+Left/Right pages never open folder search while a manual is open. Fire or Back returns to details.
+P55 reader focus: Fire+Left/Right pages never open folder search while a manual is open. Fire or Back returns to details.

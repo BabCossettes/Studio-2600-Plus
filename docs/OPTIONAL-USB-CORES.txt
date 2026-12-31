@@ -1,34 +1,17 @@
-OPTIONAL USB CORES - P53
+P55 INTERNAL AND OPTIONAL USB CORES
 
-Install P53 firmware and use Setup > Optional USB cores or Update USB stick. Existing verified p40 (GB/Color, Lynx, PC Engine), p43 (GBA) and p44 (Neo Geo Pocket/Color) packs remain valid. No pack reinstall is needed for P53.
+Internal games (P55 console firmware required)
+- Master System .sms and Game Gear .gg use the existing PicoDrive emulator.
+- Game Boy .gb and Game Boy Color .gbc use the pinned Gambatte binary automatically included by PC Studio during internal transfer. The shared emulator occupies 1.57 MiB once within the 40 MiB allowance, alongside games, BIOS, artwork and catalogue. Internal playback needs no USB stick. The unused emulator is reclaimed when no GB/GBC games reference it.
 
-Original p40 pack details:
-Extract the complete ZIP and open Setup > Optional USB cores.
-Select Game Boy/Color, Atari Lynx and/or PC Engine and install the selected packs
-to the FAT32 destination. P40 reads .studio-core-packs/p40 at the USB root;
-install these packs again when upgrading from P39. Never rename an older pack.
+Optional USB packs
+Use Setup > Optional USB cores or Update USB stick with the complete extracted package. Existing verified packs remain compatible; upgrading to P55 does not require reinstalling them:
+- p40: Gambatte (GB/GBC), Handy (Lynx), Beetle PCE Fast (PC Engine HuCards).
+- p43: gpSP (Game Boy Advance).
+- p44: RACE (Neo Geo Pocket/Color).
 
-Put .gb/.gbc, headered .lnx or HuCard .pce games in the appropriate Roms folder.
-GB/GBC and PC Engine HuCards require no BIOS in this build. Lynx requires the
-user's own 512-byte bios/lynxboot.img at the USB root, MD5
-fcd403db69f54290b51035d82f835e7b. No ROMs or BIOS files are included.
-PC Engine CD/disc images are not supported by this import route.
+Supported USB files include .gb/.gbc, headered .lnx, .pce HuCards, uncompressed .gba and .ngp/.ngc/.ngpc. SMS/GG use bundled PicoDrive without another pack. Cartridge size/header validation remains. GBA supports up to 32 MiB from USB; Neo Geo Pocket/Color supports up to 4 MiB.
+Lynx needs the user's validated 512-byte bios/lynxboot.img at the USB root. GB/GBC and PC Engine HuCards need no BIOS in this build. No ROMs or BIOS included.
 
-Master System .sms and Game Gear .gg use PicoDrive already in P40 firmware;
-no additional USB core pack is needed. These new systems are USB-only.
-Safely eject, connect the powered OTG adapter and browse the USB library.
-Binary integrity is verified before a selected optional core is staged in RAM.
-Source, licence notices and build instructions are supplied in docs.
-
-P43 adds optional Game Boy Advance / gpSP. Install its pack under p43; older
-p40 GB/Lynx/PCE packs remain valid. Only uncompressed .gba is recognised as GBA;
-zip remains the arcade route. ROMs are USB-only and at most 32 MiB. Use the new
-firmware and PC tools together. Effects start Off. Use Back+RB for reset with
-F710, preserving RB for GBA R. Native GBA game speed/compatibility is unconfirmed
-until hardware testing. Source/build pins: GBA-Core-Sources-P43.zip.
-
-P44 adds RACE for Neo Geo Pocket/Color, verified under .studio-core-packs/p44.
-Uncompressed .ngp/.ngc/.ngpc files up to 4 MiB are accepted from USB only. Mono
-and Color headers select the proper scraper system; both use the RACE pack.
-RACE includes its upstream BIOS replacement. Physical P44 game speed, saves and
-controllers remain pending testing. Sources: RACE-Core-Sources-P44.zip.
+GBA, Lynx, PC Engine HuCards and Neo Geo Pocket/Color remain USB-only in P55. Their internal-preparation rows are unchecked with explanations. PC Engine CD BIN/CUE images are unsupported by both the internal cartridge importer and current USB HuCard route.
+USB packs are verified before staging in RAM. Matching source, pins and licence notices remain in docs. Safely eject before connecting the stick to the console.
